@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Catalog>
-    <CTargetSortBehaviorCount id="EscapeNovaFuryPriorHits">
-        <WhichUnit Value="Target"/>
-        <Behavior value="EscapeNovaFuryTargeted"/>
-    </CTargetSortBehaviorCount>
-</Catalog>
