@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CValidatorUnitCompareVital id="EscapeKhaydarinHighLife">
+        <WhichUnit Value="Target"/><Vital value="Life"/><Type value="Maximum"/><Compare value="GT"/><Value value="80"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorUnitCompareVital id="EscapeKhaydarinLowLife">
+        <WhichUnit Value="Target"/><Vital value="Life"/><Type value="Maximum"/><Compare value="LE"/><Value value="80"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorUnitCompareVital id="EscapeSCVShieldEmpty">
+        <WhichUnit Value="Source"/>
+        <Compare value="LE"/>
+        <Vital value="Shields"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorUnitCompareVital id="EscapeSCVCanDonateLife">
+        <WhichUnit Value="Caster"/>
+        <Compare value="GT"/>
+        <Vital value="Life"/>
+        <Value value="3"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorLocationEnumArea id="EscapeNoCloseEnemies">
+        <WhichLocation Value="SourceUnitOrPoint"/>
+        <LaunchLocation Value="SourceUnitOrPoint"/>
+        <AreaArray Compare="GT" Radius="3"/>
+        <SearchFilters value="-;Player,Ally,Neutral,Missile,Dead"/>
+        <Compare value="LT"/>
+        <Count value="1"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareBehaviorCount id="EscapeSurvivalReady">
+        <WhichUnit Value="Source"/>
+        <Compare value="LT"/>
+        <Value value="1"/>
+        <Behavior value="EscapeSurvivalCooldown"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitType id="EscapeCampfireIsSCV"><Value value="SCV2"/></CValidatorUnitType>
+    <CValidatorUnitCompareBehaviorCount id="EscapeCampfireIsNormal">
+        <WhichUnit Value="Caster"/><Compare value="LT"/><Value value="1"/><Behavior value="EscapeCampfireAmplified"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeCampfireIsAmplified">
+        <WhichUnit Value="Caster"/><Compare value="GT"/><Behavior value="EscapeCampfireAmplified"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeFortitudeCanPromise">
+        <WhichUnit Value="Source"/><Compare value="LT"/><Value value="1"/><Behavior value="EscapeFortitudeSpent"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeArmorTargetUncovered">
+        <Compare value="LT"/><Value value="1"/><Behavior value="EscapeArmorSupplyShield"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareVital id="EscapeArmorPackEmpty">
+        <WhichUnit Value="Caster"/><Compare value="LE"/><Vital value="Energy"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorUnitCompareBehaviorCount id="EscapeConstructorNotCoolingDown">
+        <WhichUnit Value="Source"/><Compare value="LT"/><Value value="1"/><Behavior value="EscapeConstructorCooldown"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeConstructorNeedsBlueprint">
+        <Compare value="LT"/><Value value="1"/><Behavior value="EscapeConstructorBlueprintBuff"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationEnumArea id="EscapeStormTowerHasTarget">
+        <WhichLocation Value="CasterUnitOrPoint"/>
+        <LaunchLocation Value="CasterUnitOrPoint"/>
+        <SearchFilters value="Enemy;Self,Player,Ally,Neutral,Structure,Missile,Destructible,Stasis,Dead,Hidden,Invulnerable"/>
+        <AreaArray Compare="GT" Radius="5"/>
+        <Compare value="GE"/>
+        <Count value="1"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareBehaviorCount id="EscapeTorrentHasAmmo">
+        <WhichUnit Value="Caster"/><Compare value="GT"/><Behavior value="EscapeTorrentAmmo"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeTorrentHasHoming">
+        <WhichUnit Value="Caster"/><Compare value="GT"/><Behavior value="EscapeTorrentHomingAmmo"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeTorrentHasRocket">
+        <WhichUnit Value="Caster"/><Compare value="GT"/><Behavior value="EscapeTorrentRocketAmmo"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorLocationEnumArea id="EscapeStarArraySevenTargets">
+        <WhichLocation Value="CasterUnitOrPoint"/>
+        <LaunchLocation Value="CasterUnitOrPoint"/>
+        <AreaArray Radius="10"/>
+        <Compare value="Eq"/>
+        <Count value="7"/>
+        <SearchFilters value="Enemy,Visible;Self,Player,Ally,Neutral,Missile,Dead,Hidden,Invulnerable"/>
+    </CValidatorLocationEnumArea>
+    <CValidatorUnitCompareVital id="EscapeThorPylonHasEnergy"><WhichUnit Value="Source"/><Compare value="GT"/><Vital value="Energy"/></CValidatorUnitCompareVital>
+    <CValidatorUnitCompareVital id="EscapeThorPylonIsEmpty"><Compare value="LE"/><Vital value="Energy"/></CValidatorUnitCompareVital>
+    <CValidatorUnitCompareVital id="EscapeThorPylonSourceEmpty" parent="EscapeThorPylonIsEmpty"><WhichUnit Value="Source"/></CValidatorUnitCompareVital>
+    <CValidatorUnitType id="EscapeThorPylonIsTarget"><Value value="EscapeThorPylon"/></CValidatorUnitType>
+    <CValidatorUnitFilters id="EscapeAlarakGroundTarget"><Filters value="Ground;Air"/></CValidatorUnitFilters>
+    <CValidatorUnitFilters id="EscapeAlarakAirTarget"><Filters value="Air;Ground"/></CValidatorUnitFilters>
+    <CValidatorUnitType id="EscapeNovaFuryNotLarva"><Find value="0"/><Value value="Larva"/></CValidatorUnitType>
+    <CValidatorUnitCompareBehaviorCount id="EscapeStructureGearBelowCap">
+        <WhichUnit Value="Target"/><Compare value="LT"/><Value value="255"/><Behavior value="EscapeStructureGearLevel"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareVital id="EscapeThorDroneNeedsHeal">
+        <WhichUnit Value="Target"/><Vital value="Life"/>
+        <Compare value="LT"/><Type value="Fraction"/><Value value="1"/>
+    </CValidatorUnitCompareVital>
+    <CValidatorUnitFilters id="EscapeRepulsorForceTarget"><Filters value="-;Heroic"/></CValidatorUnitFilters>
+    <CValidatorUnitCompareBehaviorCount id="EscapeRepulsorReadyTarget">
+        <WhichUnit Value="Target"/><Compare value="LT"/><Value value="1"/><Behavior value="EscapeRepulsorRehitLock"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorCombine id="EscapeThorDroneCanLand">
+        <CombineArray value="CasterNotDead"/><CombineArray value="TargetIsPathable"/>
+        <CombineArray value="EscapeThorDroneTargetAlive"/><CombineArray value="EscapeThorDroneHasLifetime"/>
+    </CValidatorCombine>
+    <CValidatorUnitFilters id="EscapeThorDroneTargetAlive"><WhichUnit Value="Target"/><Filters value="-;Dead"/></CValidatorUnitFilters>
+    <CValidatorUnitCompareBehaviorCount id="EscapeThorDroneHasLifetime">
+        <WhichUnit Value="Target"/><Compare value="GT"/><Behavior value="EscapeThorDroneLifetime"/>
+    </CValidatorUnitCompareBehaviorCount>
+    <CValidatorUnitCompareField id="EscapeNovaRadiusAboveMedium"><Compare value="GT"/><Field value="Radius"/><Value value="1"/></CValidatorUnitCompareField>
+    <CValidatorUnitCompareField id="EscapeNovaRadiusAboveHuge"><Compare value="GT"/><Field value="Radius"/><Value value="2.5"/></CValidatorUnitCompareField>
+    <CValidatorUnitCompareField id="EscapeNovaRadiusAboveLarge"><Compare value="GT"/><Field value="Radius"/><Value value="1.5"/></CValidatorUnitCompareField>
+    <CValidatorUnitCompareField id="EscapeNovaRadiusAboveSmall"><Compare value="GT"/><Field value="Radius"/><Value value="0.5"/></CValidatorUnitCompareField>
+    <CValidatorUnitCompareOrderCount id="EscapeFlameTurretNotAttacking">
+        <WhichUnit Value="Target"/><AbilLink value="attack"/>
+    </CValidatorUnitCompareOrderCount>
+    <CValidatorUnitCompareBehaviorCount id="EscapeMonsterUsesNaturalShield">
+        <Compare value="GT"/><Behavior value="EscapeMonsterUsesNaturalShield"/>
+    </CValidatorUnitCompareBehaviorCount>
+</Catalog>

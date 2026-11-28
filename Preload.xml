@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Preload>
+<Actor id="SYSTEM_ActorConfig"/>
+<Terrain id="Shakuras"/>
+<Unit id="SCV2"/>
+<Unit id="EscapeDebugSpore"/>
+</Preload>

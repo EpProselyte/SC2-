@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount01">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned01" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount02">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned02" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount03">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned03" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount04">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned04" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount05">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned05" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount06">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned06" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount07">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned07" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount08">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned08" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount09">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned09" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount10">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned10" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount11">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned11" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EquipmentOwnedCount12">
+        <Flags index="TechTreeCheat" value="0"/>
+        <Count Link="EquipmentOwned12" State="CompleteOnly"/>
+    </CRequirementCountUpgrade>
+    <CRequirementOr id="EquipmentSlotFilled0"><OperandArray value="EquipmentEquippedCount01"/><OperandArray value="EquipmentEquippedCount02"/><OperandArray value="EquipmentEquippedCount03"/></CRequirementOr>
+    <CRequirementNot id="EquipmentSlotEmpty0"><OperandArray index="0" value="EquipmentSlotFilled0"/></CRequirementNot>
+    <CRequirementOr id="EquipmentSlotFilled1"><OperandArray value="EquipmentEquippedCount04"/><OperandArray value="EquipmentEquippedCount05"/><OperandArray value="EquipmentEquippedCount06"/></CRequirementOr>
+    <CRequirementNot id="EquipmentSlotEmpty1"><OperandArray index="0" value="EquipmentSlotFilled1"/></CRequirementNot>
+    <CRequirementOr id="EquipmentSlotFilled2"><OperandArray value="EquipmentEquippedCount07"/><OperandArray value="EquipmentEquippedCount08"/><OperandArray value="EquipmentEquippedCount09"/></CRequirementOr>
+    <CRequirementNot id="EquipmentSlotEmpty2"><OperandArray index="0" value="EquipmentSlotFilled2"/></CRequirementNot>
+    <CRequirementOr id="EquipmentSlotFilled3"><OperandArray value="EquipmentEquippedCount10"/><OperandArray value="EquipmentEquippedCount11"/><OperandArray value="EquipmentEquippedCount12"/></CRequirementOr>
+    <CRequirementNot id="EquipmentSlotEmpty3"><OperandArray index="0" value="EquipmentSlotFilled3"/></CRequirementNot>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount01"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped01" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped01"><OperandArray index="0" value="EquipmentEquippedCount01"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse01Show"><OperandArray value="EquipmentOwnedCount01"/><OperandArray value="EquipmentSlotEmpty0"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap01Show"><OperandArray value="EquipmentOwnedCount01"/><OperandArray value="EquipmentSlotFilled0"/><OperandArray value="EquipmentNotEquipped01"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn01Show"><OperandArray value="EquipmentOwnedCount01"/><OperandArray value="EquipmentEquippedCount01"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount02"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped02" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped02"><OperandArray index="0" value="EquipmentEquippedCount02"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse02Show"><OperandArray value="EquipmentOwnedCount02"/><OperandArray value="EquipmentSlotEmpty0"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap02Show"><OperandArray value="EquipmentOwnedCount02"/><OperandArray value="EquipmentSlotFilled0"/><OperandArray value="EquipmentNotEquipped02"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn02Show"><OperandArray value="EquipmentOwnedCount02"/><OperandArray value="EquipmentEquippedCount02"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount03"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped03" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped03"><OperandArray index="0" value="EquipmentEquippedCount03"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse03Show"><OperandArray value="EquipmentOwnedCount03"/><OperandArray value="EquipmentSlotEmpty0"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap03Show"><OperandArray value="EquipmentOwnedCount03"/><OperandArray value="EquipmentSlotFilled0"/><OperandArray value="EquipmentNotEquipped03"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn03Show"><OperandArray value="EquipmentOwnedCount03"/><OperandArray value="EquipmentEquippedCount03"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount04"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped04" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped04"><OperandArray index="0" value="EquipmentEquippedCount04"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse04Show"><OperandArray value="EquipmentOwnedCount04"/><OperandArray value="EquipmentSlotEmpty1"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap04Show"><OperandArray value="EquipmentOwnedCount04"/><OperandArray value="EquipmentSlotFilled1"/><OperandArray value="EquipmentNotEquipped04"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn04Show"><OperandArray value="EquipmentOwnedCount04"/><OperandArray value="EquipmentEquippedCount04"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount05"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped05" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped05"><OperandArray index="0" value="EquipmentEquippedCount05"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse05Show"><OperandArray value="EquipmentOwnedCount05"/><OperandArray value="EquipmentSlotEmpty1"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap05Show"><OperandArray value="EquipmentOwnedCount05"/><OperandArray value="EquipmentSlotFilled1"/><OperandArray value="EquipmentNotEquipped05"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn05Show"><OperandArray value="EquipmentOwnedCount05"/><OperandArray value="EquipmentEquippedCount05"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount06"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped06" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped06"><OperandArray index="0" value="EquipmentEquippedCount06"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse06Show"><OperandArray value="EquipmentOwnedCount06"/><OperandArray value="EquipmentSlotEmpty1"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap06Show"><OperandArray value="EquipmentOwnedCount06"/><OperandArray value="EquipmentSlotFilled1"/><OperandArray value="EquipmentNotEquipped06"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn06Show"><OperandArray value="EquipmentOwnedCount06"/><OperandArray value="EquipmentEquippedCount06"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount07"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped07" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped07"><OperandArray index="0" value="EquipmentEquippedCount07"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse07Show"><OperandArray value="EquipmentOwnedCount07"/><OperandArray value="EquipmentSlotEmpty2"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap07Show"><OperandArray value="EquipmentOwnedCount07"/><OperandArray value="EquipmentSlotFilled2"/><OperandArray value="EquipmentNotEquipped07"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn07Show"><OperandArray value="EquipmentOwnedCount07"/><OperandArray value="EquipmentEquippedCount07"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount08"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped08" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped08"><OperandArray index="0" value="EquipmentEquippedCount08"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse08Show"><OperandArray value="EquipmentOwnedCount08"/><OperandArray value="EquipmentSlotEmpty2"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap08Show"><OperandArray value="EquipmentOwnedCount08"/><OperandArray value="EquipmentSlotFilled2"/><OperandArray value="EquipmentNotEquipped08"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn08Show"><OperandArray value="EquipmentOwnedCount08"/><OperandArray value="EquipmentEquippedCount08"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount09"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped09" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped09"><OperandArray index="0" value="EquipmentEquippedCount09"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse09Show"><OperandArray value="EquipmentOwnedCount09"/><OperandArray value="EquipmentSlotEmpty2"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap09Show"><OperandArray value="EquipmentOwnedCount09"/><OperandArray value="EquipmentSlotFilled2"/><OperandArray value="EquipmentNotEquipped09"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn09Show"><OperandArray value="EquipmentOwnedCount09"/><OperandArray value="EquipmentEquippedCount09"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount10"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped10" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped10"><OperandArray index="0" value="EquipmentEquippedCount10"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse10Show"><OperandArray value="EquipmentOwnedCount10"/><OperandArray value="EquipmentSlotEmpty3"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap10Show"><OperandArray value="EquipmentOwnedCount10"/><OperandArray value="EquipmentSlotFilled3"/><OperandArray value="EquipmentNotEquipped10"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn10Show"><OperandArray value="EquipmentOwnedCount10"/><OperandArray value="EquipmentEquippedCount10"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount11"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped11" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped11"><OperandArray index="0" value="EquipmentEquippedCount11"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse11Show"><OperandArray value="EquipmentOwnedCount11"/><OperandArray value="EquipmentSlotEmpty3"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap11Show"><OperandArray value="EquipmentOwnedCount11"/><OperandArray value="EquipmentSlotFilled3"/><OperandArray value="EquipmentNotEquipped11"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn11Show"><OperandArray value="EquipmentOwnedCount11"/><OperandArray value="EquipmentEquippedCount11"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EquipmentEquippedCount12"><Flags index="TechTreeCheat" value="0"/><Count Link="EquipmentEquipped12" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EquipmentNotEquipped12"><OperandArray index="0" value="EquipmentEquippedCount12"/></CRequirementNot>
+    <CRequirementAnd id="EquipmentUse12Show"><OperandArray value="EquipmentOwnedCount12"/><OperandArray value="EquipmentSlotEmpty3"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentSwap12Show"><OperandArray value="EquipmentOwnedCount12"/><OperandArray value="EquipmentSlotFilled3"/><OperandArray value="EquipmentNotEquipped12"/></CRequirementAnd>
+    <CRequirementAnd id="EquipmentWorn12Show"><OperandArray value="EquipmentOwnedCount12"/><OperandArray value="EquipmentEquippedCount12"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeCombatMenuReady"><Count Link="EscapeSCVCombatMenu" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeDefenseMenuReady"><Count Link="EscapeSCVDefenseMenu" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeSupportMenuReady"><Count Link="EscapeSCVSupportMenu" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeEngineeringMenuReady"><Count Link="EscapeSCVEngineeringMenu" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMomentumKnown"><Count Link="EscapeSCVMomentumLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMaliceKnown"><Count Link="EscapeSCVMaliceLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeAdvancedMenuReady"><Count Link="EscapeSCVAdvancedMenu" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRapidContractKnown"><Count Link="EscapeSCVRapidContractLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementOr id="EscapeAnyTalentMenu">
+        <OperandArray value="EscapeCombatMenuReady"/>
+        <OperandArray value="EscapeDefenseMenuReady"/>
+        <OperandArray value="EscapeSupportMenuReady"/>
+        <OperandArray value="EscapeEngineeringMenuReady"/>
+        <OperandArray value="EscapeAdvancedMenuReady"/>
+    </CRequirementOr>
+    <CRequirementNot id="EscapeNoTalentMenu"><OperandArray index="0" value="EscapeAnyTalentMenu"/></CRequirementNot>
+    <CRequirementAnd id="EscapeContractWhenNoMenu">
+        <OperandArray value="EscapeRapidContractKnown"/>
+        <OperandArray value="EscapeNoTalentMenu"/>
+        <OperandArray value="EscapeChipSelectedCount"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeNitroKnown"><Count Link="EscapeSCVNitroLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeShieldKnown"><Count Link="EscapeSCVShieldLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCloakKnown"><Count Link="EscapeSCVCloakLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMaintenanceKnown"><Count Link="EscapeSCVMaintenanceLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRegenerationKnown"><Count Link="EscapeSCVRegenerationLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeTwinWeldersKnown"><Count Link="EscapeSCVTwinWeldersLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeChargeKnown"><Count Link="EscapeSCVChargeLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBlinkKnown"><Count Link="EscapeSCVBlinkLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeChargedBlinkKnown"><Count Link="EscapeSCVChargedBlinkLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCamouflageKnown"><Count Link="EscapeSCVCamouflageLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapePhaseEngineerKnown"><Count Link="EscapeSCVPhaseEngineerLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeCamouflageMenuClear">
+        <OperandArray value="EscapeCamouflageKnown"/>
+        <OperandArray value="EscapeNoTalentMenu"/>
+        <OperandArray value="EscapeChipSelectedCount"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeChipSelectedCount"><Count Link="EscapeSCVChipSelected" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeFortitudeCount"><Count Link="EscapeSCVChipFortitudeLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeSurvivalCount"><Count Link="EscapeSCVChipSurvivalLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeNoChipSelected"><OperandArray index="0" value="EscapeChipSelectedCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeCombatAfterChip"><OperandArray value="EscapeChipSelectedCount"/><OperandArray value="EscapeCombatMenuReady"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeDefenseAfterChip"><OperandArray value="EscapeChipSelectedCount"/><OperandArray value="EscapeDefenseMenuReady"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeSupportAfterChip"><OperandArray value="EscapeChipSelectedCount"/><OperandArray value="EscapeSupportMenuReady"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeEngineeringAfterChip"><OperandArray value="EscapeChipSelectedCount"/><OperandArray value="EscapeEngineeringMenuReady"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeAdvancedAfterChip"><OperandArray value="EscapeChipSelectedCount"/><OperandArray value="EscapeAdvancedMenuReady"/></CRequirementAnd>
+    <CRequirementCountUnit id="EscapeArmoriesQueuedOrBuilt"><Count Link="Armory2" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementNot id="EscapeNoArmoryQueuedOrBuilt"><OperandArray index="0" value="EscapeArmoriesQueuedOrBuilt"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeCompletedEngineeringBay"><Count Link="EngineeringBay2" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementCountUpgrade id="EscapeCountKhaydarinUnlocked"><Flags index="TechTreeCheat" value="0"/><Count Link="EscapeKhaydarinUnlocked" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCountRepairStationUnlocked"><Flags index="TechTreeCheat" value="0"/><Count Link="EscapeRepairStationUnlocked" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUnit id="EscapeCampfireCount"><Count Link="EscapeCampfire" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementNot id="EscapeNoCampfire"><OperandArray index="0" value="EscapeCampfireCount"/></CRequirementNot>
+    <CRequirementCountUpgrade id="EscapeGrenadeKnown"><Count Link="EscapeSCVGrenadeLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeSuperStimKnown"><Count Link="EscapeSCVSuperStimLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCampfireHopeCount"><Count Link="EscapeCampfireHopeLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRecklessCount"><Count Link="EscapeSCVChipRecklessLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRecklessImproveCount"><Count Link="EscapeRecklessCanImprove" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeEngineerCount"><Count Link="EscapeSCVChipEngineerLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeEngineerFastCount"><Count Link="EscapeEngineerFastMode" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeEngineerNotFast"><OperandArray index="0" value="EscapeEngineerFastCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeEngineerCurrentlyRange">
+        <OperandArray value="EscapeEngineerCount"/><OperandArray value="EscapeEngineerNotFast"/>
+        <OperandArray value="EscapeEngineerFastResearchDone"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="EscapeEngineerCurrentlyFast">
+        <OperandArray value="EscapeEngineerCount"/><OperandArray value="EscapeEngineerFastCount"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeConstructorCount"><Count Link="EscapeSCVChipConstructorLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeConstructorBlueprintCount"><Count Link="EscapeConstructorBlueprintReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeElectricCount"><Count Link="EscapeSCVChipElectricLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeElectricTierCount"><Count Link="EscapeElectricTier" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeElectricManualCount"><Count Link="EscapeElectricManualMode" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeElectricCanMark">
+        <OperandArray value="EscapeElectricTierCount"/>
+        <OperandArray value="EscapeElectricManualCount"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeUrgentCount"><Count Link="EscapeSCVChipUrgentLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMinerCount"><Count Link="EscapeSCVChipMinerLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMinerAdvancedCount"><Count Link="EscapeMinerAdvanced" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeWantedCount"><Count Link="EscapeSCVChipWantedLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMechanicalCount"><Count Link="EscapeSCVChipMechanicalLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeMechanicalOverclockCount"><Count Link="EscapeMechanicalOverclockReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUnit id="EscapeMechanicalThorCount"><Count Link="EscapeMechanicalThor" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementNot id="EscapeNoMechanicalThor"><OperandArray index="0" value="EscapeMechanicalThorCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeMechanicalCanQueueThor"><OperandArray value="EscapeMechanicalCount"/><OperandArray value="EscapeNoMechanicalThor"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeAmplifierReadyCount"><Count Link="EscapeAmplifierReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeAmplifierQueuedOrReady"><Count Link="EscapeAmplifierReady" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeAmplifierNotQueuedOrReady"><OperandArray index="0" value="EscapeAmplifierQueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeAmplifierQueuedCount"><Count Link="EscapeAmplifier" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeAmplifierCompleteCount"><Count Link="EscapeAmplifier" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeAmplifierNoBuildQueued">
+        <OperandArray index="0" value="EscapeAmplifierQueuedCount"/>
+        <OperandArray index="1" value="EscapeAmplifierCompleteCount"/>
+    </CRequirementEq>
+    <CRequirementAnd id="EscapeAmplifierReadyUnused">
+        <OperandArray value="EscapeAmplifierReadyCount"/>
+        <OperandArray value="EscapeAmplifierNoBuildQueued"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeAmplifier2ReadyCount"><Count Link="EscapeAmplifier2Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeAmplifier2QueuedOrReady"><Count Link="EscapeAmplifier2Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeAmplifier2NotQueuedOrReady"><OperandArray index="0" value="EscapeAmplifier2QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeAmplifier2QueuedCount"><Count Link="EscapeAmplifier2" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeAmplifier2CompleteCount"><Count Link="EscapeAmplifier2" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeAmplifier2NoBuildQueued"><OperandArray index="0" value="EscapeAmplifier2QueuedCount"/><OperandArray index="1" value="EscapeAmplifier2CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeAmplifier2ReadyUnused"><OperandArray value="EscapeAmplifier2ReadyCount"/><OperandArray value="EscapeAmplifier2NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeAmplifier3ReadyCount"><Count Link="EscapeAmplifier3Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeAmplifier3QueuedOrReady"><Count Link="EscapeAmplifier3Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeAmplifier3NotQueuedOrReady"><OperandArray index="0" value="EscapeAmplifier3QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeAmplifier3QueuedCount"><Count Link="EscapeAmplifier3" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeAmplifier3CompleteCount"><Count Link="EscapeAmplifier3" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeAmplifier3NoBuildQueued"><OperandArray index="0" value="EscapeAmplifier3QueuedCount"/><OperandArray index="1" value="EscapeAmplifier3CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeAmplifier3ReadyUnused"><OperandArray value="EscapeAmplifier3ReadyCount"/><OperandArray value="EscapeAmplifier3NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeTorrentReadyCount"><Count Link="EscapeTorrentReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeTorrentQueuedOrReady"><Count Link="EscapeTorrentReady" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeTorrentNotQueuedOrReady"><OperandArray index="0" value="EscapeTorrentQueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeTorrentQueuedCount"><Count Link="EscapeTorrent" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeTorrentCompleteCount"><Count Link="EscapeTorrent" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeTorrentNoBuildQueued"><OperandArray index="0" value="EscapeTorrentQueuedCount"/><OperandArray index="1" value="EscapeTorrentCompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeTorrentReadyUnused"><OperandArray value="EscapeTorrentReadyCount"/><OperandArray value="EscapeTorrentNoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeRepulsorReadyCount"><Count Link="EscapeRepulsorReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRepulsorQueuedOrReady"><Count Link="EscapeRepulsorReady" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeRepulsorNotQueuedOrReady"><OperandArray index="0" value="EscapeRepulsorQueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeRepulsorQueuedCount"><Count Link="EscapeRepulsor" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeRepulsorCompleteCount"><Count Link="EscapeRepulsor" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeRepulsorNoBuildQueued"><OperandArray index="0" value="EscapeRepulsorQueuedCount"/><OperandArray index="1" value="EscapeRepulsorCompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeRepulsorReadyUnused"><OperandArray value="EscapeRepulsorReadyCount"/><OperandArray value="EscapeRepulsorNoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeRepulsor2ReadyCount"><Count Link="EscapeRepulsor2Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRepulsor2QueuedOrReady"><Count Link="EscapeRepulsor2Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeRepulsor2NotQueuedOrReady"><OperandArray index="0" value="EscapeRepulsor2QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeRepulsor2QueuedCount"><Count Link="EscapeRepulsor2" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeRepulsor2CompleteCount"><Count Link="EscapeRepulsor2" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeRepulsor2NoBuildQueued"><OperandArray index="0" value="EscapeRepulsor2QueuedCount"/><OperandArray index="1" value="EscapeRepulsor2CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeRepulsor2ReadyUnused"><OperandArray value="EscapeRepulsor2ReadyCount"/><OperandArray value="EscapeRepulsor2NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeRepulsor3ReadyCount"><Count Link="EscapeRepulsor3Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeRepulsor3QueuedOrReady"><Count Link="EscapeRepulsor3Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeRepulsor3NotQueuedOrReady"><OperandArray index="0" value="EscapeRepulsor3QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeRepulsor3QueuedCount"><Count Link="EscapeRepulsor3" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeRepulsor3CompleteCount"><Count Link="EscapeRepulsor3" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeRepulsor3NoBuildQueued"><OperandArray index="0" value="EscapeRepulsor3QueuedCount"/><OperandArray index="1" value="EscapeRepulsor3CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeRepulsor3ReadyUnused"><OperandArray value="EscapeRepulsor3ReadyCount"/><OperandArray value="EscapeRepulsor3NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeTorrent2ReadyCount"><Count Link="EscapeTorrent2Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeTorrent2QueuedOrReady"><Count Link="EscapeTorrent2Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeTorrent2NotQueuedOrReady"><OperandArray index="0" value="EscapeTorrent2QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeTorrent2QueuedCount"><Count Link="EscapeTorrent2" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeTorrent2CompleteCount"><Count Link="EscapeTorrent2" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeTorrent2NoBuildQueued"><OperandArray index="0" value="EscapeTorrent2QueuedCount"/><OperandArray index="1" value="EscapeTorrent2CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeTorrent2ReadyUnused"><OperandArray value="EscapeTorrent2ReadyCount"/><OperandArray value="EscapeTorrent2NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeTorrent3ReadyCount"><Count Link="EscapeTorrent3Ready" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeTorrent3QueuedOrReady"><Count Link="EscapeTorrent3Ready" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeTorrent3NotQueuedOrReady"><OperandArray index="0" value="EscapeTorrent3QueuedOrReady"/></CRequirementNot>
+    <CRequirementCountUnit id="EscapeTorrent3QueuedCount"><Count Link="EscapeTorrent3" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementCountUnit id="EscapeTorrent3CompleteCount"><Count Link="EscapeTorrent3" State="CompleteOnly"/></CRequirementCountUnit>
+    <CRequirementEq id="EscapeTorrent3NoBuildQueued"><OperandArray index="0" value="EscapeTorrent3QueuedCount"/><OperandArray index="1" value="EscapeTorrent3CompleteCount"/></CRequirementEq>
+    <CRequirementAnd id="EscapeTorrent3ReadyUnused"><OperandArray value="EscapeTorrent3ReadyCount"/><OperandArray value="EscapeTorrent3NoBuildQueued"/></CRequirementAnd>
+    <CRequirementCountUnit id="EscapeBountyPoolCount"><Count Link="EscapeBountyPool" State="QueuedOrBetter"/></CRequirementCountUnit>
+    <CRequirementNot id="EscapeBountyPoolNotPresent"><OperandArray index="0" value="EscapeBountyPoolCount"/></CRequirementNot>
+    <CRequirementCountBehavior id="EscapeThorOfflineCount"><Count Link="EscapeMechanicalThorOffline" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementNot id="EscapeThorOnline"><OperandArray index="0" value="EscapeThorOfflineCount"/></CRequirementNot>
+    <CRequirementCountUpgrade id="EscapeUrgentGrantReadyCount"><Count Link="EscapeUrgentGrantReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeUrgentGrantSpentCount"><Count Link="EscapeUrgentGrantSpent" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeUrgentGrantNotSpent"><OperandArray index="0" value="EscapeUrgentGrantSpentCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeUrgentGrantUnspent"><OperandArray value="EscapeUrgentGrantReadyCount"/><OperandArray value="EscapeUrgentGrantNotSpent"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapePulseCount"><Count Link="EscapeSCVPulseLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCapacitorCount"><Count Link="EscapeSCVCapacitorLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeResourceScanCount"><Count Link="EscapeSCVResourceScanLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapePlunderCount"><Count Link="EscapeSCVPlunderLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHawthorneLearnedCount"><Count Link="EscapeSCVHawthorneLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHawthorneTier2Count"><Count Link="EscapeHawthorneTier2" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHawthorneTier3Count"><Count Link="EscapeHawthorneTier3" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHawthorneTier2Queued"><Count Link="EscapeHawthorneTier2" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHawthorneTier3Queued"><Count Link="EscapeHawthorneTier3" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeHawthorneNoTier2Queued"><OperandArray index="0" value="EscapeHawthorneTier2Queued"/></CRequirementNot>
+    <CRequirementNot id="EscapeHawthorneNoTier3Queued"><OperandArray index="0" value="EscapeHawthorneTier3Queued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeHawthorneStage1"><OperandArray value="EscapeHawthorneLearnedCount"/><OperandArray value="EscapeHawthorneNoTier2Queued"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeHawthorneStage2"><OperandArray value="EscapeHawthorneTier2Count"/><OperandArray value="EscapeHawthorneNoTier3Queued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeCatfishLearnedCount"><Count Link="EscapeSCVCatfishLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCatfishTier2Count"><Count Link="EscapeCatfishTier2" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCatfishTier3Count"><Count Link="EscapeCatfishTier3" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCatfishTier2Queued"><Count Link="EscapeCatfishTier2" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeCatfishTier3Queued"><Count Link="EscapeCatfishTier3" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeCatfishNoTier2Queued"><OperandArray index="0" value="EscapeCatfishTier2Queued"/></CRequirementNot>
+    <CRequirementNot id="EscapeCatfishNoTier3Queued"><OperandArray index="0" value="EscapeCatfishTier3Queued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeCatfishStage1"><OperandArray value="EscapeCatfishLearnedCount"/><OperandArray value="EscapeCatfishNoTier2Queued"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeCatfishStage2"><OperandArray value="EscapeCatfishTier2Count"/><OperandArray value="EscapeCatfishNoTier3Queued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeBeamCount"><Count Link="EscapeSCVBeamLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeBeamMenuClear"><OperandArray value="EscapeBeamCount"/><OperandArray value="EscapeNoTalentMenu"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeBrokenWindowsCount"><Count Link="EscapeSCVBrokenWindowsLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeBrokenWindowsMenuClear"><OperandArray value="EscapeBrokenWindowsCount"/><OperandArray value="EscapeNoTalentMenu"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeShadowCannonCount"><Count Link="EscapeSCVShadowCannonLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeNetworkCount"><Count Link="EscapeSCVNetworkLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeWarriorLearnedCount"><Count Link="EscapeSCVWarriorLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeWarriorRewardCount"><Count Link="EscapeWarriorReward" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeWarriorStillPending"><OperandArray index="0" value="EscapeWarriorRewardCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeWarriorPendingNode"><OperandArray value="EscapeWarriorLearnedCount"/><OperandArray value="EscapeWarriorStillPending"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeBridgeLearnedCount"><Count Link="EscapeSCVBridgeLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBridgeTier2Count"><Count Link="EscapeBridgeTier2" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBridgeTier3Count"><Count Link="EscapeBridgeTier3" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBridgeTier2Queued"><Count Link="EscapeBridgeTier2" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBridgeTier3Queued"><Count Link="EscapeBridgeTier3" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeBridgeNoTier2Queued"><OperandArray index="0" value="EscapeBridgeTier2Queued"/></CRequirementNot>
+    <CRequirementNot id="EscapeBridgeNoTier3Queued"><OperandArray index="0" value="EscapeBridgeTier3Queued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeBridgeStage1"><OperandArray value="EscapeBridgeLearnedCount"/><OperandArray value="EscapeBridgeNoTier2Queued"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeBridgeStage2"><OperandArray value="EscapeBridgeTier2Count"/><OperandArray value="EscapeBridgeNoTier3Queued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeLongBlinkKnown"><Count Link="EscapeSCVLongBlinkLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeLongBlinkWhenNoMenu">
+        <OperandArray value="EscapeLongBlinkKnown"/>
+        <OperandArray value="EscapeNoTalentMenu"/>
+        <OperandArray value="EscapeChipSelectedCount"/>
+    </CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeAlarakKnown"><Count Link="EscapeSCVAlarakLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeNovaKnown"><Count Link="EscapeSCVNovaLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeHeroIsActive"><Count Link="EscapeHeroActive" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeAlarakIsCooling"><Count Link="EscapeAlarakCooling" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeNovaIsCooling"><Count Link="EscapeNovaCooling" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeNoActiveHero"><OperandArray index="0" value="EscapeHeroIsActive"/></CRequirementNot>
+    <CRequirementNot id="EscapeAlarakNotCooling"><OperandArray index="0" value="EscapeAlarakIsCooling"/></CRequirementNot>
+    <CRequirementNot id="EscapeNovaNotCooling"><OperandArray index="0" value="EscapeNovaIsCooling"/></CRequirementNot>
+    <CRequirementAnd id="EscapeAlarakWhenNoMenu">
+        <OperandArray value="EscapeAlarakKnown"/><OperandArray value="EscapeNoTalentMenu"/><OperandArray value="EscapeChipSelectedCount"/>
+    </CRequirementAnd>
+    <CRequirementAnd id="EscapeAlarakReady"><OperandArray value="EscapeAlarakKnown"/><OperandArray value="EscapeNoActiveHero"/><OperandArray value="EscapeAlarakNotCooling"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeNovaReady"><OperandArray value="EscapeNovaKnown"/><OperandArray value="EscapeNoActiveHero"/><OperandArray value="EscapeNovaNotCooling"/></CRequirementAnd>
+    <CRequirementCountBehavior id="EscapeNovaIsCloaked"><Count Link="EscapeNovaCloaked" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeNovaIsPreparing"><Count Link="EscapeNovaCloakPreparing" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeNovaIsInFury"><Count Link="EscapeNovaFuryActive" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementOr id="EscapeNovaCloakBusy"><OperandArray value="EscapeNovaIsCloaked"/><OperandArray value="EscapeNovaIsPreparing"/></CRequirementOr>
+    <CRequirementNot id="EscapeNovaCanCloak"><OperandArray index="0" value="EscapeNovaCloakBusy"/></CRequirementNot>
+    <CRequirementNot id="EscapeNovaIsNotInFury"><OperandArray index="0" value="EscapeNovaIsInFury"/></CRequirementNot>
+    <CRequirementCountBehavior id="EscapeSupplyIsLocked"><Count Link="EscapeSupplyLocked" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountUpgrade id="EscapeWantedScepterCount"><Count Link="EscapeScepter" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeWantedWithScepter"><OperandArray value="EscapeWantedCount"/><OperandArray value="EscapeWantedScepterCount"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeRecklessDoubleChip"><Count Link="EscapeSCVChipRecklessLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeRecklessWithScepter"><OperandArray value="EscapeRecklessDoubleChip"/><OperandArray value="EscapeWantedScepterCount"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeEngineerBurstCount"><Count Link="EscapeEngineerBurstLearned" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementAnd id="EscapeEngineerBurstPowered"><OperandArray value="EscapeEngineerCount"/><OperandArray value="EscapeWantedScepterCount"/><OperandArray value="EscapeEngineerBurstCount"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeEngineerBurstQueued"><Count Link="EscapeEngineerBurstLearned" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeEngineerBurstUnqueued"><OperandArray index="0" value="EscapeEngineerBurstQueued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeEngineerCanResearchBurst"><OperandArray value="EscapeEngineerCount"/><OperandArray value="EscapeWantedScepterCount"/><OperandArray value="EscapeEngineerBurstUnqueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeConstructorInsuranceResearchGate"><Count Link="EscapeConstructorInsuranceReady" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeConstructorRepairQueued"><Count Link="EscapeConstructorEmergencyRepair" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeConstructorRebootQueued"><Count Link="EscapeConstructorCriticalReboot" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeConstructorRepairNotQueued"><OperandArray index="0" value="EscapeConstructorRepairQueued"/></CRequirementNot>
+    <CRequirementNot id="EscapeConstructorRebootNotQueued"><OperandArray index="0" value="EscapeConstructorRebootQueued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeConstructorCanResearchRepair"><OperandArray value="EscapeConstructorInsuranceResearchGate"/><OperandArray value="EscapeConstructorRepairNotQueued"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeConstructorCanResearchReboot"><OperandArray value="EscapeConstructorInsuranceResearchGate"/><OperandArray value="EscapeConstructorRebootNotQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeConstructorArchitectCount"><Count Link="EscapeConstructorArchitect" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeStructureGearNoStaff"><OperandArray index="0" value="EscapeWantedScepterCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeStructureGearStandardGate"><OperandArray value="EscapeConstructorArchitectCount"/><OperandArray value="EscapeStructureGearNoStaff"/></CRequirementAnd>
+    <CRequirementAnd id="EscapeStructureGearStaffGate"><OperandArray value="EscapeConstructorArchitectCount"/><OperandArray value="EscapeWantedScepterCount"/></CRequirementAnd>
+    <CRequirementNot id="EscapeConstructorNotArchitect"><OperandArray index="0" value="EscapeConstructorArchitectCount"/></CRequirementNot>
+    <CRequirementAnd id="EscapeConstructorBeforeArchitectGate"><OperandArray value="EscapeConstructorCount"/><OperandArray value="EscapeConstructorNotArchitect"/></CRequirementAnd>
+    <CRequirementCountBehavior id="EscapeTorrentAmmoCount"><Count Link="EscapeTorrentAmmo" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeTorrentHomingCount"><Count Link="EscapeTorrentHomingAmmo" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeTorrentRocketCount"><Count Link="EscapeTorrentRocketAmmo" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementLT id="EscapeTorrentAmmoBelow8"><OperandArray index="0" value="EscapeTorrentAmmoCount"/><OperandArray index="1" value="8"/></CRequirementLT>
+    <CRequirementLT id="EscapeTorrentAmmoBelow16"><OperandArray index="0" value="EscapeTorrentAmmoCount"/><OperandArray index="1" value="16"/></CRequirementLT>
+    <CRequirementLT id="EscapeTorrentHomingBelow2"><OperandArray index="0" value="EscapeTorrentHomingCount"/><OperandArray index="1" value="2"/></CRequirementLT>
+    <CRequirementLT id="EscapeTorrentRocketBelow1"><OperandArray index="0" value="EscapeTorrentRocketCount"/><OperandArray index="1" value="1"/></CRequirementLT>
+    <CRequirementCountUpgrade id="EscapeDefenseTrackingCount"><Count Link="HiSecAutoTracking" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeBunkerTrackingQueued"><Count Link="EscapeBunkerActiveTracking" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeBunkerTrackingNotQueued"><OperandArray index="0" value="EscapeBunkerTrackingQueued"/></CRequirementNot>
+    <CRequirementCountBehavior id="EscapeMissileInRetrofit"><Count Link="EscapeMissileRetrofitWork" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeMissileRetrofitted"><Count Link="EscapeMissileRetrofitDone" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementOr id="EscapeMissileRetrofitStarted"><OperandArray value="EscapeMissileInRetrofit"/><OperandArray value="EscapeMissileRetrofitted"/></CRequirementOr>
+    <CRequirementNot id="EscapeMissileRetrofitNotStarted"><OperandArray index="0" value="EscapeMissileRetrofitStarted"/></CRequirementNot>
+    <CRequirementCountBehavior id="EscapeRetrofitUnderConstruction"><Count Link="UnderConstruction" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementNot id="EscapeRetrofitBuilt"><OperandArray index="0" value="EscapeRetrofitUnderConstruction"/></CRequirementNot>
+    <CRequirementAnd id="EscapeMissileRetrofitReady"><OperandArray value="EscapeMissileRetrofitNotStarted"/><OperandArray value="EscapeRetrofitBuilt"/></CRequirementAnd>
+    <CRequirementCountBehavior id="EscapeInfernoInRetrofit"><Count Link="EscapeInfernoRetrofitWork" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementCountBehavior id="EscapeInfernoRetrofitted"><Count Link="EscapeInfernoRetrofitDone" State="CompleteOnlyAtUnit"/></CRequirementCountBehavior>
+    <CRequirementOr id="EscapeInfernoRetrofitStarted"><OperandArray value="EscapeInfernoInRetrofit"/><OperandArray value="EscapeInfernoRetrofitted"/></CRequirementOr>
+    <CRequirementNot id="EscapeInfernoRetrofitNotStarted"><OperandArray index="0" value="EscapeInfernoRetrofitStarted"/></CRequirementNot>
+    <CRequirementAnd id="EscapeInfernoRetrofitReady"><OperandArray value="EscapeInfernoRetrofitNotStarted"/><OperandArray value="EscapeRetrofitBuilt"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeEngineerFastResearchDone"><Count Link="EscapeEngineerFastResearch" State="CompleteOnly"/></CRequirementCountUpgrade>
+    <CRequirementCountUpgrade id="EscapeEngineerFastResearchQueued"><Count Link="EscapeEngineerFastResearch" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeEngineerFastResearchNotQueued"><OperandArray index="0" value="EscapeEngineerFastResearchQueued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeEngineerFastResearchGate"><OperandArray value="EscapeEngineerCount"/><OperandArray value="EscapeEngineerFastResearchNotQueued"/></CRequirementAnd>
+    <CRequirementCountUpgrade id="EscapeMechanicalAdvancedQueued"><Count Link="EscapeMechanicalAdvancedRetrofit" State="QueuedOrBetter"/></CRequirementCountUpgrade>
+    <CRequirementNot id="EscapeMechanicalAdvancedNotQueued"><OperandArray index="0" value="EscapeMechanicalAdvancedQueued"/></CRequirementNot>
+    <CRequirementAnd id="EscapeMechanicalAdvancedGate"><OperandArray value="EscapeMechanicalCount"/><OperandArray value="EscapeMechanicalAdvancedNotQueued"/></CRequirementAnd>
+</Catalog>

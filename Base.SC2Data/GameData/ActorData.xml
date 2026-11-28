@@ -1,0 +1,2405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CActorModel id="GenericAttackDamageModel2" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel3" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel32" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel322" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel3222" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel323" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel33" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel332" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel34" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel4" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel42" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel422" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel43" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel5" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel52" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackDamageModel6" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorSound id="GenericAttackDamageSound2" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound3" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound32" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound322" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound3222" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound323" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound33" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound332" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound34" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound4" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound42" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound422" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound43" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound5" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound52" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackDamageSound6" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorModel id="GenericAttackImpactModel2" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel3" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel32" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel322" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel3222" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel323" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel33" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel332" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel34" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel4" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel42" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel422" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel43" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel5" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel52" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackImpactModel6" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorSound id="GenericAttackImpactSound2" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound3" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound32" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound322" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound3222" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound323" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound33" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound332" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound34" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound4" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound42" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound422" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound43" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound5" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound52" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackImpactSound6" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorModel id="GenericAttackLaunchModel2" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel3" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel32" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel322" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel3222" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel323" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel33" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel332" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel34" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel4" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel42" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel422" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel43" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel5" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel52" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorModel id="GenericAttackLaunchModel6" parent="ModelAnimationStyleOneShotNoOrphan">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Inherits index="Visibility" value="1"/>
+        <Model value="GenericAttackModel"/>
+        <ModelFlags index="AllowHitTest" value="0"/>
+    </CActorModel>
+    <CActorSound id="GenericAttackLaunchSound2" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound3" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound32" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound322" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound3222" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound323" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound33" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound332" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound34" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound4" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound42" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound422" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound43" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound5" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound52" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorSound id="GenericAttackLaunchSound6" parent="SoundOneShot">
+        <Flags index="SuppressCreationErrors" value="1"/>
+        <Sound value="GenericAttackSound"/>
+    </CActorSound>
+    <CActorUnit id="Marine2" parent="GenericUnitBase" unitName="Marine2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine2; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath2" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast2"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid2" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat2" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate2" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire2" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow3" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow3" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow3" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow3" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible3" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow2" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll2" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll2" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PortraitModel value="MarinePortrait2"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack,Execute" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Marine_Ready"/>
+        <SoundArray index="Help" value="Marine_Help"/>
+        <SoundArray index="What" value="Marine_What"/>
+        <SoundArray index="Yes" value="Marine_Yes"/>
+        <SoundArray index="Attack" value="Marine_Attack"/>
+        <SoundArray index="Pissed" value="Marine_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine3" parent="GenericUnitBase" unitName="Marine">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine3"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine3"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath3" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast3"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid3" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat3" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate3" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire3" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow4" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow4" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow4" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow4" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible4" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow3" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll3" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll3" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine3"/>
+        <PortraitModel value="MarinePortrait3"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack2,0" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine3"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine32" parent="GenericUnitBase" unitName="Marine">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine32"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine32"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath32" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast32"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid32" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat32" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate32" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire32" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow42" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow42" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow42" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow42" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible42" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow32" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll32" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll32" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine32"/>
+        <PortraitModel value="MarinePortrait32"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack2,0" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine32"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine322" parent="GenericUnitBase" unitName="Marine2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine2; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine322"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine322"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath322" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast322"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid322" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat322" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate322" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire322" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow422" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow422" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow422" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow422" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible422" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow322" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll322" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll322" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine322"/>
+        <PortraitModel value="MarinePortrait322"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack2,0" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine322"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Marine_Ready"/>
+        <SoundArray index="Help" value="Marine_Help"/>
+        <SoundArray index="What" value="Marine_What"/>
+        <SoundArray index="Yes" value="Marine_Yes"/>
+        <SoundArray index="Attack" value="Marine_Attack"/>
+        <SoundArray index="Pissed" value="Marine_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine33" parent="GenericUnitBase" unitName="Marine2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine2; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine33"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine33"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath33" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast33"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid33" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat33" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate33" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire33" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow43" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow43" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow43" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow43" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible43" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow33" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll33" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll33" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine33"/>
+        <PortraitModel value="MarinePortrait33"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack2,0" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine33"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Marine_Ready"/>
+        <SoundArray index="Help" value="Marine_Help"/>
+        <SoundArray index="What" value="Marine_What"/>
+        <SoundArray index="Yes" value="Marine_Yes"/>
+        <SoundArray index="Attack" value="Marine_Attack"/>
+        <SoundArray index="Pissed" value="Marine_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine4" parent="GenericUnitBase" unitName="Marine">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine4"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine4"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath4" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast4"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid4" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat4" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate4" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire4" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow5" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow5" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow5" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow5" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible5" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow4" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll4" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll4" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine4"/>
+        <PortraitModel value="MarinePortrait4"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack,Execute" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine4"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine42" parent="GenericUnitBase" unitName="Marine2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine2; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine42"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine42"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath42" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast42"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid42" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat42" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate42" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire42" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow52" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow52" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow52" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow52" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible52" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow42" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll42" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll42" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine42"/>
+        <PortraitModel value="MarinePortrait42"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack,Execute" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine42"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Marine_Ready"/>
+        <SoundArray index="Help" value="Marine_Help"/>
+        <SoundArray index="What" value="Marine_What"/>
+        <SoundArray index="Yes" value="Marine_Yes"/>
+        <SoundArray index="Attack" value="Marine_Attack"/>
+        <SoundArray index="Pissed" value="Marine_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorUnit id="Marine5" parent="GenericUnitBase" unitName="Marine2">
+        <Aliases value="_UnitSmall"/>
+        <Macros value="UnloadDropAnim"/>
+        <Macros value="PhysicsDeathsSwarmGround"/>
+        <Macros value="TerrainSquibAnimations"/>
+        <On Terms="ActorCreation; ValidatePlayer NoMarineShield" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Upgrade.ShieldWall.Add" Send="AnimClear Cover"/>
+        <On Terms="Upgrade.ShieldWall.Remove" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="UnitDeath.Marine2; AnimPlaying Cover" Target="_DeathModel" Send="AnimPlay Cover Cover PlayForever 0.000000"/>
+        <On Terms="Abil.attack.ReadyStart" Send="AnimGroupApply Ready"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation GE 20.000000" Send="AnimBracketStart Attack Attack,Superior"/>
+        <On Terms="WeaponStart.*.AttackStart; WeaponTargetElevation LE -20.000000" Send="AnimBracketStart Attack Attack,Inferior"/>
+        <On Terms="WeaponStart.*.AttackStart" Send="AnimBracketStart Attack Attack"/>
+        <On Terms="WeaponStop.*.AttackStop" Send="AnimBracketStop Attack"/>
+        <On Terms="Abil.attack.ReadyStop" Send="AnimGroupRemove Ready"/>
+        <On Terms="ModelEvent; ModelEventName SquibStart" Send="Create MarineCheerSquib"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="ModelEvent; ModelEventName SquibStop" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquib" Send="Destroy"/>
+        <On Terms="AnimDone; AnimName Cheer" Target="MarineCheerSquibSound" Send="Destroy"/>
+        <On Terms="UnitHeightUpdate.*.Land" Send="Create Marine_Land"/>
+        <Model value="Marine5"/>
+        <ModelFlags index="OutlineEmitter" value="1"/>
+        <BuildModel value="Marine5"/>
+        <DeathArray index="Normal" ModelLink="MarineDeath5" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathArray index="Blast" ModelLink="MarineDeathBlast5"/>
+        <DeathArray index="Disintegrate" ModelLink="MarineDeathAcid5" SoundLink="Uni_DeathFXAcid"/>
+        <DeathArray index="Eat" AnimProps="Stand" ModelLink="MarineDeathEat5" SoundLink="Marine_DeathFXEat"/>
+        <DeathArray index="Eviscerate" ModelLink="MarineDeathEviscerate5" SoundLink="Marine_DeathFXEviscerate"/>
+        <DeathArray index="Fire" ModelLink="MarineDeathFire5" SoundLink="Marine_DeathFXFire"/>
+        <DeathArray index="Silentkill" SoundLink="Uni_DeathFXSilentKill"/>
+        <DeathArray index="Squish" SoundLink="Marine_DeathFXBloodSpray"/>
+        <DeathCustoms index="0" ModelLink="ZergSmallUnitDeathLow6" Name="AntiGravGeneric"/>
+        <DeathCustoms index="1" ModelLink="ProtossSmallUnitDeathLow6" Name="AntiGravProtoss"/>
+        <DeathCustoms index="2" ModelLink="TerranSmallUnitDeathLow6" Name="AntiGravTerran"/>
+        <DeathCustoms index="3" ModelLink="ZergSmallUnitDeathLow6" Name="AntiGravZerg"/>
+        <DeathCustoms index="4" ModelLink="Invisible6" Name="Vortex"/>
+        <DeathCustoms ModelLink="TerranSmallBiologicalUnitDeathLow5" Name="AntiGravTerran"/>
+        <DeathCustoms ModelLink="MarineDeathRagdoll5" Name="RagdollBasic">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollSiegeTank" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollNuke" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollFire" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Fire"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollAcid" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollBaneling" InheritsFrom="RagdollBasic">
+            <BodySquibs Name="Acid"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollUltraUnburrow" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms ActorModel="SpineCrawlerHurlDeathRagdollBloodPrevent" ModelLink="MarineDeathRagdoll5" Name="RagdollSpineCrawlerHurl">
+            <BodySquibs Name="None"/>
+        </DeathCustoms>
+        <DeathCustoms Name="RagdollOverkillDPRH" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollOverkillDOI" InheritsFrom="RagdollBasic"/>
+        <DeathCustoms Name="RagdollMidair" InheritsFrom="RagdollBasic"/>
+        <DeathActorModel value="UnitDeathModelWithDeathMotionGround"/>
+        <PlacementModel value="Marine5"/>
+        <PortraitModel value="MarinePortrait5"/>
+        <StandAnimTurnTime value="4"/>
+        <TerrainSquibs>
+            <MovementDistance value="0.150000,0.150000"/>
+            <IdlePeriod value="0.100000,0.250000"/>
+            <RangeUp value="0.600000"/>
+            <RangeDown value="0.600000"/>
+            <AttachQuery Methods="AMFilterCenter"/>
+            <Visuals TerrainPhysicsMaterial="Water" ActorModel="TerrainSquibHarnessContinuous" ModelLink="WaterRippleSmall"/>
+        </TerrainSquibs>
+        <WalkAnimMoveSpeed value="2.25"/>
+        <AbilSoundArray AbilCmd="Stimpack,Execute" Sound="Marine_StimPackVO"/>
+        <BarOffset value="40"/>
+        <BarWidth value="36"/>
+        <GlossaryAnim value="Spell"/>
+        <GroupIcon>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </GroupIcon>
+        <HeroIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <HighlightTooltip value="Unit/Name/Marine5"/>
+        <LifeArmorIcon value="Assets\Textures\btn-upgrade-terran-infantryarmorlevel0.dds"/>
+        <SoundArray index="Ready" value="Marine_Ready"/>
+        <SoundArray index="Help" value="Marine_Help"/>
+        <SoundArray index="What" value="Marine_What"/>
+        <SoundArray index="Yes" value="Marine_Yes"/>
+        <SoundArray index="Attack" value="Marine_Attack"/>
+        <SoundArray index="Pissed" value="Marine_Pissed"/>
+        <UnitIcon value="Assets\Textures\btn-unit-terran-marine.dds"/>
+        <Wireframe>
+            <Image value="Assets\Textures\Wireframe-Terran-Marine.dds"/>
+        </Wireframe>
+    </CActorUnit>
+    <CActorAction id="MarineAttack2" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch2" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel3"/>
+        <LaunchSound value="GenericAttackLaunchSound3"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch2" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel3"/>
+        <ContainerSound value="GenericAttackLaunchSound3"/>
+        <ImpactMap index="None" Model="MarineAttackImpact2" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact2"/>
+        <ImpactModel value="GenericAttackImpactModel3"/>
+        <ImpactSound value="GenericAttackImpactSound3"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel3"/>
+        <DamageSound value="GenericAttackDamageSound3"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack22" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch22" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel32"/>
+        <LaunchSound value="GenericAttackLaunchSound32"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch22" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel32"/>
+        <ContainerSound value="GenericAttackLaunchSound32"/>
+        <ImpactMap index="None" Model="MarineAttackImpact22" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact22"/>
+        <ImpactModel value="GenericAttackImpactModel32"/>
+        <ImpactSound value="GenericAttackImpactSound32"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel32"/>
+        <DamageSound value="GenericAttackDamageSound32"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack222" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch222" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel322"/>
+        <LaunchSound value="GenericAttackLaunchSound322"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch222" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel322"/>
+        <ContainerSound value="GenericAttackLaunchSound322"/>
+        <ImpactMap index="None" Model="MarineAttackImpact222" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact222"/>
+        <ImpactModel value="GenericAttackImpactModel322"/>
+        <ImpactSound value="GenericAttackImpactSound322"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel322"/>
+        <DamageSound value="GenericAttackDamageSound322"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack2222" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch2222" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel3222"/>
+        <LaunchSound value="GenericAttackLaunchSound3222"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch2222" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel3222"/>
+        <ContainerSound value="GenericAttackLaunchSound3222"/>
+        <ImpactMap index="None" Model="MarineAttackImpact2222" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact2222"/>
+        <ImpactModel value="GenericAttackImpactModel3222"/>
+        <ImpactSound value="GenericAttackImpactSound3222"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel3222"/>
+        <DamageSound value="GenericAttackDamageSound3222"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack223" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch223" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel323"/>
+        <LaunchSound value="GenericAttackLaunchSound323"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch223" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel323"/>
+        <ContainerSound value="GenericAttackLaunchSound323"/>
+        <ImpactMap index="None" Model="MarineAttackImpact223" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact223"/>
+        <ImpactModel value="GenericAttackImpactModel323"/>
+        <ImpactSound value="GenericAttackImpactSound323"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel323"/>
+        <DamageSound value="GenericAttackDamageSound323"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack23" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch23" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel33"/>
+        <LaunchSound value="GenericAttackLaunchSound33"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch23" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel33"/>
+        <ContainerSound value="GenericAttackLaunchSound33"/>
+        <ImpactMap index="None" Model="MarineAttackImpact23" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact23"/>
+        <ImpactModel value="GenericAttackImpactModel33"/>
+        <ImpactSound value="GenericAttackImpactSound33"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel33"/>
+        <DamageSound value="GenericAttackDamageSound33"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack232" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch232" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel332"/>
+        <LaunchSound value="GenericAttackLaunchSound332"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch232" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel332"/>
+        <ContainerSound value="GenericAttackLaunchSound332"/>
+        <ImpactMap index="None" Model="MarineAttackImpact232" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact232"/>
+        <ImpactModel value="GenericAttackImpactModel332"/>
+        <ImpactSound value="GenericAttackImpactSound332"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel332"/>
+        <DamageSound value="GenericAttackDamageSound332"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack24" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch24" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel34"/>
+        <LaunchSound value="GenericAttackLaunchSound34"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch24" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel34"/>
+        <ContainerSound value="GenericAttackLaunchSound34"/>
+        <ImpactMap index="None" Model="MarineAttackImpact24" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact24"/>
+        <ImpactModel value="GenericAttackImpactModel34"/>
+        <ImpactSound value="GenericAttackImpactSound34"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel34"/>
+        <DamageSound value="GenericAttackDamageSound34"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack3" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch3" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel4"/>
+        <LaunchSound value="GenericAttackLaunchSound4"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch3" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel4"/>
+        <ContainerSound value="GenericAttackLaunchSound4"/>
+        <ImpactMap index="None" Model="MarineAttackImpact3" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact3"/>
+        <ImpactModel value="GenericAttackImpactModel4"/>
+        <ImpactSound value="GenericAttackImpactSound4"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel4"/>
+        <DamageSound value="GenericAttackDamageSound4"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack32" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch32" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel42"/>
+        <LaunchSound value="GenericAttackLaunchSound42"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch32" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel42"/>
+        <ContainerSound value="GenericAttackLaunchSound42"/>
+        <ImpactMap index="None" Model="MarineAttackImpact32" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact32"/>
+        <ImpactModel value="GenericAttackImpactModel42"/>
+        <ImpactSound value="GenericAttackImpactSound42"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel42"/>
+        <DamageSound value="GenericAttackDamageSound42"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack322" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch322" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel422"/>
+        <LaunchSound value="GenericAttackLaunchSound422"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch322" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel422"/>
+        <ContainerSound value="GenericAttackLaunchSound422"/>
+        <ImpactMap index="None" Model="MarineAttackImpact322" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact322"/>
+        <ImpactModel value="GenericAttackImpactModel422"/>
+        <ImpactSound value="GenericAttackImpactSound422"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel422"/>
+        <DamageSound value="GenericAttackDamageSound422"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack33" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch33" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel43"/>
+        <LaunchSound value="GenericAttackLaunchSound43"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch33" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel43"/>
+        <ContainerSound value="GenericAttackLaunchSound43"/>
+        <ImpactMap index="None" Model="MarineAttackImpact33" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact33"/>
+        <ImpactModel value="GenericAttackImpactModel43"/>
+        <ImpactSound value="GenericAttackImpactSound43"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel43"/>
+        <DamageSound value="GenericAttackDamageSound43"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack4" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch4" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel5"/>
+        <LaunchSound value="GenericAttackLaunchSound5"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch4" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel5"/>
+        <ContainerSound value="GenericAttackLaunchSound5"/>
+        <ImpactMap index="None" Model="MarineAttackImpact4" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact4"/>
+        <ImpactModel value="GenericAttackImpactModel5"/>
+        <ImpactSound value="GenericAttackImpactSound5"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel5"/>
+        <DamageSound value="GenericAttackDamageSound5"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack42" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch42" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel52"/>
+        <LaunchSound value="GenericAttackLaunchSound52"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch42" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel52"/>
+        <ContainerSound value="GenericAttackLaunchSound52"/>
+        <ImpactMap index="None" Model="MarineAttackImpact42" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact42"/>
+        <ImpactModel value="GenericAttackImpactModel52"/>
+        <ImpactSound value="GenericAttackImpactSound52"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel52"/>
+        <DamageSound value="GenericAttackDamageSound52"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorAction id="MarineAttack5" parent="GenericAttack" effectAttack="GuassRifle">
+        <LaunchAssets Model="MarineAttackLaunch5" Sound="Marine_AttackLaunch"/>
+        <LaunchModel value="GenericAttackLaunchModel6"/>
+        <LaunchSound value="GenericAttackLaunchSound6"/>
+        <ContainerAssets Model="MarineBunkerAttackLaunch5" Sound="Marine_BunkerAttackLaunch"/>
+        <ContainerModel value="GenericAttackLaunchModel6"/>
+        <ContainerSound value="GenericAttackLaunchSound6"/>
+        <ImpactMap index="None" Model="MarineAttackImpact5" Sound="Marine_AttackImpact"/>
+        <ImpactMap index="Flesh" ModelReaction="BloodTargetImpact5"/>
+        <ImpactModel value="GenericAttackImpactModel6"/>
+        <ImpactSound value="GenericAttackImpactSound6"/>
+        <DamageMap index="None" Sound=""/>
+        <DamageModel value="GenericAttackDamageModel6"/>
+        <DamageSound value="GenericAttackDamageSound6"/>
+        <AcquisitionYawHalfArc value="10.000000"/>
+        <AcquisitionPitchHalfArc value="15.000000"/>
+        <AccuracyHalfArc value="5.000000"/>
+    </CActorAction>
+    <CActorSound id="Marine_Death2" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine2; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death3" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death32" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death322" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine2; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death33" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine2; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death4" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death42" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine2; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorSound id="Marine_Death5" parent="SoundOneShot">
+        <On Terms="UnitDeath.Marine2; PassChance 100.000000" Send="Create"/>
+        <Sound value="Marine_Death"/>
+    </CActorSound>
+    <CActorUnit id="SCV2" parent="SCV" unitName="SCV2">
+        <EventDataFootprint Actor="UnitFootprint" Model="SCVFootprint"/>
+        <On index="0" Terms="UnitBirth.SCV2"/>
+        <On index="1" Terms="UnitBirth.SCV2"/>
+        <On index="2" Terms="UnitRevive.SCV2"/>
+        <On index="3" Terms="UnitRevive.SCV2"/>
+        <On index="4" Terms="UnitConstruction.SCV2.Start"/>
+        <On index="5" Terms="UnitConstruction.SCV2.Finish"/>
+        <On index="69" Terms="Abil.SCVHarvest2.Start"/>
+        <On index="70" Terms="Abil.SCVHarvest2.Stop"/>
+        <On index="71" Terms="Abil.SCVHarvest2.Stop"/>
+        <On index="75" Terms="Abil.Repair2.SourceChannelStart"/>
+        <On index="76" Terms="Abil.Repair2.SourceChannelStop"/>
+        <On index="77" Terms="Abil.Repair2.SourceChannelStop"/>
+        <On index="89" Terms="Abil.SCVHarvest2.Start"/>
+        <On index="91" Terms="Confirmation.SCV2.Start"/>
+        <HighlightTooltip value="Unit/Name/SCV2"/>
+    </CActorUnit>
+    <CActorAction id="SCVAttack2" parent="GenericAttack" effectAttack="FusionCutter2">
+        <LaunchAssets Model="SCVAttackLaunch2"/>
+        <LaunchModel value="GenericAttackLaunchModel2"/>
+        <LaunchSound value="GenericAttackLaunchSound2"/>
+        <ContainerModel value="GenericAttackLaunchModel2"/>
+        <ContainerSound value="GenericAttackLaunchSound2"/>
+        <ImpactModel value="GenericAttackImpactModel2"/>
+        <ImpactSound value="GenericAttackImpactSound2"/>
+        <DamageModel value="GenericAttackDamageModel2"/>
+        <DamageSound value="GenericAttackDamageSound2"/>
+        <ShieldFlashType value="Header"/>
+    </CActorAction>
+    <CActorUnit id="Armory2" parent="Armory" unitName="Armory2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="ArmoryFootprint"/>
+        <On index="0" Terms="UnitBirth.Armory2"/>
+        <On index="1" Terms="UnitBirth.Armory2"/>
+        <On index="2" Terms="UnitRevive.Armory2"/>
+        <On index="3" Terms="UnitRevive.Armory2"/>
+        <On index="4" Terms="UnitConstruction.Armory2.Start"/>
+        <On index="5" Terms="UnitConstruction.Armory2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Armory2.Start"/>
+        <On index="70" Terms="UnitConstruction.Armory2.Start"/>
+        <On index="71" Terms="UnitConstruction.Armory2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Armory2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Armory2.Start"/>
+        <On index="74" Terms="UnitBirth.Armory2.Normal"/>
+        <On index="75" Terms="UnitBirth.Armory2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Armory2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Armory2"/>
+        <HighlightTooltip value="Unit/Name/Armory2"/>
+    </CActorUnit>
+    <CActorUnit id="Barracks2" parent="Barracks" unitName="Barracks2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="BarracksFootprint"/>
+        <DeathCustoms ModelLink="BarracksFlyDeath" SoundLink="Barracks_Explode" Name="Flying"/>
+        <On index="0" Terms="UnitBirth.Barracks2"/>
+        <On index="1" Terms="UnitBirth.Barracks2"/>
+        <On index="2" Terms="UnitRevive.Barracks2"/>
+        <On index="3" Terms="UnitRevive.Barracks2"/>
+        <On index="4" Terms="UnitConstruction.Barracks2.Start"/>
+        <On index="5" Terms="UnitConstruction.Barracks2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Barracks2.Start"/>
+        <On index="70" Terms="UnitConstruction.Barracks2.Start"/>
+        <On index="71" Terms="UnitConstruction.Barracks2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Barracks2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Barracks2.Start"/>
+        <On index="74" Terms="UnitBirth.Barracks2.Normal"/>
+        <On index="75" Terms="UnitBirth.Barracks2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Barracks2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Barracks2"/>
+        <On index="80" Terms="UnitBirth.Barracks2Flying"/>
+        <On index="81" Terms="UnitBirth.Barracks2Flying"/>
+        <On index="82" Terms="UnitBirth.Barracks2Flying"/>
+        <On index="83" Terms="UnitBirth.Barracks2Flying"/>
+        <On index="84" Terms="AbilMorph.*.Start; MorphFrom Barracks2; MorphTo Barracks2Flying"/>
+        <On index="85" Terms="AbilMorph.*.Start; MorphFrom Barracks2; MorphTo Barracks2Flying"/>
+        <On index="86" Terms="AbilMorph.*.Start; MorphFrom Barracks2; MorphTo Barracks2Flying"/>
+        <On index="87" Terms="AbilMorph.*.Start; MorphFrom Barracks2; MorphTo Barracks2Flying"/>
+        <On index="88" Terms="AbilMorph.*.Start; MorphFrom Barracks2; MorphTo Barracks2Flying; ScopeContains GroundLocalSelection"/>
+        <On index="89" Terms="AbilMorph.*.Start; MorphFrom Barracks2Flying; MorphTo Barracks2"/>
+        <On index="90" Terms="AbilMorph.*.Start; MorphFrom Barracks2Flying; MorphTo Barracks2"/>
+        <On index="91" Terms="AbilMorph.*.Start; MorphFrom Barracks2Flying; MorphTo Barracks2"/>
+        <On index="92" Terms="AbilMorph.*.Start; MorphFrom Barracks2Flying; MorphTo Barracks2; ScopeContains FlyerHelperSplat; HasStatus FlyerHelper"/>
+        <On index="93" Terms="AbilMorph.*.Finish; MorphFrom Barracks2Flying; MorphTo Barracks2"/>
+        <On index="94" Terms="AbilMorph.*.Finish; MorphFrom Barracks2Flying; MorphTo Barracks2"/>
+        <HighlightTooltip value="Unit/Name/Barracks2"/>
+    </CActorUnit>
+    <CActorUnit id="Bunker2" parent="Bunker" unitName="Bunker2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="BunkerFootprint"/>
+        <On index="0" Terms="UnitBirth.Bunker2"/>
+        <On index="1" Terms="UnitBirth.Bunker2"/>
+        <On index="2" Terms="UnitRevive.Bunker2"/>
+        <On index="3" Terms="UnitRevive.Bunker2"/>
+        <On index="4" Terms="UnitConstruction.Bunker2.Start"/>
+        <On index="5" Terms="UnitConstruction.Bunker2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Bunker2.Start"/>
+        <On index="70" Terms="UnitConstruction.Bunker2.Start"/>
+        <On index="71" Terms="UnitConstruction.Bunker2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Bunker2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Bunker2.Start"/>
+        <On index="74" Terms="UnitBirth.Bunker2.Normal"/>
+        <On index="75" Terms="UnitBirth.Bunker2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Bunker2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Bunker2"/>
+        <On index="83" Terms="UnitBirth.Bunker2; ValidateUnit NeosteelFramePurchased"/>
+        <On index="85" Terms="UnitBirth.Bunker2"/>
+        <On index="92" Terms="UnitBirth.Bunker2"/>
+        <On index="93" Terms="UnitBirth.Bunker2"/>
+        <HighlightTooltip value="Unit/Name/Bunker2"/>
+    </CActorUnit>
+    <CActorUnit id="CommandCenter2" parent="CommandCenter" unitName="CommandCenter2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="CommandCenterFootprint"/>
+        <On index="0" Terms="UnitBirth.CommandCenter2"/>
+        <On index="1" Terms="UnitBirth.CommandCenter2"/>
+        <On index="2" Terms="UnitRevive.CommandCenter2"/>
+        <On index="3" Terms="UnitRevive.CommandCenter2"/>
+        <On index="4" Terms="UnitConstruction.CommandCenter2.Start"/>
+        <On index="5" Terms="UnitConstruction.CommandCenter2.Finish"/>
+        <On index="69" Terms="UnitConstruction.CommandCenter2.Start"/>
+        <On index="70" Terms="UnitConstruction.CommandCenter2.Start"/>
+        <On index="71" Terms="UnitConstruction.CommandCenter2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.CommandCenter2.Finish"/>
+        <On index="73" Terms="UnitConstruction.CommandCenter2.Start"/>
+        <On index="74" Terms="UnitBirth.CommandCenter2.Normal"/>
+        <On index="75" Terms="UnitBirth.CommandCenter2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.CommandCenter2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.CommandCenter2"/>
+        <On index="80" Terms="UnitBirth.CommandCenter2Flying"/>
+        <On index="81" Terms="UnitBirth.CommandCenter2Flying"/>
+        <On index="82" Terms="UnitBirth.CommandCenter2Flying"/>
+        <On index="83" Terms="UnitBirth.CommandCenter2Flying"/>
+        <On index="84" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2; MorphTo CommandCenter2Flying"/>
+        <On index="85" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2; MorphTo CommandCenter2Flying"/>
+        <On index="86" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2; MorphTo CommandCenter2Flying"/>
+        <On index="87" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2; MorphTo CommandCenter2Flying"/>
+        <On index="88" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2; MorphTo CommandCenter2Flying; ScopeContains GroundLocalSelection"/>
+        <On index="89" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2"/>
+        <On index="90" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2"/>
+        <On index="91" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2"/>
+        <On index="92" Terms="AbilMorph.*.Start; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2; ScopeContains FlyerHelperSplat; HasStatus FlyerHelper"/>
+        <On index="93" Terms="AbilMorph.*.Finish; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2"/>
+        <On index="94" Terms="AbilMorph.*.Finish; MorphFrom CommandCenter2Flying; MorphTo CommandCenter2"/>
+        <On index="131" Terms="UnitBirth.CommandCenter2"/>
+        <On index="138" Terms="UnitBirth.CommandCenter2; PlayerHasClanDecal"/>
+        <On index="141" Terms="UnitBirth.CommandCenter2; PlayerHasTrophy"/>
+        <HighlightTooltip value="Unit/Name/CommandCenter2"/>
+    </CActorUnit>
+    <CActorUnit id="EngineeringBay2" parent="EngineeringBay" unitName="EngineeringBay2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="EngineeringBayFootprint"/>
+        <On index="0" Terms="UnitBirth.EngineeringBay2"/>
+        <On index="1" Terms="UnitBirth.EngineeringBay2"/>
+        <On index="2" Terms="UnitRevive.EngineeringBay2"/>
+        <On index="3" Terms="UnitRevive.EngineeringBay2"/>
+        <On index="4" Terms="UnitConstruction.EngineeringBay2.Start"/>
+        <On index="5" Terms="UnitConstruction.EngineeringBay2.Finish"/>
+        <On index="69" Terms="UnitConstruction.EngineeringBay2.Start"/>
+        <On index="70" Terms="UnitConstruction.EngineeringBay2.Start"/>
+        <On index="71" Terms="UnitConstruction.EngineeringBay2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.EngineeringBay2.Finish"/>
+        <On index="73" Terms="UnitConstruction.EngineeringBay2.Start"/>
+        <On index="74" Terms="UnitBirth.EngineeringBay2.Normal"/>
+        <On index="75" Terms="UnitBirth.EngineeringBay2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.EngineeringBay2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.EngineeringBay2"/>
+        <HighlightTooltip value="Unit/Name/EngineeringBay2"/>
+    </CActorUnit>
+    <CActorUnit id="Factory2" parent="Factory" unitName="Factory2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="FactoryFootprint"/>
+        <DeathCustoms ModelLink="FactoryFlyDeath" SoundLink="Factory_Explode" Name="Flying"/>
+        <On index="0" Terms="UnitBirth.Factory2"/>
+        <On index="1" Terms="UnitBirth.Factory2"/>
+        <On index="2" Terms="UnitRevive.Factory2"/>
+        <On index="3" Terms="UnitRevive.Factory2"/>
+        <On index="4" Terms="UnitConstruction.Factory2.Start"/>
+        <On index="5" Terms="UnitConstruction.Factory2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Factory2.Start"/>
+        <On index="70" Terms="UnitConstruction.Factory2.Start"/>
+        <On index="71" Terms="UnitConstruction.Factory2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Factory2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Factory2.Start"/>
+        <On index="74" Terms="UnitBirth.Factory2.Normal"/>
+        <On index="75" Terms="UnitBirth.Factory2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Factory2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Factory2"/>
+        <On index="80" Terms="UnitBirth.Factory2Flying"/>
+        <On index="81" Terms="UnitBirth.Factory2Flying"/>
+        <On index="82" Terms="UnitBirth.Factory2Flying"/>
+        <On index="83" Terms="UnitBirth.Factory2Flying"/>
+        <On index="84" Terms="AbilMorph.*.Start; MorphFrom Factory2; MorphTo Factory2Flying"/>
+        <On index="85" Terms="AbilMorph.*.Start; MorphFrom Factory2; MorphTo Factory2Flying"/>
+        <On index="86" Terms="AbilMorph.*.Start; MorphFrom Factory2; MorphTo Factory2Flying"/>
+        <On index="87" Terms="AbilMorph.*.Start; MorphFrom Factory2; MorphTo Factory2Flying"/>
+        <On index="88" Terms="AbilMorph.*.Start; MorphFrom Factory2; MorphTo Factory2Flying; ScopeContains GroundLocalSelection"/>
+        <On index="89" Terms="AbilMorph.*.Start; MorphFrom Factory2Flying; MorphTo Factory2"/>
+        <On index="90" Terms="AbilMorph.*.Start; MorphFrom Factory2Flying; MorphTo Factory2"/>
+        <On index="91" Terms="AbilMorph.*.Start; MorphFrom Factory2Flying; MorphTo Factory2"/>
+        <On index="92" Terms="AbilMorph.*.Start; MorphFrom Factory2Flying; MorphTo Factory2; ScopeContains FlyerHelperSplat; HasStatus FlyerHelper"/>
+        <On index="93" Terms="AbilMorph.*.Finish; MorphFrom Factory2Flying; MorphTo Factory2"/>
+        <On index="94" Terms="AbilMorph.*.Finish; MorphFrom Factory2Flying; MorphTo Factory2"/>
+        <HighlightTooltip value="Unit/Name/Factory2"/>
+    </CActorUnit>
+    <CActorUnit id="FusionCore2" parent="FusionCore" unitName="FusionCore2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="FusionCoreFootprint"/>
+        <On index="0" Terms="UnitBirth.FusionCore2"/>
+        <On index="1" Terms="UnitBirth.FusionCore2"/>
+        <On index="2" Terms="UnitRevive.FusionCore2"/>
+        <On index="3" Terms="UnitRevive.FusionCore2"/>
+        <On index="4" Terms="UnitConstruction.FusionCore2.Start"/>
+        <On index="5" Terms="UnitConstruction.FusionCore2.Finish"/>
+        <On index="69" Terms="UnitConstruction.FusionCore2.Start"/>
+        <On index="70" Terms="UnitConstruction.FusionCore2.Start"/>
+        <On index="71" Terms="UnitConstruction.FusionCore2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.FusionCore2.Finish"/>
+        <On index="73" Terms="UnitConstruction.FusionCore2.Start"/>
+        <On index="74" Terms="UnitBirth.FusionCore2.Normal"/>
+        <On index="75" Terms="UnitBirth.FusionCore2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.FusionCore2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.FusionCore2"/>
+        <HighlightTooltip value="Unit/Name/FusionCore2"/>
+    </CActorUnit>
+    <CActorUnit id="GhostAcademy2" parent="GhostAcademy" unitName="GhostAcademy2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="GhostAcademyFootprint"/>
+        <On index="0" Terms="UnitBirth.GhostAcademy2"/>
+        <On index="1" Terms="UnitBirth.GhostAcademy2"/>
+        <On index="2" Terms="UnitRevive.GhostAcademy2"/>
+        <On index="3" Terms="UnitRevive.GhostAcademy2"/>
+        <On index="4" Terms="UnitConstruction.GhostAcademy2.Start"/>
+        <On index="5" Terms="UnitConstruction.GhostAcademy2.Finish"/>
+        <On index="69" Terms="UnitConstruction.GhostAcademy2.Start"/>
+        <On index="70" Terms="UnitConstruction.GhostAcademy2.Start"/>
+        <On index="71" Terms="UnitConstruction.GhostAcademy2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.GhostAcademy2.Finish"/>
+        <On index="73" Terms="UnitConstruction.GhostAcademy2.Start"/>
+        <On index="74" Terms="UnitBirth.GhostAcademy2.Normal"/>
+        <On index="75" Terms="UnitBirth.GhostAcademy2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.GhostAcademy2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.GhostAcademy2"/>
+        <HighlightTooltip value="Unit/Name/GhostAcademy2"/>
+    </CActorUnit>
+    <CActorUnit id="MissileTurret2" parent="MissileTurret" unitName="MissileTurret2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="MissileTurretFootprint"/>
+        <On index="0" Terms="UnitBirth.MissileTurret2"/>
+        <On index="1" Terms="UnitBirth.MissileTurret2"/>
+        <On index="2" Terms="UnitRevive.MissileTurret2"/>
+        <On index="3" Terms="UnitRevive.MissileTurret2"/>
+        <On index="4" Terms="UnitConstruction.MissileTurret2.Start"/>
+        <On index="5" Terms="UnitConstruction.MissileTurret2.Finish"/>
+        <On index="69" Terms="UnitConstruction.MissileTurret2.Start"/>
+        <On index="70" Terms="UnitConstruction.MissileTurret2.Start"/>
+        <On index="71" Terms="UnitConstruction.MissileTurret2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.MissileTurret2.Finish"/>
+        <On index="73" Terms="UnitConstruction.MissileTurret2.Start"/>
+        <On index="74" Terms="UnitBirth.MissileTurret2.Normal"/>
+        <On index="75" Terms="UnitBirth.MissileTurret2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.MissileTurret2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.MissileTurret2"/>
+        <HighlightTooltip value="Unit/Name/MissileTurret2"/>
+    </CActorUnit>
+    <CActorUnit id="Refinery2" parent="Refinery" unitName="Refinery2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="RefineryFootprint"/>
+        <On index="0" Terms="UnitBirth.Refinery2"/>
+        <On index="1" Terms="UnitBirth.Refinery2"/>
+        <On index="2" Terms="UnitRevive.Refinery2"/>
+        <On index="3" Terms="UnitRevive.Refinery2"/>
+        <On index="4" Terms="UnitConstruction.Refinery2.Start"/>
+        <On index="5" Terms="UnitConstruction.Refinery2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Refinery2.Start"/>
+        <On index="70" Terms="UnitConstruction.Refinery2.Start"/>
+        <On index="71" Terms="UnitConstruction.Refinery2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Refinery2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Refinery2.Start"/>
+        <On index="74" Terms="UnitBirth.Refinery2.Normal"/>
+        <On index="75" Terms="UnitBirth.Refinery2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Refinery2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Refinery2"/>
+        <On index="88" Terms="UnitBirth.Refinery2"/>
+        <HighlightTooltip value="Unit/Name/Refinery2"/>
+    </CActorUnit>
+    <CActorUnit id="RefineryRich2" parent="RefineryRich" unitName="RefineryRich2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="RefineryRichFootprint"/>
+        <On index="0" Terms="UnitBirth.RefineryRich2"/>
+        <On index="1" Terms="UnitBirth.RefineryRich2"/>
+        <On index="2" Terms="UnitRevive.RefineryRich2"/>
+        <On index="3" Terms="UnitRevive.RefineryRich2"/>
+        <On index="4" Terms="UnitConstruction.RefineryRich2.Start"/>
+        <On index="5" Terms="UnitConstruction.RefineryRich2.Finish"/>
+        <On index="69" Terms="UnitConstruction.RefineryRich2.Start"/>
+        <On index="70" Terms="UnitConstruction.RefineryRich2.Start"/>
+        <On index="71" Terms="UnitConstruction.RefineryRich2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.RefineryRich2.Finish"/>
+        <On index="73" Terms="UnitConstruction.RefineryRich2.Start"/>
+        <On index="74" Terms="UnitBirth.RefineryRich2.Normal"/>
+        <On index="75" Terms="UnitBirth.RefineryRich2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.RefineryRich2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.RefineryRich2"/>
+        <On index="88" Terms="UnitBirth.RefineryRich2" Send="TimerSet 0.100000 HideGeyser"/>
+        <HighlightTooltip value="Unit/Name/RefineryRich2"/>
+    </CActorUnit>
+    <CActorUnit id="SensorTower2" parent="SensorTower" unitName="SensorTower2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="SensorTowerFootprint"/>
+        <On index="0" Terms="UnitBirth.SensorTower2"/>
+        <On index="1" Terms="UnitBirth.SensorTower2"/>
+        <On index="2" Terms="UnitRevive.SensorTower2"/>
+        <On index="3" Terms="UnitRevive.SensorTower2"/>
+        <On index="4" Terms="UnitConstruction.SensorTower2.Start"/>
+        <On index="5" Terms="UnitConstruction.SensorTower2.Finish"/>
+        <On index="69" Terms="UnitConstruction.SensorTower2.Start"/>
+        <On index="70" Terms="UnitConstruction.SensorTower2.Start"/>
+        <On index="71" Terms="UnitConstruction.SensorTower2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.SensorTower2.Finish"/>
+        <On index="73" Terms="UnitConstruction.SensorTower2.Start"/>
+        <On index="74" Terms="UnitBirth.SensorTower2.Normal"/>
+        <On index="75" Terms="UnitBirth.SensorTower2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.SensorTower2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.SensorTower2"/>
+        <HighlightTooltip value="Unit/Name/SensorTower2"/>
+    </CActorUnit>
+    <CActorUnit id="Starport2" parent="Starport" unitName="Starport2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="StarportFootprint"/>
+        <DeathCustoms ModelLink="StarportFlyDeath" SoundLink="Starport_Explode" Name="Flying"/>
+        <On index="0" Terms="UnitBirth.Starport2"/>
+        <On index="1" Terms="UnitBirth.Starport2"/>
+        <On index="2" Terms="UnitRevive.Starport2"/>
+        <On index="3" Terms="UnitRevive.Starport2"/>
+        <On index="4" Terms="UnitConstruction.Starport2.Start"/>
+        <On index="5" Terms="UnitConstruction.Starport2.Finish"/>
+        <On index="69" Terms="UnitConstruction.Starport2.Start"/>
+        <On index="70" Terms="UnitConstruction.Starport2.Start"/>
+        <On index="71" Terms="UnitConstruction.Starport2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.Starport2.Finish"/>
+        <On index="73" Terms="UnitConstruction.Starport2.Start"/>
+        <On index="74" Terms="UnitBirth.Starport2.Normal"/>
+        <On index="75" Terms="UnitBirth.Starport2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.Starport2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.Starport2"/>
+        <On index="80" Terms="UnitBirth.Starport2Flying"/>
+        <On index="81" Terms="UnitBirth.Starport2Flying"/>
+        <On index="82" Terms="UnitBirth.Starport2Flying"/>
+        <On index="83" Terms="UnitBirth.Starport2Flying"/>
+        <On index="84" Terms="AbilMorph.*.Start; MorphFrom Starport2; MorphTo Starport2Flying"/>
+        <On index="85" Terms="AbilMorph.*.Start; MorphFrom Starport2; MorphTo Starport2Flying"/>
+        <On index="86" Terms="AbilMorph.*.Start; MorphFrom Starport2; MorphTo Starport2Flying"/>
+        <On index="87" Terms="AbilMorph.*.Start; MorphFrom Starport2; MorphTo Starport2Flying"/>
+        <On index="88" Terms="AbilMorph.*.Start; MorphFrom Starport2; MorphTo Starport2Flying; ScopeContains GroundLocalSelection"/>
+        <On index="89" Terms="AbilMorph.*.Start; MorphFrom Starport2Flying; MorphTo Starport2"/>
+        <On index="90" Terms="AbilMorph.*.Start; MorphFrom Starport2Flying; MorphTo Starport2"/>
+        <On index="91" Terms="AbilMorph.*.Start; MorphFrom Starport2Flying; MorphTo Starport2"/>
+        <On index="92" Terms="AbilMorph.*.Start; MorphFrom Starport2Flying; MorphTo Starport2; ScopeContains FlyerHelperSplat; HasStatus FlyerHelper"/>
+        <On index="93" Terms="AbilMorph.*.Finish; MorphFrom Starport2Flying; MorphTo Starport2"/>
+        <On index="94" Terms="AbilMorph.*.Finish; MorphFrom Starport2Flying; MorphTo Starport2"/>
+        <HighlightTooltip value="Unit/Name/Starport2"/>
+    </CActorUnit>
+    <CActorModel id="StimpackEndImpact2" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact22" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact222" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact2222" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact223" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact23" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact232" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact24" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact3" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact32" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact322" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact33" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact4" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact42" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorModel id="StimpackEndImpact5" parent="ModelAnimationStyleOneShot">
+        <Inherits index="CloakEffect" value="1"/>
+        <On Terms="Behavior.Stimpack.Off; ValidateUnit NotDead" Send="Create"/>
+        <On Terms="Behavior.StimpackMarauder.Off; ValidateUnit NotDead" Send="Create"/>
+        <Host Subject="_Selectable"/>
+        <HostSiteOps Ops="SOpAttachOverhead"/>
+    </CActorModel>
+    <CActorUnit id="SupplyDepot2" parent="SupplyDepot" unitName="SupplyDepot2">
+        <BuildModel value="Invisible"/>
+        <EventDataFootprint Actor="UnitFootprint" Model="SupplyDepotFootprint"/>
+        <On index="0" Terms="UnitBirth.SupplyDepot2"/>
+        <On index="1" Terms="UnitBirth.SupplyDepot2"/>
+        <On index="2" Terms="UnitRevive.SupplyDepot2"/>
+        <On index="3" Terms="UnitRevive.SupplyDepot2"/>
+        <On index="4" Terms="UnitConstruction.SupplyDepot2.Start"/>
+        <On index="5" Terms="UnitConstruction.SupplyDepot2.Finish"/>
+        <On index="69" Terms="UnitConstruction.SupplyDepot2.Start"/>
+        <On index="70" Terms="UnitConstruction.SupplyDepot2.Start"/>
+        <On index="71" Terms="UnitConstruction.SupplyDepot2.Cancel"/>
+        <On index="72" Terms="UnitConstruction.SupplyDepot2.Finish"/>
+        <On index="73" Terms="UnitConstruction.SupplyDepot2.Start"/>
+        <On index="74" Terms="UnitBirth.SupplyDepot2.Normal"/>
+        <On index="75" Terms="UnitBirth.SupplyDepot2.Suppressed"/>
+        <On index="76" Terms="UnitBirth.SupplyDepot2.EditorPlaced"/>
+        <On index="77" Terms="UnitDeath.SupplyDepot2"/>
+        <HighlightTooltip value="Unit/Name/SupplyDepot2"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeDebugSpore" parent="SporeCrawler" unitName="EscapeDebugSpore">
+        <On Terms="UnitBirth.EscapeDebugSpore" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeSentryGun" parent="AutoTurret" unitName="EscapeSentryGun">
+        <On Terms="UnitBirth.EscapeSentryGun" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeSentryGun.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeSiegedTank" parent="SiegeTankSieged" unitName="EscapeSiegedTank">
+        <On Terms="UnitBirth.EscapeSiegedTank" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeSiegedTank.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeCampfire" parent="SensorTower" unitName="EscapeCampfire">
+        <On Terms="UnitBirth.EscapeCampfire" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeCampfire.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeFlameTurret" parent="AutoTurret" unitName="EscapeFlameTurret">
+        <Model value="EscapeFlameTurretModel"/>
+        <On Terms="UnitConstruction.EscapeFlameTurret.Start; !ScopeContains EscapeFlameTurret" Send="Create"/>
+        <On Terms="AbilMorph.*.Start; MorphTo EscapeFlameTurretBuried" Send="ModelSwap Invisible"/>
+        <On Terms="AbilMorph.*.Start; MorphTo EscapeFlameTurret" Send="ModelSwap EscapeFlameTurretModel"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeArmorPack" parent="SupplyDepot" unitName="EscapeArmorPack">
+        <On Terms="UnitBirth.EscapeArmorPack" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeArmorPack.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeKhaydarinMonolith" parent="ProtossBuildingEx" unitName="EscapeKhaydarinMonolith">
+        <Model value="PhotonCannon"/>
+        <BuildModel value="PhotonCannonBirth"/>
+        <On index="5" Send="ModelSwap PhotonCannon"/>
+        <On index="6" Terms="UnitConstruction.EscapeKhaydarinMonolith.Finish" Send="SetVisibility 1"/>
+        <On Terms="UnitConstruction.EscapeKhaydarinMonolith.Start; !ScopeContains EscapeKhaydarinMonolith" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeKhaydarinMonolith.Start; !ScopeContains EscapeKhaydarinMonolithBuild" Send="Create EscapeKhaydarinMonolithBuild"/>
+    </CActorUnit>
+    <CActorModel id="EscapeKhaydarinMonolithBuild" parent="ProtossBuildingBuild">
+        <Model value="PhotonCannonBuild"/>
+    </CActorModel>
+    <CActorUnit id="EscapeRepairStation" parent="SensorTower" unitName="EscapeRepairStation">
+        <On Terms="UnitConstruction.EscapeRepairStation.Start; !ScopeContains EscapeRepairStation" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeElectricTrap" parent="SensorTower" unitName="EscapeElectricTrap">
+        <On Terms="UnitBirth.EscapeElectricTrap" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeElectricTrap.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMinerExtractor" parent="SupplyDepot" unitName="EscapeMinerExtractor">
+        <On Terms="UnitBirth.EscapeMinerExtractor" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeMinerExtractor.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMechanicalThor" parent="Thor" unitName="EscapeMechanicalThor">
+        <On Terms="UnitBirth.EscapeMechanicalThor" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeMechanicalThor.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeWeaponsLab" parent="EngineeringBay" unitName="EscapeWeaponsLab">
+        <On Terms="UnitBirth.EscapeWeaponsLab" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeWeaponsLab.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeAmplifier" parent="SensorTower" unitName="EscapeAmplifier">
+        <On Terms="UnitBirth.EscapeAmplifier" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeAmplifier.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeAmplifier2" parent="SensorTower" unitName="EscapeAmplifier2">
+        <On Terms="UnitBirth.EscapeAmplifier2" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeAmplifier2.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeAmplifier3" parent="SensorTower" unitName="EscapeAmplifier3">
+        <On Terms="UnitBirth.EscapeAmplifier3" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeAmplifier3.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeTorrent" parent="MissileTurret" unitName="EscapeTorrent">
+        <On Terms="UnitBirth.EscapeTorrent" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeTorrent.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeRepulsor" parent="MissileTurret" unitName="EscapeRepulsor">
+        <On Terms="UnitBirth.EscapeRepulsor" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeRepulsor.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeRepulsor2" parent="MissileTurret" unitName="EscapeRepulsor2">
+        <On Terms="UnitBirth.EscapeRepulsor2" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeRepulsor2.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeRepulsor3" parent="MissileTurret" unitName="EscapeRepulsor3">
+        <On Terms="UnitBirth.EscapeRepulsor3" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeRepulsor3.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeTorrent2" parent="MissileTurret" unitName="EscapeTorrent2">
+        <On Terms="UnitBirth.EscapeTorrent2" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeTorrent2.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeTorrent3" parent="MissileTurret" unitName="EscapeTorrent3">
+        <On Terms="UnitBirth.EscapeTorrent3" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeTorrent3.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeHeatLaser" parent="AutoTurret" unitName="EscapeHeatLaser">
+        <On Terms="UnitConstruction.EscapeHeatLaser.Start; !ScopeContains EscapeHeatLaser" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeColdLaser" parent="AutoTurret" unitName="EscapeColdLaser">
+        <On Terms="UnitBirth.EscapeColdLaser" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeColdLaser.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeSiegeBreaker" parent="SiegeTankSieged" unitName="EscapeSiegeBreaker">
+        <On Terms="UnitBirth.EscapeSiegeBreaker" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeSiegeBreaker.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeBreakerMobile" parent="SiegeTank" unitName="EscapeBreakerMobile">
+        <On Terms="UnitBirth.EscapeBreakerMobile" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeBountyPool" parent="SpawningPool" unitName="EscapeBountyPool">
+        <On Terms="UnitConstruction.EscapeBountyPool.Start; !ScopeContains EscapeBountyPool" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeBountyPool.Start; !ScopeContains EscapeBountyPoolBuild" Send="Create EscapeBountyPoolBuild"/>
+    </CActorUnit>
+    <CActorModel id="EscapeBountyPoolBuild" parent="ZergBuildingBuild">
+        <Model value="SpawningPoolBuild"/>
+    </CActorModel>
+    <CActorUnit id="EscapeStarArray" parent="AutoTurret" unitName="EscapeStarArray">
+        <On Terms="UnitBirth.EscapeStarArray" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeStarArray.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeWarpImmortal" parent="Immortal" unitName="EscapeWarpImmortal">
+        <On Terms="UnitCreation.EscapeWarpImmortal; !ScopeContains EscapeWarpImmortal" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeWarpColossus" parent="Colossus" unitName="EscapeWarpColossus">
+        <On Terms="UnitCreation.EscapeWarpColossus; !ScopeContains EscapeWarpColossus" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeThorPylon" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapeThorPylon">
+        <Model value="Pylon"/>
+        <On Terms="UnitBirth.EscapeThorPylon; !ScopeContains EscapeThorPylon" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeThorDrone" parent="Medivac" unitName="EscapeThorDrone">
+        <Scale value="0.550000"/>
+        <On Terms="UnitBirth.EscapeThorDrone" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeRadarStation" parent="OrbitalCommand" unitName="EscapeRadarStation">
+        <On Terms="UnitBirth.EscapeRadarStation" Send="Create"/>
+        <On Terms="UnitConstruction.EscapeRadarStation.Start" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapePrototypePartA" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapePrototypePartA">
+        <Model value="MineralField"/>
+    </CActorUnit>
+    <CActorUnit id="EscapePrototypePartB" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapePrototypePartB">
+        <Model value="VespeneGeyser"/>
+    </CActorUnit>
+    <CActorUnit id="EscapePlunderMinerals" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapePlunderMinerals">
+        <Model value="MineralField"/>
+    </CActorUnit>
+    <CActorUnit id="EscapePlunderRich" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapePlunderRich">
+        <Model value="MineralField"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeAlarak" parent="DarkTemplar" unitName="EscapeAlarak">
+        <On Terms="UnitBirth.EscapeAlarak" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeNova" parent="Ghost" unitName="EscapeNova">
+        <On Terms="UnitBirth.EscapeNova" Send="Create"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeSupplyBox" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapeSupplyBox">
+        <Model value="Factory"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeEngineerDrone" parent="GenericUnitStandardNoAutoSoundLinks" unitName="EscapeEngineerDrone">
+        <Model value="AutoTurret"/>
+        <Scale value="0.350000"/>
+    </CActorUnit>
+    <!-- Escape debug monsters -->
+    <CActorUnit id="EscapeMonster1" parent="GenericUnitStandard" unitName="EscapeMonster1">
+        <Model value="EscapeMonster1Model"/>
+        <BuildModel value="EscapeMonster1Model"/>
+        <PlacementModel value="EscapeMonster1Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-zergling.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster2" parent="GenericUnitStandard" unitName="EscapeMonster2">
+        <Model value="EscapeMonster2Model"/>
+        <BuildModel value="EscapeMonster2Model"/>
+        <PlacementModel value="EscapeMonster2Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-infestedmarine.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster3" parent="GenericUnitStandard" unitName="EscapeMonster3">
+        <Model value="EscapeMonster3Model"/>
+        <BuildModel value="EscapeMonster3Model"/>
+        <PlacementModel value="EscapeMonster3Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-baneling.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster4" parent="GenericUnitStandard" unitName="EscapeMonster4">
+        <Model value="EscapeMonster4Model"/>
+        <BuildModel value="EscapeMonster4Model"/>
+        <PlacementModel value="EscapeMonster4Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-mutalisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster5" parent="GenericUnitStandard" unitName="EscapeMonster5">
+        <Model value="EscapeMonster5Model"/>
+        <BuildModel value="EscapeMonster5Model"/>
+        <PlacementModel value="EscapeMonster5Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-corruptor.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster6" parent="GenericUnitStandard" unitName="EscapeMonster6">
+        <Model value="EscapeMonster6Model"/>
+        <BuildModel value="EscapeMonster6Model"/>
+        <PlacementModel value="EscapeMonster6Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-viper.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster7" parent="GenericUnitStandard" unitName="EscapeMonster7">
+        <Model value="EscapeMonster7Model"/>
+        <BuildModel value="EscapeMonster7Model"/>
+        <PlacementModel value="EscapeMonster7Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-broodlord.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster8" parent="GenericUnitStandard" unitName="EscapeMonster8">
+        <Model value="EscapeMonster8Model"/>
+        <BuildModel value="EscapeMonster8Model"/>
+        <PlacementModel value="EscapeMonster8Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-aberration.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster9" parent="GenericUnitStandard" unitName="EscapeMonster9">
+        <Model value="EscapeMonster9Model"/>
+        <BuildModel value="EscapeMonster9Model"/>
+        <PlacementModel value="EscapeMonster9Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-ultralisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster10" parent="GenericUnitStandard" unitName="EscapeMonster10">
+        <Model value="EscapeMonster10Model"/>
+        <BuildModel value="EscapeMonster10Model"/>
+        <PlacementModel value="EscapeMonster10Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-hydralisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster11" parent="GenericUnitStandard" unitName="EscapeMonster11">
+        <Model value="EscapeMonster11Model"/>
+        <BuildModel value="EscapeMonster11Model"/>
+        <PlacementModel value="EscapeMonster11Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-roach.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster12" parent="GenericUnitStandard" unitName="EscapeMonster12">
+        <Model value="EscapeMonster12Model"/>
+        <BuildModel value="EscapeMonster12Model"/>
+        <PlacementModel value="EscapeMonster12Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-lurker.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster13" parent="GenericUnitStandard" unitName="EscapeMonster13">
+        <Model value="EscapeMonster13Model"/>
+        <BuildModel value="EscapeMonster13Model"/>
+        <PlacementModel value="EscapeMonster13Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-infestor.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster14" parent="GenericUnitStandard" unitName="EscapeMonster14">
+        <Model value="EscapeMonster14Model"/>
+        <BuildModel value="EscapeMonster14Model"/>
+        <PlacementModel value="EscapeMonster14Model"/>
+        <Scale value="2.000000"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-zergling.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster15" parent="GenericUnitStandard" unitName="EscapeMonster15">
+        <Model value="EscapeMonster15Model"/>
+        <BuildModel value="EscapeMonster15Model"/>
+        <PlacementModel value="EscapeMonster15Model"/>
+        <Scale value="2.000000"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-mutalisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster16" parent="GenericUnitStandard" unitName="EscapeMonster16">
+        <Model value="EscapeMonster16Model"/>
+        <BuildModel value="EscapeMonster16Model"/>
+        <PlacementModel value="EscapeMonster16Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-leviathan.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster17" parent="GenericUnitStandard" unitName="EscapeMonster17">
+        <Model value="EscapeMonster17Model"/>
+        <BuildModel value="EscapeMonster17Model"/>
+        <PlacementModel value="EscapeMonster17Model"/>
+        <Scale value="1.500000"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-aberration.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster18" parent="GenericUnitStandard" unitName="EscapeMonster18">
+        <Model value="EscapeMonster18Model"/>
+        <BuildModel value="EscapeMonster18Model"/>
+        <PlacementModel value="EscapeMonster18Model"/>
+        <Scale value="2.000000"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-ultralisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster19" parent="GenericUnitStandard" unitName="EscapeMonster19">
+        <Model value="EscapeMonster19Model"/>
+        <BuildModel value="EscapeMonster19Model"/>
+        <PlacementModel value="EscapeMonster19Model"/>
+        <Scale value="2.350000"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-brutalisk.dds"/>
+    </CActorUnit>
+    <CActorUnit id="EscapeMonster20" parent="GenericUnitStandard" unitName="EscapeMonster20">
+        <Model value="EscapeMonster20Model"/>
+        <BuildModel value="EscapeMonster20Model"/>
+        <PlacementModel value="EscapeMonster20Model"/>
+        <UnitIcon value="Assets\Textures\btn-unit-zerg-kerriganinfested.dds"/>
+    </CActorUnit>
+    <CActorShieldImpact id="ShieldImpact"/>
+    <CActorAction id="EscapeMonster1AttackAction" parent="GenericAttack" effectAttack="EscapeMonster1AttackDamage">
+        <LaunchAssets Sound="Zergling_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Zergling_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster2AttackAction" parent="GenericAttack" effectAttack="EscapeMonster2AttackDamage">
+        <LaunchAssets Sound="InfestedTerran_AttackLaunch"/>
+        <ImpactMap index="None" Sound="InfestedTerran_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster3AttackAction" parent="GenericAttack" effectAttack="EscapeMonster3AttackDamage">
+        <ImpactMap index="None" Sound="Baneling_Death"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster4AttackAction" parent="GenericAttack" effectAttack="EscapeMonster4AttackDamage">
+        <LaunchAssets Sound="Mutalisk_Segment1AttackLaunch"/>
+        <ImpactMap index="None" Sound="Mutalisk_Segment1AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster5AttackAction" parent="GenericAttack" effectAttack="EscapeMonster5AttackDamage">
+        <LaunchAssets Sound="Corruptor_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Corruptor_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster6AttackAction" parent="GenericAttack" effectAttack="EscapeMonster6AttackDamage">
+        <LaunchAssets Sound="Infestor_AttackLaunch_NP"/>
+        <ImpactMap index="None" Sound="Infestor_AttackImpact_NP"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster7AttackAction" parent="GenericAttack" effectAttack="EscapeMonster7AttackDamage">
+        <LaunchAssets Sound="BroodLord_AttackLaunch"/>
+        <ImpactMap index="None" Sound="BroodLord_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster8AttackAction" parent="GenericAttack" effectAttack="EscapeMonster8AttackDamage">
+        <LaunchAssets Sound="Ultralisk_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Ultralisk_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster9AttackAction" parent="GenericAttack" effectAttack="EscapeMonster9AttackDamage">
+        <LaunchAssets Sound="Ultralisk_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Ultralisk_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster10AttackAction" parent="GenericAttack" effectAttack="EscapeMonster10AttackDamage">
+        <LaunchAssets Sound="Hydralisk_GroundAttackLaunch"/>
+        <ImpactMap index="None" Sound="Hydralisk_AttackImpactRanged"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster11AttackAction" parent="GenericAttack" effectAttack="EscapeMonster11AttackDamage">
+        <LaunchAssets Sound="Roach_AttackLaunchRanged"/>
+        <ImpactMap index="None" Sound="Roach_AttackImpactRanged"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster12AttackAction" parent="GenericAttack" effectAttack="EscapeMonster12AttackDamage">
+        <LaunchAssets Sound="Lurker_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Hydralisk_AttackImpactRanged"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster13AttackAction" parent="GenericAttack" effectAttack="EscapeMonster13AttackDamage">
+        <LaunchAssets Sound="Infestor_AttackLaunch_NP"/>
+        <ImpactMap index="None" Sound="Infestor_AttackImpact_NP"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster14AttackAction" parent="GenericAttack" effectAttack="EscapeMonster14AttackDamage">
+        <LaunchAssets Sound="Zergling_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Zergling_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster15AttackAction" parent="GenericAttack" effectAttack="EscapeMonster15AttackDamage">
+        <LaunchAssets Sound="Mutalisk_Segment1AttackLaunch"/>
+        <ImpactMap index="None" Sound="Mutalisk_Segment1AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster16AttackAction" parent="GenericAttack" effectAttack="EscapeMonster16AttackDamage">
+        <LaunchAssets Sound="BroodLord_AttackLaunch"/>
+        <ImpactMap index="None" Sound="BroodLord_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster17AttackAction" parent="GenericAttack" effectAttack="EscapeMonster17AttackDamage">
+        <LaunchAssets Sound="Ultralisk_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Ultralisk_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster18AttackAction" parent="GenericAttack" effectAttack="EscapeMonster18AttackDamage">
+        <LaunchAssets Sound="Ultralisk_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Ultralisk_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster19AttackAction" parent="GenericAttack" effectAttack="EscapeMonster19AttackDamage">
+        <LaunchAssets Sound="Ultralisk_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Ultralisk_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorAction id="EscapeMonster20AttackAction" parent="GenericAttack" effectAttack="EscapeMonster20AttackDamage">
+        <LaunchAssets Sound="Queen_AttackLaunch"/>
+        <ImpactMap index="None" Sound="Queen_AttackImpact"/>
+        <ShieldFlashType value="None"/>
+    </CActorAction>
+    <CActorUnit id="UnknownActor" parent="GenericUnitStandard">
+        <Macros index="0" value="Create Macro"/>
+        <EditorCategories value=""/>
+        <On index="68" Terms="ModelAspectApplied" Send="AnimGroupRemove Ready"/>
+        <Scale value="0.380000"/>
+        <BuildModel value="LabMineralField"/>
+        <EditorModel value="LabMineralField"/>
+        <PlacementModel value="LabMineralField"/>
+        <PortraitModel value="LabMineralField"/>
+    </CActorUnit>
+</Catalog>

@@ -1,0 +1,2711 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CUnit id="Armory2">
+        <AbilArray Link="EquipmentWornDisplay"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="EquipmentUse01"/>
+        <AbilArray Link="EquipmentUse02"/>
+        <AbilArray Link="EquipmentUse03"/>
+        <AbilArray Link="EquipmentUse04"/>
+        <AbilArray Link="EquipmentUse05"/>
+        <AbilArray Link="EquipmentUse06"/>
+        <AbilArray Link="EquipmentUse07"/>
+        <AbilArray Link="EquipmentUse08"/>
+        <AbilArray Link="EquipmentUse09"/>
+        <AbilArray Link="EquipmentUse10"/>
+        <AbilArray Link="EquipmentUse11"/>
+        <AbilArray Link="EquipmentUse12"/>
+        <AbilArray Link="EquipmentSwap01"/>
+        <AbilArray Link="EquipmentSwap02"/>
+        <AbilArray Link="EquipmentSwap03"/>
+        <AbilArray Link="EquipmentSwap04"/>
+        <AbilArray Link="EquipmentSwap05"/>
+        <AbilArray Link="EquipmentSwap06"/>
+        <AbilArray Link="EquipmentSwap07"/>
+        <AbilArray Link="EquipmentSwap08"/>
+        <AbilArray Link="EquipmentSwap09"/>
+        <AbilArray Link="EquipmentSwap10"/>
+        <AbilArray Link="EquipmentSwap11"/>
+        <AbilArray Link="EquipmentSwap12"/>
+        <DeathRevealRadius value="3"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="200"/>
+        <LifeMax value="200"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="200"/>
+        <RepairTime value="65"/>
+        <AttackTargetPriority value="11"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="4"/>
+            <LayoutButtons Face="EquipmentDisplayItem01" Type="AbilCmd" AbilCmd="EquipmentUse01,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EquipmentReplace01" Type="AbilCmd" AbilCmd="EquipmentSwap01,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EquipmentWorn01" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research1" Row="0" Column="0"/>
+            <LayoutButtons Face="EquipmentDisplayItem02" Type="AbilCmd" AbilCmd="EquipmentUse02,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EquipmentReplace02" Type="AbilCmd" AbilCmd="EquipmentSwap02,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EquipmentWorn02" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research2" Row="1" Column="0"/>
+            <LayoutButtons Face="EquipmentDisplayItem03" Type="AbilCmd" AbilCmd="EquipmentUse03,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="EquipmentReplace03" Type="AbilCmd" AbilCmd="EquipmentSwap03,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="EquipmentWorn03" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research3" Row="2" Column="0"/>
+            <LayoutButtons Face="EquipmentDisplayItem04" Type="AbilCmd" AbilCmd="EquipmentUse04,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="EquipmentReplace04" Type="AbilCmd" AbilCmd="EquipmentSwap04,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="EquipmentWorn04" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research4" Row="0" Column="1"/>
+            <LayoutButtons Face="EquipmentDisplayItem05" Type="AbilCmd" AbilCmd="EquipmentUse05,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EquipmentReplace05" Type="AbilCmd" AbilCmd="EquipmentSwap05,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EquipmentWorn05" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research5" Row="1" Column="1"/>
+            <LayoutButtons Face="EquipmentDisplayItem06" Type="AbilCmd" AbilCmd="EquipmentUse06,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="EquipmentReplace06" Type="AbilCmd" AbilCmd="EquipmentSwap06,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="EquipmentWorn06" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research6" Row="2" Column="1"/>
+            <LayoutButtons Face="EquipmentDisplayItem07" Type="AbilCmd" AbilCmd="EquipmentUse07,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EquipmentReplace07" Type="AbilCmd" AbilCmd="EquipmentSwap07,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EquipmentWorn07" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research7" Row="0" Column="2"/>
+            <LayoutButtons Face="EquipmentDisplayItem08" Type="AbilCmd" AbilCmd="EquipmentUse08,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EquipmentReplace08" Type="AbilCmd" AbilCmd="EquipmentSwap08,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EquipmentWorn08" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research8" Row="1" Column="2"/>
+            <LayoutButtons Face="EquipmentDisplayItem09" Type="AbilCmd" AbilCmd="EquipmentUse09,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="EquipmentReplace09" Type="AbilCmd" AbilCmd="EquipmentSwap09,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="EquipmentWorn09" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research9" Row="2" Column="2"/>
+            <LayoutButtons Face="EquipmentDisplayItem10" Type="AbilCmd" AbilCmd="EquipmentUse10,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="EquipmentReplace10" Type="AbilCmd" AbilCmd="EquipmentSwap10,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="EquipmentWorn10" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research10" Row="0" Column="3"/>
+            <LayoutButtons Face="EquipmentDisplayItem11" Type="AbilCmd" AbilCmd="EquipmentUse11,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EquipmentReplace11" Type="AbilCmd" AbilCmd="EquipmentSwap11,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EquipmentWorn11" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research11" Row="1" Column="3"/>
+            <LayoutButtons Face="EquipmentDisplayItem12" Type="AbilCmd" AbilCmd="EquipmentUse12,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EquipmentReplace12" Type="AbilCmd" AbilCmd="EquipmentSwap12,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EquipmentWorn12" Type="AbilCmd" AbilCmd="EquipmentWornDisplay,Research12" Row="2" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="250"/>
+        <ScoreKill value="250"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="23"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeUnlockedUnitArray value="Thor"/>
+    </CUnit>
+    <CUnit id="Barracks2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1000"/>
+        <LifeMax value="1000"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="150"/>
+        <RepairTime value="65"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="BarracksTrain"/>
+        <AbilArray Link="Rally"/>
+        <AbilArray Link="BarracksAddOns"/>
+        <AbilArray Link="BarracksLiftOff"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="ReactorQueue"/>
+        <CardLayouts>
+            <LayoutButtons Face="Marine" Type="AbilCmd" AbilCmd="BarracksTrain,Train1" Row="0" Column="0"/>
+            <LayoutButtons Face="Marauder" Type="AbilCmd" AbilCmd="BarracksTrain,Train4" Row="0" Column="1"/>
+            <LayoutButtons Face="Reaper" Type="AbilCmd" AbilCmd="BarracksTrain,Train2" Row="0" Column="2"/>
+            <LayoutButtons Face="Ghost" Type="AbilCmd" AbilCmd="BarracksTrain,Train3" Row="0" Column="3"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="Lift" Type="AbilCmd" AbilCmd="BarracksLiftOff,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="Reactor" Type="AbilCmd" AbilCmd="BarracksAddOns,Build2" Row="2" Column="1"/>
+            <LayoutButtons Face="TechLabBarracks" Type="AbilCmd" AbilCmd="BarracksAddOns,Build1" Row="2" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="BarracksAddOns,Halt" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.75"/>
+        <SeparationRadius value="1.75"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="150"/>
+        <ScoreKill value="150"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="Barracks"/>
+        <TechAliasArray value="Alias_Barracks"/>
+        <GlossaryPriority value="31"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeProducedUnitArray value="Marine"/>
+        <TechTreeProducedUnitArray value="Marauder"/>
+        <TechTreeProducedUnitArray value="Reaper"/>
+        <TechTreeProducedUnitArray value="Ghost"/>
+    </CUnit>
+    <CUnit id="Bunker2">
+        <AbilArray Link="EscapeConstructorRetrofit"/>
+        <AbilArray Link="EscapeElectricToggle"/>
+        <AbilArray Link="EscapeElectricMark"/>
+        <AbilArray Link="EscapeUrgentMark"/>
+        <AbilArray Link="EscapeUrgentTransfer"/>
+        <AbilArray Link="EscapeUrgentGrant"/>
+        <AbilArray Link="EscapeMechanicalOverclock"/>
+        <AbilArray Link="EscapeMechanicalSalvage"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="BunkerTransport"/>
+        <AbilArray Link="SalvageShared"/>
+        <AbilArray Link="SalvageBunkerRefund"/>
+        <AbilArray Link="Rally"/>
+        <AbilArray Link="StimpackRedirect"/>
+        <AbilArray Link="StimpackMarauderRedirect"/>
+        <AbilArray Link="StopRedirect"/>
+        <AbilArray Link="AttackRedirect"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="stop"/>
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AIDefense" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <Sight value="10"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="200"/>
+        <RepairTime value="40"/>
+        <AttackTargetPriority value="19"/>
+        <WeaponArray Link="EscapeBunkerShrike"/>
+        <BehaviorArray Link="EscapeDefenseTrackingBase"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <CardLayouts>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="AttackRedirect" Type="AbilCmd" AbilCmd="AttackRedirect,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="StopRedirect,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeBunkerShrike" Type="Passive" Row="1" Column="2"/>
+            <LayoutButtons Face="StimRedirect" Type="AbilCmd" AbilCmd="StimpackRedirect,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="StimRedirect" Type="AbilCmd" AbilCmd="StimpackMarauderRedirect,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="SetBunkerRallyPoint" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="BunkerLoad" Type="AbilCmd" AbilCmd="BunkerTransport,Load" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeConstructorRetrofit" Type="AbilCmd" AbilCmd="EscapeConstructorRetrofit,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeElectricToggle" Type="AbilCmd" AbilCmd="EscapeElectricToggle,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeElectricMark" Type="AbilCmd" AbilCmd="EscapeElectricMark,Execute" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeUrgentMark" Type="AbilCmd" AbilCmd="EscapeUrgentMark,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeUrgentTransfer" Type="AbilCmd" AbilCmd="EscapeUrgentTransfer,Execute" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeUrgentGrant" Type="AbilCmd" AbilCmd="EscapeUrgentGrant,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeMechanicalOverclock" Type="AbilCmd" AbilCmd="EscapeMechanicalOverclock,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeMechanicalSalvage" Type="AbilCmd" AbilCmd="EscapeMechanicalSalvage,Execute" Row="1" Column="4"/>
+            <LayoutButtons Face="BunkerUnloadAll" Type="AbilCmd" AbilCmd="BunkerTransport,UnloadAll" Row="2" Column="2"/>
+            <LayoutButtons Face="Salvage" Type="AbilCmd" AbilCmd="SalvageShared,On" Row="2" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="SalvageShared,Off" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="100"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAIThink value="AIThinkBunker"/>
+        <AIEvalFactor value="1.1"/>
+        <GlossaryCategory value="Unit/Category/TerranUnits"/>
+        <GlossaryPriority value="220"/>
+        <GlossaryStrongArray value="Marine"/>
+        <GlossaryStrongArray value="Zergling"/>
+        <GlossaryStrongArray value="Zealot"/>
+        <GlossaryWeakArray value="SiegeTankSieged"/>
+        <GlossaryWeakArray value="Baneling"/>
+        <GlossaryWeakArray value="Colossus"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="CommandCenter2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventReveal" value="1"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="TownCamera" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <ResourceDropOff index="Minerals" value="1"/>
+        <ResourceDropOff index="Vespene" value="1"/>
+        <ResourceDropOff index="Terrazine" value="1"/>
+        <ResourceDropOff index="Custom" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1500"/>
+        <LifeMax value="1500"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="11"/>
+        <Food value="11"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="400"/>
+        <RepairTime value="100"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5CancelToSelection"/>
+        <AbilArray Link="CommandCenterTrain"/>
+        <AbilArray Link="RallyCommand"/>
+        <AbilArray Link="CommandCenterTransport"/>
+        <AbilArray Link="CommandCenterLiftOff"/>
+        <AbilArray Link="UpgradeToPlanetaryFortress"/>
+        <AbilArray Link="UpgradeToOrbital"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <EffectArray index="Create" value="CCCreateSet"/>
+        <EffectArray index="Birth" value="CCBirthSet"/>
+        <CardLayouts>
+            <LayoutButtons Face="SCV" Type="AbilCmd" AbilCmd="CommandCenterTrain,Train1" Row="0" Column="0"/>
+            <LayoutButtons Face="OrbitalCommand" Type="AbilCmd" AbilCmd="UpgradeToOrbital,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="UpgradeToPlanetaryFortress" Type="AbilCmd" AbilCmd="UpgradeToPlanetaryFortress,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="RallyCommand,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="CommandCenterLoad" Type="AbilCmd" AbilCmd="CommandCenterTransport,LoadAll" Row="2" Column="0"/>
+            <LayoutButtons Face="CommandCenterUnloadAll" Type="AbilCmd" AbilCmd="CommandCenterTransport,UnloadAll" Row="2" Column="1"/>
+            <LayoutButtons Face="Lift" Type="AbilCmd" AbilCmd="CommandCenterLiftOff,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5CancelToSelection,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelUpgradeMorph" Type="AbilCmd" AbilCmd="UpgradeToPlanetaryFortress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelUpgradeMorph" Type="AbilCmd" AbilCmd="UpgradeToOrbital,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" AbilCmd="CommandCenterTrain,Train1" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="2.5"/>
+        <SeparationRadius value="2.5"/>
+        <Footprint value="Footprint5x5Contour"/>
+        <PlacementFootprint value="Footprint5x5DropOff"/>
+        <ScoreMake value="400"/>
+        <ScoreKill value="400"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="2.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="CommandCenter"/>
+        <TacticalAIThink value="AIThinkCommandCenter"/>
+        <TechAliasArray value="Alias_CommandCenter"/>
+        <GlossaryPriority value="30"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeProducedUnitArray value="SCV"/>
+        <TechTreeProducedUnitArray value="PlanetaryFortress"/>
+        <TechTreeProducedUnitArray value="OrbitalCommand"/>
+    </CUnit>
+    <CUnit id="EngineeringBay2">
+        <AbilArray Link="EscapeRecklessImprove"/>
+        <AbilArray Link="EscapeEngineerSpeedMode"/>
+        <AbilArray Link="EscapeChipEngineeringResearch"/>
+        <AbilArray Link="EscapeActiveTrackingResearch"/>
+        <AbilArray Link="EscapeEngineeringModesResearch"/>
+        <AbilArray Link="EscapeEngineerRangeMode"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="EngineeringBayResearch"/>
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="850"/>
+        <LifeMax value="850"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="200"/>
+        <RepairTime value="35"/>
+        <AttackTargetPriority value="11"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <CardLayouts>
+            <LayoutButtons Face="TerranInfantryWeaponsLevel1" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research3" Row="0" Column="0"/>
+            <LayoutButtons Face="TerranInfantryWeaponsLevel2" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research4" Row="0" Column="0"/>
+            <LayoutButtons Face="TerranInfantryWeaponsLevel3" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research5" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="ResearchNeosteelFrame" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research6" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeRecklessImprove" Type="AbilCmd" AbilCmd="EscapeRecklessImprove,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeEngineerSpeedMode" Type="AbilCmd" AbilCmd="EscapeEngineerSpeedMode,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeEngineerBurst" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research1" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeConstructorEmergencyRepair" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research2" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeConstructorCriticalReboot" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research3" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeThorWeaponResearch" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research4" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeThorArmorResearch" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research5" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeThorEnergyResearch" Type="AbilCmd" AbilCmd="EscapeChipEngineeringResearch,Research6" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeEngineerRangeMode" Type="AbilCmd" AbilCmd="EscapeEngineerRangeMode,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="UpgradeBuildingArmorLevel1" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research2" Row="1" Column="2"/>
+            <LayoutButtons Face="ResearchHiSecAutoTracking" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research1" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeBunkerActiveTracking" Type="AbilCmd" AbilCmd="EscapeActiveTrackingResearch,Research1" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeMechanicalAdvancedRetrofit" Type="AbilCmd" AbilCmd="EscapeEngineeringModesResearch,Research2" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeEngineerFastResearch" Type="AbilCmd" AbilCmd="EscapeEngineeringModesResearch,Research1" Row="0" Column="3"/>
+            <LayoutButtons Face="TerranInfantryArmorLevel1" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research7" Row="0" Column="1"/>
+            <LayoutButtons Face="TerranInfantryArmorLevel2" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research8" Row="0" Column="1"/>
+            <LayoutButtons Face="TerranInfantryArmorLevel3" Type="AbilCmd" AbilCmd="EngineeringBayResearch,Research9" Row="0" Column="1"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="125"/>
+        <ScoreKill value="125"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="20"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="Factory2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1250"/>
+        <LifeMax value="1250"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="150"/>
+        <CostResource index="Vespene" value="100"/>
+        <RepairTime value="60"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="FactoryTrain"/>
+        <AbilArray Link="FactoryAddOns"/>
+        <AbilArray Link="Rally"/>
+        <AbilArray Link="FactoryLiftOff"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="ReactorQueue"/>
+        <CardLayouts>
+            <LayoutButtons Face="Hellion" Type="AbilCmd" AbilCmd="FactoryTrain,Train6" Row="0" Column="0"/>
+            <LayoutButtons Face="SiegeTank" Type="AbilCmd" AbilCmd="FactoryTrain,Train2" Row="0" Column="1"/>
+            <LayoutButtons Face="Thor" Type="AbilCmd" AbilCmd="FactoryTrain,Train5" Row="0" Column="2"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="Lift" Type="AbilCmd" AbilCmd="FactoryLiftOff,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="Reactor" Type="AbilCmd" AbilCmd="FactoryAddOns,Build2" Row="2" Column="1"/>
+            <LayoutButtons Face="TechLabFactory" Type="AbilCmd" AbilCmd="FactoryAddOns,Build1" Row="2" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="FactoryAddOns,Halt" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.625"/>
+        <SeparationRadius value="1.625"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="250"/>
+        <ScoreKill value="250"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.625"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="Factory"/>
+        <TechAliasArray value="Alias_Factory"/>
+        <GlossaryPriority value="32"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeProducedUnitArray value="Hellion"/>
+        <TechTreeProducedUnitArray value="SiegeTank"/>
+        <TechTreeProducedUnitArray value="Thor"/>
+    </CUnit>
+    <CUnit id="FusionCore2">
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="750"/>
+        <LifeMax value="750"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="150"/>
+        <CostResource index="Vespene" value="150"/>
+        <RepairTime value="65"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="FusionCoreResearch"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <CardLayouts>
+            <LayoutButtons Face="ResearchBattlecruiserSpecializations" Type="AbilCmd" AbilCmd="FusionCoreResearch,Research1" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="ResearchBattlecruiserEnergyUpgrade" Type="AbilCmd" AbilCmd="FusionCoreResearch,Research2" Row="0" Column="1"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.5"/>
+        <SeparationRadius value="1.5"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="300"/>
+        <ScoreKill value="300"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="23"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeUnlockedUnitArray value="Battlecruiser"/>
+    </CUnit>
+    <CUnit id="GhostAcademy2">
+        <AbilArray Link="EscapeSiloStrike"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="650"/>
+        <CostResource index="Vespene" value="2"/>
+        <RepairTime value="40"/>
+        <AttackTargetPriority value="11"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="ReactorQueue"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeSiloStrike" Type="AbilCmd" AbilCmd="EscapeSiloStrike,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.5"/>
+        <SeparationRadius value="1.5"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="200"/>
+        <ScoreKill value="200"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TechAliasArray value="Alias_ShadowOps"/>
+        <GlossaryPriority value="21"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeUnlockedUnitArray value="Ghost"/>
+    </CUnit>
+    <CUnit id="Marine2">
+        <DeathRevealRadius value="3"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="ArmySelect" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <LifeStart value="45"/>
+        <LifeMax value="45"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor"/>
+        <Speed value="2.25"/>
+        <Acceleration value="1000"/>
+        <LateralAcceleration value="46.0625"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <Food value="-1"/>
+        <CostCategory value="Army"/>
+        <CostResource index="Minerals" value="50"/>
+        <RepairTime value="20"/>
+        <AttackTargetPriority value="20"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="10"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="Stimpack"/>
+        <WeaponArray Link="GuassRifle"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Stim" Type="AbilCmd" AbilCmd="Stimpack,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+        <Radius value="0.375"/>
+        <SeparationRadius value="0.375"/>
+        <InnerRadius value="0.375"/>
+        <CargoSize value="1"/>
+        <ScoreMake value="50"/>
+        <ScoreKill value="50"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="15"/>
+        <MinimapRadius value="0.375"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <TacticalAI value="Marine"/>
+        <GlossaryCategory value="Unit/Category/TerranUnits"/>
+        <GlossaryPriority value="21"/>
+        <GlossaryStrongArray value="Marauder"/>
+        <GlossaryStrongArray value="Hydralisk"/>
+        <GlossaryStrongArray value="Immortal"/>
+        <GlossaryWeakArray value="SiegeTankSieged"/>
+        <GlossaryWeakArray value="Baneling"/>
+        <GlossaryWeakArray value="Colossus"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+        <TauntDuration index="Cheer" value="5"/>
+        <TauntDuration index="Dance" value="5"/>
+    </CUnit>
+    <CUnit id="MissileTurret2">
+        <DeathRevealRadius value="3"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="AIDefense" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="250"/>
+        <LifeMax value="250"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <Sight value="11"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="100"/>
+        <RepairTime value="25"/>
+        <AttackTargetPriority value="19"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="EscapeMissileRetrofit"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="Detector11"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <WeaponArray Link="LongboltMissile" Turret="MissileTurret"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeMissileRetrofit" Type="AbilCmd" AbilCmd="EscapeMissileRetrofit,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="AttackBuilding" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="Detector" Type="Passive" Requirements="NotUnderConstruction" Row="2" Column="3"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="100"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/TerranUnits"/>
+        <GlossaryPriority value="250"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="Refinery2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <ResourceState value="Harvestable"/>
+        <ResourceType value="Vespene"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="75"/>
+        <RepairTime value="30"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <BehaviorArray Link="HarvestableVespeneGeyserGas"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <EffectArray index="Create" value="RefineryRichSearch"/>
+        <CardLayouts>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.5"/>
+        <SeparationRadius value="1.5"/>
+        <Footprint value="FootprintGeyserRoundedBuilt"/>
+        <PlacementFootprint value="Footprint3x3CappedGeyser"/>
+        <BuiltOn value="VespeneGeyser"/>
+        <BuiltOn value="SpacePlatformGeyser"/>
+        <BuiltOn value="RichVespeneGeyser"/>
+        <BuildOnAs value="RefineryRich"/>
+        <ScoreMake value="75"/>
+        <ScoreKill value="75"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="1"/>
+        <MinimapRadius value="1.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="11"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="RefineryRich2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <ResourceState value="Harvestable"/>
+        <ResourceType value="Vespene"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="75"/>
+        <RepairTime value="30"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <BehaviorArray Link="HarvestableRichVespeneGeyserGas"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <EffectArray index="Create" value="RefineryRichSearch"/>
+        <CardLayouts>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.5"/>
+        <SeparationRadius value="1.5"/>
+        <Footprint value="FootprintGeyserRoundedBuilt"/>
+        <PlacementFootprint value="Footprint3x3CappedGeyser"/>
+        <BuiltOn value="RichVespeneGeyser"/>
+        <ScoreMake value="75"/>
+        <ScoreKill value="75"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="1"/>
+        <MinimapRadius value="1.5"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <HotkeyAlias value="Refinery"/>
+        <SelectAlias value="Refinery"/>
+        <SubgroupAlias value="Refinery"/>
+        <GlossaryPriority value="11"/>
+        <GlossaryAlias value="Refinery"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="SCV2">
+        <AbilArray Link="EscapeTalentChoices1"/>
+        <AbilArray Link="EscapeTalentChoices2"/>
+        <AbilArray Link="EscapeStructureGear"/>
+        <AbilArray Link="EscapeStructureGearStaff"/>
+        <AbilArray Link="stop2"/>
+        <AbilArray Link="attack2"/>
+        <AbilArray Link="move2"/>
+        <AbilArray Link="Repair2"/>
+        <AbilArray Link="SCVHarvest2"/>
+        <AbilArray Link="TerranBuild2"/>
+        <AbilArray Link="ProtossBuild"/>
+        <AbilArray Link="EscapeHeavyBuild"/>
+        <AbilArray Link="EscapeDefenseWarp"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="EscapeSCVCharge"/>
+        <AbilArray Link="EscapeSCVBlink"/>
+        <AbilArray Link="EscapeSCVChargedBlink"/>
+        <AbilArray Link="EscapeDeployAutoTurret"/>
+        <AbilArray Link="EscapeSCVGrenade"/>
+        <AbilArray Link="EscapeSCVSuperStim"/>
+        <AbilArray Link="EscapeSCVPulse"/>
+        <AbilArray Link="EscapeSummonAlarak"/>
+        <AbilArray Link="EscapeSummonNova"/>
+        <AbilArray Link="EscapeSCVLongBlink"/>
+        <AbilArray Link="EscapeSCVShadowCannon"/>
+        <AbilArray Link="EscapeSCVResourceScan"/>
+        <AbilArray Link="EscapeSCVRapidContract"/>
+        <AbilArray Link="EscapeSCVNitro"/>
+        <AbilArray Link="EscapeSCVShield"/>
+        <AbilArray Link="EscapeSCVCloak"/>
+        <AbilArray Link="EscapeSCVMaintenance"/>
+        <DeathRevealRadius value="3"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Worker" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <LifeStart value="210"/>
+        <LifeMax value="210"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranInfantryArmor"/>
+        <Mover value="Ground2"/>
+        <Speed value="2.6992"/>
+        <Acceleration value="2.5"/>
+        <LateralAcceleration value="46"/>
+        <StationaryTurningRate value="999.8437"/>
+        <TurningRate value="999.8437"/>
+        <Sight value="8"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="50"/>
+        <RepairTime value="16.667"/>
+        <AttackTargetPriority value="20"/>
+        <AIOverideTargetPriority value="10"/>
+        <DamageDealtXP value="1"/>
+        <DamageTakenXP value="1"/>
+        <KillXP value="10"/>
+        <BehaviorArray Link="EscapeSCVVeterancy"/>
+        <BehaviorArray Link="EscapeSCVPhaseAura"/>
+        <BehaviorArray Link="EscapeSCVPhasePower"/>
+        <BehaviorArray Link="EscapeSCVCamouflage"/>
+        <BehaviorArray Link="EscapeBeamWeaponEnabled"/>
+        <BehaviorArray Link="EscapeWarriorEscort"/>
+        <BehaviorArray Link="EscapeFortitudeDodge"/>
+        <BehaviorArray Link="EscapeWantedTravel"/>
+        <BehaviorArray Link="EscapeRecklessDoubleLimit"/>
+        <BehaviorArray Link="EscapeEngineerBurstBuild"/>
+        <BehaviorArray Link="EscapeFortitudeFatalGuard"/>
+        <BehaviorArray Link="EscapeSurvivalReactive"/>
+        <WeaponArray Link="FusionCutter2"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move2" Type="AbilCmd" AbilCmd="move2,0" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop2" Type="AbilCmd" AbilCmd="stop2,0" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition2" Type="AbilCmd" AbilCmd="move2,2" Row="0" Column="2"/>
+            <LayoutButtons Face="AttackWorker2" Type="AbilCmd" AbilCmd="attack2,0" Row="0" Column="4"/>
+            <LayoutButtons Face="MovePatrol2" Type="AbilCmd" AbilCmd="move2,1" Row="0" Column="3"/>
+            <LayoutButtons Face="Repair2" Type="AbilCmd" AbilCmd="Repair2,0" Row="2" Column="2"/>
+            <LayoutButtons>
+                <Face value="EscapeSCVCombatMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeCombatChoiceAvailable"/>
+                <SubmenuCardId value="0004"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons>
+                <Face value="EscapeChipMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeChipChoiceOpen"/>
+                <SubmenuCardId value="0010"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons Face="EscapeChipFortitude" Type="Passive" Requirements="EscapeChipFortitudeKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipSurvival" Type="Passive" Requirements="EscapeChipSurvivalKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipReckless" Type="Passive" Requirements="EscapeChipRecklessKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipEngineer" Type="Passive" Requirements="EscapeChipEngineerKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipConstructor" Type="Passive" Requirements="EscapeChipConstructorKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipElectric" Type="Passive" Requirements="EscapeChipElectricKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipUrgent" Type="Passive" Requirements="EscapeChipUrgentKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipMiner" Type="Passive" Requirements="EscapeChipMinerKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipWanted" Type="Passive" Requirements="EscapeChipWantedKnown" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeChipMechanical" Type="Passive" Requirements="EscapeChipMechanicalKnown" Row="1" Column="4"/>
+            <LayoutButtons>
+                <Face value="EscapeSCVCombatMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeAdvancedChoiceAvailable"/>
+                <SubmenuCardId value="0007"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons Face="EscapeRapidContract" Type="AbilCmd" AbilCmd="EscapeSCVRapidContract,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeLongBlink" Type="AbilCmd" AbilCmd="EscapeSCVLongBlink,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeSummonAlarak" Type="AbilCmd" AbilCmd="EscapeSummonAlarak,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeCamouflage" Type="Passive" Requirements="EscapeCamouflageWhenNoMenu" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeBeam" Type="Passive" Requirements="EscapeBeamWhenNoMenu" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeBrokenWindows" Type="Passive" Requirements="EscapeBrokenWindowsWhenNoMenu" Row="1" Column="0"/>
+            <LayoutButtons>
+                <Face value="EscapeSCVCombatMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeDefenseChoiceAvailable"/>
+                <SubmenuCardId value="0005"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons>
+                <Face value="EscapeSCVCombatMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeSupportChoiceAvailable"/>
+                <SubmenuCardId value="0009"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons>
+                <Face value="EscapeSCVCombatMenu"/>
+                <Type value="Submenu"/>
+                <Requirements value="EscapeEngineeringChoiceAvailable"/>
+                <SubmenuCardId value="0006"/>
+                <Row value="1"/>
+                <Column value="0"/>
+            </LayoutButtons>
+            <LayoutButtons Face="EscapeTwinWelders" Type="Passive" Requirements="EscapeTwinWeldersAvailable" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapePhaseEngineer" Type="Passive" Requirements="EscapePhaseEngineerAvailable" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeMaintenance" Type="AbilCmd" AbilCmd="EscapeSCVMaintenance,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeSummonNova" Type="AbilCmd" AbilCmd="EscapeSummonNova,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeRegeneration" Type="Passive" Requirements="EscapeRegenerationAvailable" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeMalice" Type="Passive" Requirements="EscapeMaliceAvailable" Row="1" Column="2"/>
+            <LayoutButtons Face="Charge" Type="AbilCmd" AbilCmd="EscapeSCVCharge,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="Blink" Type="AbilCmd" AbilCmd="EscapeSCVBlink,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeSCVChargedBlink" Type="AbilCmd" AbilCmd="EscapeSCVChargedBlink,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeMomentum" Type="Passive" Requirements="EscapeMomentumAvailable" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeWarrior" Type="Passive" Requirements="EscapeWarriorPending" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeWarriorEscort" Type="Passive" Requirements="EscapeWarriorRewardKnown" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeBridge" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research23" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeBridge" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research24" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeBridge" Type="Passive" Requirements="EscapeBridgeComplete" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeGrenade" Type="AbilCmd" AbilCmd="EscapeSCVGrenade,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeNitro" Type="AbilCmd" AbilCmd="EscapeSCVNitro,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeShield" Type="AbilCmd" AbilCmd="EscapeSCVShield,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeCloak" Type="AbilCmd" AbilCmd="EscapeSCVCloak,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeSuperStim" Type="AbilCmd" AbilCmd="EscapeSCVSuperStim,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapePulse" Type="AbilCmd" AbilCmd="EscapeSCVPulse,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeHawthorne" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research19" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeHawthorne" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research20" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeHawthorne" Type="Passive" Requirements="EscapeHawthorneComplete" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeCatfish" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research21" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeCatfish" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research22" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeCatfish" Type="Passive" Requirements="EscapeCatfishComplete" Row="1" Column="2"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="EscapeCapacitor" Type="Passive" Requirements="EscapeCapacitorKnown" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeResourceScan" Type="AbilCmd" AbilCmd="EscapeSCVResourceScan,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapePlunder" Type="Passive" Requirements="EscapePlunderKnown" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeShadowCannon" Type="AbilCmd" AbilCmd="EscapeSCVShadowCannon,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeNetwork" Type="Passive" Requirements="EscapeNetworkKnown" Row="1" Column="1"/>
+            <LayoutButtons Face="TerranBuild2" Type="Submenu" SubmenuCardId="TBl1" Row="2" Column="0"/>
+            <LayoutButtons Face="TerranBuildAdvanced2" Type="Submenu" SubmenuCardId="TBl2" Row="2" Column="1"/>
+            <LayoutButtons Face="Halt2" Type="AbilCmd" AbilCmd="TerranBuild2,Halt" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0004">
+            <LayoutButtons Face="EscapeBridge" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research15" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeWarrior" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research14" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeLearnCharge" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research1" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeLearnBlink" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research2" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeLearnChargedBlink" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research3" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeGrenade" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research17" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeMomentum" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research10" Row="0" Column="4"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0010">
+            <LayoutButtons Face="EscapeChipFortitude" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research15" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeChipSurvival" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research16" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeChipMiner" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research24" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeChipWanted" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research1" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeChipReckless" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research19" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeChipEngineer" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research20" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeChipMechanical" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research2" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeChipConstructor" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research21" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeChipElectric" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research22" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeChipUrgent" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research23" Row="1" Column="4"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0005">
+            <LayoutButtons Face="EscapeHawthorne" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research8" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeNitro" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research4" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeShield" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research5" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeCloak" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research6" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeSuperStim" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research18" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapePulse" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research4" Row="0" Column="4"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0009">
+            <LayoutButtons Face="EscapeSummonNova" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research18" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeCatfish" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research9" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeCapacitor" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research5" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeMalice" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research11" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeMaintenance" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research7" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeRegeneration" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research8" Row="0" Column="2"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0006">
+            <LayoutButtons Face="EscapeNetwork" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research13" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeShadowCannon" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research12" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapePlunder" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research7" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeResourceScan" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research6" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapePhaseEngineer" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research13" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeTwinWelders" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research9" Row="0" Column="2"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0007">
+            <LayoutButtons Face="EscapeSummonAlarak" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research17" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeLongBlink" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research16" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeRapidContract" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research12" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeCamouflage" Type="AbilCmd" AbilCmd="EscapeTalentChoices1,Research14" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeScepter" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research3" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeBeam" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research10" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeBrokenWindows" Type="AbilCmd" AbilCmd="EscapeTalentChoices2,Research11" Row="1" Column="0"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="TBl1">
+            <LayoutButtons Face="Pylon" Type="AbilCmd" AbilCmd="ProtossBuild,Build2" Row="0" Column="0"/>
+            <LayoutButtons Face="SupplyDepot2" Type="AbilCmd" AbilCmd="TerranBuild2,Build2" Row="0" Column="1"/>
+            <LayoutButtons Face="PhotonCannon" Type="AbilCmd" AbilCmd="ProtossBuild,Build8" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeCampfire" Type="AbilCmd" AbilCmd="TerranBuild2,Build26" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeArmorPack" Type="AbilCmd" AbilCmd="TerranBuild2,Build22" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeElectricTrap" Type="AbilCmd" AbilCmd="TerranBuild2,Build30" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeMinerExtractor" Type="AbilCmd" AbilCmd="TerranBuild2,Build23" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeMechanicalThor" Type="AbilCmd" AbilCmd="TerranBuild2,Build28" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeSentryGun" Type="AbilCmd" AbilCmd="TerranBuild2,Build18" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeFlameTurret" Type="AbilCmd" AbilCmd="TerranBuild2,Build17" Row="1" Column="1"/>
+            <LayoutButtons Face="EngineeringBay2" Type="AbilCmd" AbilCmd="TerranBuild2,Build5" Row="1" Column="2"/>
+            <LayoutButtons Face="AutoTurret" Type="AbilCmd" AbilCmd="EscapeDeployAutoTurret,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="Armory2" Type="AbilCmd" AbilCmd="TerranBuild2,Build14" Row="1" Column="4"/>
+            <LayoutButtons Face="Bunker2" Type="AbilCmd" AbilCmd="TerranBuild2,Build7" Row="2" Column="0"/>
+            <LayoutButtons Face="MissileTurret2" Type="AbilCmd" AbilCmd="TerranBuild2,Build6" Row="2" Column="1"/>
+            <LayoutButtons Face="Refinery2" Type="AbilCmd" AbilCmd="TerranBuild2,Build3" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeHeatLaser" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build1" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeBountyPool" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build4" Row="2" Column="3"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="TBl2">
+            <LayoutButtons Face="EscapeSiegedTank" Type="AbilCmd" AbilCmd="TerranBuild2,Build21" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeKhaydarinMonolith" Type="AbilCmd" AbilCmd="ProtossBuild,Build25" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeRepairStation" Type="AbilCmd" AbilCmd="TerranBuild2,Build24" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeStormTower" Type="AbilCmd" AbilCmd="TerranBuild2,Build9" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeColdLaser" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build2" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeSiegeBreaker" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build3" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeSilo" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build5" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeRadarStation" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build7" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeStarArray" Type="AbilCmd" AbilCmd="EscapeHeavyBuild,Build6" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeWarpImmortal" Type="AbilCmd" AbilCmd="EscapeDefenseWarp,Train1" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeWarpColossus" Type="AbilCmd" AbilCmd="EscapeDefenseWarp,Train2" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeWeaponsLab" Type="AbilCmd" AbilCmd="TerranBuild2,Build29" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapePrototypes" Type="Submenu" SubmenuCardId="0011" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeStructureGear" Type="AbilCmd" AbilCmd="EscapeStructureGear,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeStructureGear" Type="AbilCmd" AbilCmd="EscapeStructureGearStaff,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0011">
+            <LayoutButtons Face="EscapeTorrent" Type="AbilCmd" AbilCmd="TerranBuild2,Build15" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeTorrent2" Type="AbilCmd" AbilCmd="TerranBuild2,Build4" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeTorrent3" Type="AbilCmd" AbilCmd="TerranBuild2,Build10" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeRepulsor" Type="AbilCmd" AbilCmd="TerranBuild2,Build12" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeRepulsor2" Type="AbilCmd" AbilCmd="TerranBuild2,Build8" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeRepulsor3" Type="AbilCmd" AbilCmd="TerranBuild2,Build16" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeAmplifier" Type="AbilCmd" AbilCmd="TerranBuild2,Build27" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeAmplifier3" Type="AbilCmd" AbilCmd="TerranBuild2,Build13" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeAmplifier2" Type="AbilCmd" AbilCmd="TerranBuild2,Build11" Row="1" Column="0"/>
+            <LayoutButtons Face="Cancel2" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <Radius value="0.4375"/>
+        <SeparationRadius value="0.45"/>
+        <InnerRadius value="0.4375"/>
+        <CargoSize value="2"/>
+        <ScoreMake value="50"/>
+        <ScoreKill value="50"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="6"/>
+        <MinimapRadius value="0.375"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <GlossaryCategory value="Unit/Category/TerranUnits"/>
+        <GlossaryPriority value="10"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <Fidget>
+            <ChanceArray index="Anim" value="33"/>
+            <ChanceArray index="Idle" value="33"/>
+            <ChanceArray index="Turn" value="33"/>
+        </Fidget>
+    </CUnit>
+    <CUnit id="SensorTower2">
+        <AbilArray Link="EscapeStormTowerSweep"/>
+        <AbilArray Link="BuildInProgress"/>
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="200"/>
+        <LifeMax value="200"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="12"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="125"/>
+        <CostResource index="Vespene" value="100"/>
+        <RepairTime value="25"/>
+        <AttackTargetPriority value="11"/>
+        <BehaviorArray Link="SensorTowerRadar"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <CardLayouts>
+            <LayoutButtons Face="RadarField" Type="Passive" Requirements="NotUnderConstruction" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeStormTowerSweep" Type="AbilCmd" AbilCmd="EscapeStormTowerSweep,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Footprint value="Footprint1x1"/>
+        <PlacementFootprint value="Footprint1x1"/>
+        <ScoreMake value="225"/>
+        <ScoreKill value="225"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="0.75"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <GlossaryPriority value="12"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="Starport2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="1300"/>
+        <LifeMax value="1300"/>
+        <LifeArmor value="1"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <CostCategory value="Technology"/>
+        <CostResource index="Minerals" value="150"/>
+        <CostResource index="Vespene" value="100"/>
+        <RepairTime value="50"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="que5"/>
+        <AbilArray Link="StarportTrain"/>
+        <AbilArray Link="StarportAddOns"/>
+        <AbilArray Link="Rally"/>
+        <AbilArray Link="StarportLiftOff"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <BehaviorArray Link="ReactorQueue"/>
+        <CardLayouts>
+            <LayoutButtons Face="VikingFighter" Type="AbilCmd" AbilCmd="StarportTrain,Train5" Row="0" Column="0"/>
+            <LayoutButtons Face="Medivac" Type="AbilCmd" AbilCmd="StarportTrain,Train1" Row="0" Column="1"/>
+            <LayoutButtons Face="Raven" Type="AbilCmd" AbilCmd="StarportTrain,Train3" Row="0" Column="2"/>
+            <LayoutButtons Face="Banshee" Type="AbilCmd" AbilCmd="StarportTrain,Train2" Row="0" Column="3"/>
+            <LayoutButtons Face="Battlecruiser" Type="AbilCmd" AbilCmd="StarportTrain,Train4" Row="0" Column="4"/>
+            <LayoutButtons Face="Rally" Type="AbilCmd" AbilCmd="Rally,Rally1" Row="1" Column="4"/>
+            <LayoutButtons Face="TechLabStarport" Type="AbilCmd" AbilCmd="StarportAddOns,Build1" Row="2" Column="0"/>
+            <LayoutButtons Face="Reactor" Type="AbilCmd" AbilCmd="StarportAddOns,Build2" Row="2" Column="1"/>
+            <LayoutButtons Face="Lift" Type="AbilCmd" AbilCmd="StarportLiftOff,Execute" Row="2" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="que5,CancelLast" Row="2" Column="4"/>
+            <LayoutButtons Face="Cancel" Type="AbilCmd" AbilCmd="StarportAddOns,Halt" Row="2" Column="4"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" AbilCmd="StarportTrain,Train5" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.625"/>
+        <SeparationRadius value="1.625"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <ScoreMake value="250"/>
+        <ScoreKill value="250"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.625"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="Starport"/>
+        <TechAliasArray value="Alias_Starport"/>
+        <GlossaryPriority value="33"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+        <TechTreeProducedUnitArray value="VikingFighter"/>
+        <TechTreeProducedUnitArray value="Medivac"/>
+        <TechTreeProducedUnitArray value="Raven"/>
+        <TechTreeProducedUnitArray value="Banshee"/>
+        <TechTreeProducedUnitArray value="Battlecruiser"/>
+    </CUnit>
+    <CUnit id="SupplyDepot2">
+        <DeathRevealRadius value="3"/>
+        <Facing value="315"/>
+        <Race value="Terr"/>
+        <Mob value="Multiplayer"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="PreventDefeat" value="1"/>
+        <FlagArray index="PreventDestroy" value="1"/>
+        <FlagArray index="PenaltyRevealed" value="1"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <FlagArray index="TownAlert" value="1"/>
+        <FlagArray index="NoPortraitTalk" value="1"/>
+        <FlagArray index="ArmorDisabledWhileConstructing" value="1"/>
+        <FogVisibility value="Snapshot"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Collide index="RoachBurrow" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <LifeStart value="900"/>
+        <LifeMax value="900"/>
+        <LifeArmor value="5"/>
+        <LifeArmorName value="Unit/LifeArmorName/TerranBuildingPlating"/>
+        <StationaryTurningRate value="719.4726"/>
+        <TurningRate value="719.4726"/>
+        <Sight value="9"/>
+        <Food value="8"/>
+        <CostCategory value="Economy"/>
+        <CostResource index="Minerals" value="150"/>
+        <RepairTime value="30"/>
+        <AttackTargetPriority value="11"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="SupplyDepotLower"/>
+        <BehaviorArray Link="TerranBuildingBurnDown"/>
+        <CardLayouts>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+            <LayoutButtons Face="Lower" Type="AbilCmd" AbilCmd="SupplyDepotLower,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="SelectBuilder" Type="SelectBuilder" Row="1" Column="3"/>
+        </CardLayouts>
+        <Radius value="1.25"/>
+        <SeparationRadius value="1.25"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <ScoreMake value="100"/>
+        <ScoreKill value="100"/>
+        <ScoreResult value="BuildOrder"/>
+        <SubgroupPriority value="3"/>
+        <MinimapRadius value="1.25"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <TacticalAI value="SupplyDepot"/>
+        <TechAliasArray value="Alias_SupplyDepot"/>
+        <GlossaryPriority value="10"/>
+        <HotkeyCategory value="Unit/Category/TerranUnits"/>
+    </CUnit>
+    <CUnit id="EscapeSentryGun" parent="AutoTurret">
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="100"/>
+        <LifeMax value="100"/>
+        <CostResource index="Minerals" value="125"/>
+    </CUnit>
+    <CUnit id="Pylon">
+        <CostResource index="Minerals" value="200"/>
+    </CUnit>
+    <CUnit id="EscapeKhaydarinMonolith" parent="PhotonCannon">
+        <Sight value="13"/>
+        <ShieldsStart value="140"/>
+        <ShieldsMax value="140"/>
+        <CostResource index="Minerals" value="500"/>
+        <WeaponArray index="0" Link="EscapeKhaydarinWeapon"/>
+    </CUnit>
+    <CUnit id="PhotonCannon">
+        <CostResource index="Minerals" value="225"/>
+    </CUnit>
+    <CUnit id="EscapeSiegedTank" parent="SiegeTankSieged">
+        <Attributes index="Structure" value="1"/>
+        <AbilArray index="2" Link="BuildInProgress"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <CostResource index="Minerals" value="400"/>
+        <CostResource index="Vespene" value="0"/>
+        <Food value="0"/>
+    </CUnit>
+    <CUnit id="EscapeCampfire">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <FlagArray index="Invulnerable" value="1"/>
+        <Footprint value="Footprint1x1"/>
+        <PlacementFootprint value="Footprint1x1"/>
+        <LifeStart value="250"/>
+        <LifeMax value="250"/>
+        <LifeArmor value="1"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="EscapeCampfireAmplify"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeCampfireAura"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeCampfireAmplify" Type="AbilCmd" AbilCmd="EscapeCampfireAmplify,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeRepairStation">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="240"/>
+        <LifeMax value="240"/>
+        <CostResource index="Minerals" value="525"/>
+        <AbilArray Link="BuildInProgress"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeRepairStationAura"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeArmorPack">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <LifeArmor value="1"/>
+        <EnergyStart value="100"/>
+        <EnergyMax value="100"/>
+        <CostResource index="Minerals" value="200"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="EscapeArmorSupply"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeArmorPackEmptyCheck"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeArmorSupply" Type="AbilCmd" AbilCmd="EscapeArmorSupply,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeFlameTurret">
+        <Race value="Terr"/>
+        <FlagArray index="Turnable" value="0"/>
+        <FlagArray index="UseLineOfSight" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="Structure" value="1"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Sight value="7"/>
+        <Radius value="0.75"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="600"/>
+        <LifeMax value="600"/>
+        <LifeArmor value="4"/>
+        <CostResource index="Minerals" value="225"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="attack"/>
+        <AbilArray Link="EscapeFlameTurretRetract"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeFlameTurretIdle"/>
+        <WeaponArray Link="EscapeFlameTurretWeapon" Turret="MissileTurret"/>
+        <CardLayouts>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeFlameTurretBuried" parent="EscapeFlameTurret">
+        <FlagArray index="Cloaked" value="1"/>
+        <FlagArray index="Buried" value="1"/>
+        <Footprint value="Footprint2x2Underground"/>
+        <Collide index="Burrow" value="1"/>
+        <Collide index="Ground" value="0"/>
+        <AbilArray index="1" Link=""/>
+        <AbilArray index="2" Link="EscapeFlameTurretRise"/>
+        <BehaviorArray index="1" removed="1"/>
+        <WeaponArray index="0" removed="1"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="0" removed="1"/>
+            <LayoutButtons index="1" removed="1"/>
+            <LayoutButtons index="2" removed="1"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeDebugSpore">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Structure,ObjectFamily:Melee"/>
+        <Attributes index="Structure" value="1"/>
+        <FlagArray index="Turnable" value="0"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Footprint value="Footprint2x2Contour2"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <Sight value="5"/>
+        <AbilArray Link="EscapeDebugResources"/>
+        <AbilArray Link="EscapeDebugXP"/>
+        <AbilArray Link="EscapeDebugSupply"/>
+        <AbilArray Link="EscapeSpawn1"/>
+        <AbilArray Link="EscapeSpawn2"/>
+        <AbilArray Link="EscapeSpawn3"/>
+        <AbilArray Link="EscapeSpawn4"/>
+        <AbilArray Link="EscapeSpawn5"/>
+        <AbilArray Link="EscapeSpawn6"/>
+        <AbilArray Link="EscapeSpawn7"/>
+        <AbilArray Link="EscapeSpawn8"/>
+        <AbilArray Link="EscapeSpawn9"/>
+        <AbilArray Link="EscapeSpawn10"/>
+        <AbilArray Link="EscapeSpawn11"/>
+        <AbilArray Link="EscapeSpawn12"/>
+        <AbilArray Link="EscapeSpawn13"/>
+        <AbilArray Link="EscapeSpawn14"/>
+        <AbilArray Link="EscapeSpawn15"/>
+        <AbilArray Link="EscapeSpawn16"/>
+        <AbilArray Link="EscapeSpawn17"/>
+        <AbilArray Link="EscapeSpawn18"/>
+        <AbilArray Link="EscapeSpawn19"/>
+        <AbilArray Link="EscapeSpawn20"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeDebugResources" Type="AbilCmd" AbilCmd="EscapeDebugResources,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeDebugXP" Type="AbilCmd" AbilCmd="EscapeDebugXP,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeDebugSupply" Type="AbilCmd" AbilCmd="EscapeDebugSupply,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeSpawnMenu" Type="Submenu" SubmenuCardId="0101" Row="0" Column="3"/>
+        </CardLayouts>
+        <CardLayouts CardId="0101">
+            <LayoutButtons Face="EscapeSpawn1" Type="AbilCmd" AbilCmd="EscapeSpawn1,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeSpawn2" Type="AbilCmd" AbilCmd="EscapeSpawn2,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeSpawn3" Type="AbilCmd" AbilCmd="EscapeSpawn3,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeSpawn4" Type="AbilCmd" AbilCmd="EscapeSpawn4,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeSpawn5" Type="AbilCmd" AbilCmd="EscapeSpawn5,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeSpawn6" Type="AbilCmd" AbilCmd="EscapeSpawn6,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeSpawn7" Type="AbilCmd" AbilCmd="EscapeSpawn7,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeSpawn8" Type="AbilCmd" AbilCmd="EscapeSpawn8,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeSpawn9" Type="AbilCmd" AbilCmd="EscapeSpawn9,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeSpawn10" Type="AbilCmd" AbilCmd="EscapeSpawn10,Execute" Row="1" Column="4"/>
+            <LayoutButtons Face="EscapeSpawn11" Type="AbilCmd" AbilCmd="EscapeSpawn11,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeSpawn12" Type="AbilCmd" AbilCmd="EscapeSpawn12,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeSpawn13" Type="AbilCmd" AbilCmd="EscapeSpawn13,Execute" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeSpawnBosses" Type="Submenu" SubmenuCardId="0102" Row="2" Column="3"/>
+            <LayoutButtons Face="EscapeSpawnBack" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+        <CardLayouts CardId="0102">
+            <LayoutButtons Face="EscapeSpawn14" Type="AbilCmd" AbilCmd="EscapeSpawn14,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeSpawn15" Type="AbilCmd" AbilCmd="EscapeSpawn15,Execute" Row="0" Column="1"/>
+            <LayoutButtons Face="EscapeSpawn16" Type="AbilCmd" AbilCmd="EscapeSpawn16,Execute" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeSpawn17" Type="AbilCmd" AbilCmd="EscapeSpawn17,Execute" Row="0" Column="3"/>
+            <LayoutButtons Face="EscapeSpawn18" Type="AbilCmd" AbilCmd="EscapeSpawn18,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeSpawn19" Type="AbilCmd" AbilCmd="EscapeSpawn19,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeSpawn20" Type="AbilCmd" AbilCmd="EscapeSpawn20,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeSpawnBack" Type="CancelSubmenu" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeElectricTrap">
+        <Race value="Terr"/>
+        <FlagArray index="Invulnerable" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Footprint value="Footprint1x1"/>
+        <PlacementFootprint value="Footprint1x1"/>
+        <LifeStart value="250"/>
+        <LifeMax value="250"/>
+        <CostResource index="Minerals" value="50"/>
+        <AbilArray Link="BuildInProgress"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeElectricTrapAura"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMinerExtractor">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <LifeArmor value="1"/>
+        <EnergyMax value="1000"/>
+        <CostResource index="Minerals" value="200"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="EscapeMinerHarvest"/>
+        <AbilArray Link="EscapeMinerInvest"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeMinerGeneration"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeMinerHarvest" Type="AbilCmd" AbilCmd="EscapeMinerHarvest,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeMinerInvest" Type="AbilCmd" AbilCmd="EscapeMinerInvest,Execute" Row="2" Column="1"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMechanicalThor" parent="Thor">
+        <PlacementFootprint value="Footprint2x2"/>
+        <WeaponArray index="0" Link="EscapeThorAirWeapon"/>
+        <WeaponArray index="1" Link="EscapeThorGroundWeapon"/>
+        <LifeStart value="1000"/>
+        <LifeMax value="1000"/>
+        <EnergyStart value="1200"/>
+        <EnergyMax value="1200"/>
+        <CostResource index="Minerals" value="500"/>
+        <CostResource index="Vespene" value="0"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="EscapeMechanicalPilot"/>
+        <AbilArray Link="EscapeThorBarrage"/>
+        <AbilArray Link="EscapeThorTimeField"/>
+        <AbilArray Link="EscapeThorDeployDrone"/>
+        <AbilArray Link="EscapeThorDeployPylon"/>
+        <AbilArray Link="EscapeThorRestorePylon"/>
+        <BehaviorArray Link="EscapeMechanicalThorOffline"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="MoveHoldPosition" Type="AbilCmd" AbilCmd="move,HoldPos" Row="0" Column="2"/>
+            <LayoutButtons Face="MovePatrol" Type="AbilCmd" AbilCmd="move,Patrol" Row="0" Column="3"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons Face="EscapeThorBarrage" Type="AbilCmd" AbilCmd="EscapeThorBarrage,Execute" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeThorTimeField" Type="AbilCmd" AbilCmd="EscapeThorTimeField,Execute" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeThorDeployDrone" Type="AbilCmd" AbilCmd="EscapeThorDeployDrone,Execute" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeThorDeployPylon" Type="AbilCmd" AbilCmd="EscapeThorDeployPylon,Execute" Row="1" Column="3"/>
+            <LayoutButtons Face="EscapeThorRestorePylon" Type="AbilCmd" AbilCmd="EscapeThorRestorePylon,Execute" Row="1" Column="4"/>
+            <LayoutButtons Face="BunkerLoad" Type="AbilCmd" AbilCmd="EscapeMechanicalPilot,Load" Row="2" Column="0"/>
+            <LayoutButtons Face="BunkerUnloadAll" Type="AbilCmd" AbilCmd="EscapeMechanicalPilot,UnloadAll" Row="2" Column="1"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeWeaponsLab" parent="EngineeringBay">
+        <LifeStart value="150"/>
+        <LifeMax value="150"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <CostResource index="Minerals" value="0"/>
+        <AbilArray index="2" Link="EscapePrototypeAssembly"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapeTorrentAssembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research4" Row="1" Column="0"/>
+            <LayoutButtons Face="EscapeTorrent2Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research8" Row="1" Column="1"/>
+            <LayoutButtons Face="EscapeTorrent3Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research9" Row="1" Column="2"/>
+            <LayoutButtons Face="EscapeRepulsorAssembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research5" Row="2" Column="0"/>
+            <LayoutButtons Face="EscapeRepulsor2Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research6" Row="2" Column="1"/>
+            <LayoutButtons Face="EscapeRepulsor3Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research7" Row="2" Column="2"/>
+            <LayoutButtons Face="EscapeAmplifierAssembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research1" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeAmplifier3Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research3" Row="0" Column="2"/>
+            <LayoutButtons Face="EscapeAmplifier2Assembly" Type="AbilCmd" AbilCmd="EscapePrototypeAssembly,Research2" Row="0" Column="1"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeAmplifier">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <AbilArray Link="BuildInProgress"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <BehaviorArray Link="EscapeAmplifierAura"/>
+        <CardLayouts>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeAmplifier2" parent="EscapeAmplifier">
+        <BehaviorArray index="1" Link="EscapeAmplifier2Aura"/>
+    </CUnit>
+    <CUnit id="EscapeAmplifier3" parent="EscapeAmplifier">
+        <BehaviorArray index="1" Link="EscapeAmplifier3Aura"/>
+    </CUnit>
+    <CUnit id="EscapeTorrent" parent="MissileTurret">
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <CostResource index="Minerals" value="0"/>
+        <AbilArray Link="EscapeTorrentReload"/>
+        <BehaviorArray Link="EscapeTorrentLifetime"/>
+        <WeaponArray index="0" Link="EscapeTorrentWeapon"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapeTorrentReload" Type="AbilCmd" AbilCmd="EscapeTorrentReload,Execute" Row="0" Column="0"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeRepulsor" parent="MissileTurret">
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <CostResource index="Minerals" value="0"/>
+        <BehaviorArray Link="EscapeTorrentLifetime"/>
+        <WeaponArray index="0" Link="EscapeRepulsorWeapon"/>
+    </CUnit>
+    <CUnit id="EscapeRepulsor2" parent="MissileTurret">
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <CostResource index="Minerals" value="0"/>
+        <BehaviorArray Link="EscapeRepulsorLifetime2"/>
+        <WeaponArray index="0" Link="EscapeRepulsorWeapon2"/>
+    </CUnit>
+    <CUnit id="EscapeRepulsor3" parent="MissileTurret">
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <CostResource index="Minerals" value="0"/>
+        <BehaviorArray Link="EscapeRepulsorLifetime3"/>
+        <WeaponArray index="0" Link="EscapeRepulsorWeapon3"/>
+    </CUnit>
+    <CUnit id="EscapeTorrent2" parent="MissileTurret">
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <CostResource index="Minerals" value="0"/>
+        <AbilArray Link="EscapeTorrentLightReload"/>
+        <AbilArray Link="EscapeTorrentHomingReload"/>
+        <BehaviorArray Link="EscapeRepulsorLifetime2"/>
+        <WeaponArray index="0" Link="EscapeTorrentWeapon"/>
+        <WeaponArray Link="EscapeTorrentHomingWeapon" Turret="MissileTurret"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapeTorrentReload" Type="AbilCmd" AbilCmd="EscapeTorrentLightReload,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="EscapeTorrentHomingReload" Type="AbilCmd" AbilCmd="EscapeTorrentHomingReload,Execute" Row="0" Column="1"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeTorrent3" parent="EscapeTorrent2">
+        <AbilArray Link="EscapeTorrentRocketReload"/>
+        <BehaviorArray Link="EscapeRepulsorLifetime3"/>
+        <WeaponArray Link="EscapeTorrentRocketWeapon" Turret="MissileTurret"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapeTorrentRocketReload" Type="AbilCmd" AbilCmd="EscapeTorrentRocketReload,Execute" Row="0" Column="2"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeHeatLaser" parent="AutoTurret">
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="420"/>
+        <LifeMax value="420"/>
+        <CostResource index="Minerals" value="500"/>
+        <WeaponArray index="0" Link="EscapeHeatLaserWeapon"/>
+        <AbilArray Link="EscapeInfernoRetrofit"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapeInfernoRetrofit" Type="AbilCmd" AbilCmd="EscapeInfernoRetrofit,Execute" Row="2" Column="0"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeColdLaser" parent="AutoTurret">
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <LifeStart value="450"/>
+        <LifeMax value="450"/>
+        <CostResource index="Minerals" value="600"/>
+        <WeaponArray index="0" Link="EscapeColdLaserWeapon"/>
+    </CUnit>
+    <CUnit id="EscapeSiegeBreaker" parent="EscapeSiegedTank">
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <CostResource index="Minerals" value="600"/>
+        <CostResource index="Vespene" value="1"/>
+        <WeaponArray index="0" removed="1"/>
+        <AbilArray Link="EscapeBreakerTransport"/>
+        <AbilArray Link="EscapeBreakerUnsiege"/>
+        <AbilArray Link="EscapeBreakerBombard"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="0" Face="Stop" AbilCmd="stop,Stop" Column="1"/>
+            <LayoutButtons index="1" Face="EscapeBreakerBombard" AbilCmd="EscapeBreakerBombard,Execute" Column="4"/>
+            <LayoutButtons index="2" Face="BunkerLoad" AbilCmd="EscapeBreakerTransport,Load" Row="2" Column="0"/>
+            <LayoutButtons index="3" Face="BunkerUnloadAll" AbilCmd="EscapeBreakerTransport,UnloadAll" Row="2" Column="1"/>
+            <LayoutButtons index="4" Face="Unsiege" AbilCmd="EscapeBreakerUnsiege,Execute" Row="2" Column="2"/>
+            <LayoutButtons index="5" Face="SelectBuilder" Type="SelectBuilder" AbilCmd="" Row="1" Column="3"/>
+            <LayoutButtons Face="Halt" Type="AbilCmd" AbilCmd="BuildInProgress,Halt" Row="2" Column="3"/>
+            <LayoutButtons Face="CancelBuilding" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeBreakerMobile" parent="SiegeTank">
+        <LifeStart value="400"/>
+        <LifeMax value="400"/>
+        <AbilArray index="3" Link="EscapeBreakerSiege"/>
+        <AbilArray Link="EscapeBreakerTransport"/>
+        <WeaponArray index="0" removed="1"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="2" Face="BunkerLoad" AbilCmd="EscapeBreakerTransport,Load" Row="2" Column="0"/>
+            <LayoutButtons index="3" Face="BunkerUnloadAll" AbilCmd="EscapeBreakerTransport,UnloadAll" Row="2" Column="1"/>
+            <LayoutButtons index="4" Face="SiegeMode" AbilCmd="EscapeBreakerSiege,Execute" Row="2" Column="2"/>
+            <LayoutButtons index="5" removed="1"/>
+            <LayoutButtons index="6" removed="1"/>
+        </CardLayouts>
+        <Food value="0"/>
+    </CUnit>
+    <CUnit id="EscapeBountyPool" parent="SpawningPool">
+        <BehaviorArray index="1" Link="UnderConstruction"/>
+        <BehaviorArray index="2" removed="1"/>
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <EnergyMax value="500"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <PlacementFootprint value="Footprint2x2"/>
+        <CostResource index="Minerals" value="1500"/>
+        <AbilArray Link="EscapePoolHarvest"/>
+        <CardLayouts index="0">
+            <LayoutButtons Face="EscapePoolHarvest" Type="AbilCmd" AbilCmd="EscapePoolHarvest,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeStarArray" parent="AutoTurret">
+        <LifeStart value="420"/>
+        <LifeMax value="420"/>
+        <CostResource index="Minerals" value="400"/>
+        <WeaponArray index="0" Link="EscapeStarArrayWeapon"/>
+    </CUnit>
+    <CUnit id="EscapeWarpImmortal" parent="Immortal">
+        <LifeStart value="300"/>
+        <LifeMax value="300"/>
+        <Speed value="0"/>
+        <CostResource index="Minerals" value="500"/>
+        <CostResource index="Vespene" value="1"/>
+        <WeaponArray index="0" Link="EscapeWarpImmortalWeapon"/>
+        <Food value="0"/>
+    </CUnit>
+    <CUnit id="EscapeWarpColossus" parent="Colossus">
+        <LifeStart value="250"/>
+        <LifeMax value="250"/>
+        <Speed value="0"/>
+        <CostResource index="Minerals" value="600"/>
+        <CostResource index="Vespene" value="1"/>
+        <WeaponArray index="0" Link="EscapeWarpColossusLances"/>
+    </CUnit>
+    <CUnit id="EscapeThorPylon">
+        <Race value="Prot"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint2x2Contour"/>
+        <LifeStart value="200"/>
+        <LifeMax value="200"/>
+        <EnergyStart value="60"/>
+        <EnergyMax value="60"/>
+        <BehaviorArray Link="EscapeThorActiveField"/>
+        <BehaviorArray Link="EscapeThorPylonDrain"/>
+        <BehaviorArray Link="EscapeThorPylonAura"/>
+    </CUnit>
+    <CUnit id="EscapeThorDrone">
+        <Race value="Terr"/>
+        <Mover value="Fly"/>
+        <PlaneArray index="Air" value="1"/>
+        <Collide index="Flying" value="1"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Sight value="7"/>
+        <Speed value="2.5"/>
+        <Acceleration value="2.625"/>
+        <LifeStart value="100"/>
+        <LifeMax value="100"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="EscapeThorDroneRepair"/>
+        <BehaviorArray Link="EscapeThorDroneLifetime"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Heal" Type="AbilCmd" AbilCmd="EscapeThorDroneRepair,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeRadarStation">
+        <Race value="Terr"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <Footprint value="Footprint3x3Contour"/>
+        <PlacementFootprint value="Footprint3x3"/>
+        <LifeStart value="800"/>
+        <LifeMax value="800"/>
+        <EnergyStart value="100"/>
+        <EnergyMax value="250"/>
+        <EnergyRegenRate value="0.5585"/>
+        <CostResource index="Minerals" value="300"/>
+        <AbilArray Link="BuildInProgress"/>
+        <AbilArray Link="ScannerSweep"/>
+        <BehaviorArray Link="UnderConstruction"/>
+        <CardLayouts>
+            <LayoutButtons Face="ScannerSweep" Type="AbilCmd" AbilCmd="ScannerSweep,Execute" Row="0" Column="0"/>
+            <LayoutButtons Face="Cancel2" Type="AbilCmd" AbilCmd="BuildInProgress,Cancel" Row="2" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapePrototypePartA">
+        <FlagArray index="Invulnerable" value="1"/>
+        <BehaviorArray Link="EscapePrototypePartLifetime"/>
+    </CUnit>
+    <CUnit id="EscapePrototypePartB" parent="EscapePrototypePartA"/>
+    <CUnit id="EscapePlunderMinerals" parent="EscapePrototypePartA"/>
+    <CUnit id="EscapePlunderRich">
+        <FlagArray index="Invulnerable" value="1"/>
+        <BehaviorArray Link="EscapePlunderRichLifetime"/>
+    </CUnit>
+    <CUnit id="EscapeAlarak" parent="DarkTemplar">
+        <LifeStart value="200"/>
+        <LifeMax value="200"/>
+        <ShieldsStart value="200"/>
+        <ShieldsMax value="200"/>
+        <Attributes index="Heroic" value="1"/>
+        <AbilArray index="3" Link="EscapeAlarakWave"/>
+        <AbilArray index="4" Link="EscapeAlarakCharge"/>
+        <AbilArray index="5" Link="EscapeHeroTransport"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="2" Face="Attack" AbilCmd="attack,Execute" Column="4"/>
+            <LayoutButtons index="3" Face="EscapeAlarakWave" AbilCmd="EscapeAlarakWave,Execute" Row="2" Column="0"/>
+            <LayoutButtons index="4" Face="EscapeAlarakCharge" AbilCmd="EscapeAlarakCharge,Execute" Row="2" Column="1"/>
+            <LayoutButtons index="5" removed="1"/>
+            <LayoutButtons index="6" removed="1"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeNova" parent="Ghost">
+        <LifeStart value="120"/>
+        <LifeMax value="120"/>
+        <LifeArmor value="0.5"/>
+        <LifeRegenRate value="0.2734"/>
+        <EnergyStart value="100"/>
+        <EnergyMax value="120"/>
+        <EnergyRegenRate value="0.3085"/>
+        <Sight value="13"/>
+        <Attributes index="Heroic" value="1"/>
+        <AbilArray index="3" Link="EscapeNovaStrike"/>
+        <AbilArray index="4" Link="EscapeNovaCloak"/>
+        <AbilArray index="5" Link="EscapeNovaDecloak"/>
+        <AbilArray index="6" Link="EscapeNovaBlink"/>
+        <AbilArray index="7" Link="EscapeNovaFury"/>
+        <AbilArray index="8" Link="EscapeNovaRecall"/>
+        <AbilArray Link="EscapeHeroTransport"/>
+        <BehaviorArray Link="EscapeNovaVeterancy"/>
+        <CardLayouts index="0">
+            <LayoutButtons index="4" Face="Attack" AbilCmd="attack,Execute" Row="0" Column="4"/>
+            <LayoutButtons index="5" Face="EscapeNovaStrike" AbilCmd="EscapeNovaStrike,Execute" Column="0"/>
+            <LayoutButtons index="6" Face="EscapeNovaCloak" AbilCmd="EscapeNovaCloak,Execute" Row="2" Column="1"/>
+            <LayoutButtons index="7" Face="EscapeNovaDecloak" AbilCmd="EscapeNovaDecloak,Execute" Column="1"/>
+            <LayoutButtons index="8" Face="EscapeNovaBlink" AbilCmd="EscapeNovaBlink,Execute" Row="2" Column="2"/>
+            <LayoutButtons index="9" Face="EscapeNovaFury" AbilCmd="EscapeNovaFury,Execute" Column="3"/>
+            <LayoutButtons index="10" Face="EscapeNovaRecall" AbilCmd="EscapeNovaRecall,Execute" Column="4"/>
+            <LayoutButtons index="11" removed="1"/>
+            <LayoutButtons index="12" removed="1"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeSupplyBox">
+        <Race value="Terr"/>
+        <LifeStart value="500"/>
+        <LifeMax value="500"/>
+        <Attributes index="Mechanical" value="1"/>
+        <Attributes index="Structure" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Radius value="1.5"/>
+        <BehaviorArray Link="EscapeSupplyLocked"/>
+        <AbilArray Link="EscapeSupplyUnlock"/>
+        <CardLayouts>
+            <LayoutButtons Face="EscapeSupplyUnlock" Type="AbilCmd" AbilCmd="EscapeSupplyUnlock,Execute" Row="2" Column="0"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeEngineerDrone">
+        <Race value="Terr"/>
+        <PlaneArray index="Air" value="1"/>
+        <FlagArray index="Unselectable" value="1"/>
+        <FlagArray index="Invulnerable" value="1"/>
+    </CUnit>
+    <CUnit id="EscapeTorrentProjectile" parent="LongboltMissileWeapon">
+        <BehaviorArray Link="EscapeTorrentProjectileLifetime"/>
+    </CUnit>
+    <!-- Escape debug monsters -->
+    <CUnit id="EscapeMonster1">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="50"/>
+        <LifeMax value="50"/>
+        <ShieldsStart value="37.5"/>
+        <ShieldsMax value="37.5"/>
+        <Speed value="1"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster1Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster2">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="100"/>
+        <LifeMax value="100"/>
+        <ShieldsStart value="75"/>
+        <ShieldsMax value="75"/>
+        <Speed value="0.6484"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster2Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster3">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="75"/>
+        <LifeMax value="75"/>
+        <ShieldsStart value="56.25"/>
+        <ShieldsMax value="56.25"/>
+        <Speed value="0.7968"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster3Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster4">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="100"/>
+        <LifeMax value="100"/>
+        <ShieldsStart value="75"/>
+        <ShieldsMax value="75"/>
+        <Speed value="1.25"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster4Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster5">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="150"/>
+        <LifeMax value="150"/>
+        <ShieldsStart value="112.5"/>
+        <ShieldsMax value="112.5"/>
+        <Speed value="1.1484"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster5Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster6">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="160"/>
+        <LifeMax value="160"/>
+        <ShieldsStart value="120"/>
+        <ShieldsMax value="120"/>
+        <Speed value="1.3476"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster6Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster7">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="280"/>
+        <LifeMax value="280"/>
+        <ShieldsStart value="210"/>
+        <ShieldsMax value="210"/>
+        <Speed value="0.8476"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster7Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster8">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="350"/>
+        <LifeMax value="350"/>
+        <ShieldsStart value="262.5"/>
+        <ShieldsMax value="262.5"/>
+        <Speed value="0.9492"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster8Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster9">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="420"/>
+        <LifeMax value="420"/>
+        <ShieldsStart value="315"/>
+        <ShieldsMax value="315"/>
+        <Speed value="0.8984"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster9Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster10">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="150"/>
+        <LifeMax value="150"/>
+        <ShieldsStart value="112.5"/>
+        <ShieldsMax value="112.5"/>
+        <Speed value="0.8984"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster10Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster11">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="280"/>
+        <LifeMax value="280"/>
+        <ShieldsStart value="210"/>
+        <ShieldsMax value="210"/>
+        <Speed value="0.75"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster11Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster12">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="320"/>
+        <LifeMax value="320"/>
+        <ShieldsStart value="240"/>
+        <ShieldsMax value="240"/>
+        <Speed value="0.7968"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster12Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster13">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="190"/>
+        <LifeMax value="190"/>
+        <ShieldsStart value="142.5"/>
+        <ShieldsMax value="142.5"/>
+        <Speed value="0.75"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster13Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster14">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="1000"/>
+        <LifeMax value="1000"/>
+        <Speed value="1.5"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster14Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster15">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Light" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="1500"/>
+        <LifeMax value="1500"/>
+        <Speed value="1.3984"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster15Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster16">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Air" value="1"/>
+        <Mover value="Fly"/>
+        <Collide index="Flying" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="2000"/>
+        <LifeMax value="2000"/>
+        <LifeArmor value="20"/>
+        <ShieldsStart value="1200"/>
+        <ShieldsMax value="1200"/>
+        <Speed value="1.1992"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster16Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster17">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="3000"/>
+        <LifeMax value="3000"/>
+        <LifeArmor value="10"/>
+        <EnergyMax value="750"/>
+        <Speed value="1"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster17Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster18">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="4000"/>
+        <LifeMax value="4000"/>
+        <LifeArmor value="20"/>
+        <EnergyMax value="1000"/>
+        <Speed value="1"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster18Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster19">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="7000"/>
+        <LifeMax value="7000"/>
+        <LifeArmor value="30"/>
+        <EnergyMax value="1500"/>
+        <Speed value="1.1992"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster19Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+    <CUnit id="EscapeMonster20">
+        <Race value="Zerg"/>
+        <Mob value="Multiplayer"/>
+        <EditorCategories value="ObjectType:Unit,ObjectFamily:Melee"/>
+        <Attributes index="Armored" value="1"/>
+        <Attributes index="Biological" value="1"/>
+        <Attributes index="Heroic" value="1"/>
+        <PlaneArray index="Ground" value="1"/>
+        <Collide index="Ground" value="1"/>
+        <Collide index="ForceField" value="1"/>
+        <Collide index="Small" value="1"/>
+        <Response value="Nothing"/>
+        <LifeStart value="9000"/>
+        <LifeMax value="9000"/>
+        <LifeArmor value="35"/>
+        <ShieldsStart value="13500"/>
+        <ShieldsMax value="13500"/>
+        <EnergyMax value="2000"/>
+        <Speed value="1.5"/>
+        <Acceleration value="5"/>
+        <LateralAcceleration value="10"/>
+        <TurningRate value="999.8437"/>
+        <StationaryTurningRate value="999.8437"/>
+        <Radius value="0.75"/>
+        <SeparationRadius value="0.75"/>
+        <Sight value="9"/>
+        <KillXP value="10"/>
+        <AbilArray Link="move"/>
+        <AbilArray Link="stop"/>
+        <AbilArray Link="attack"/>
+        <BehaviorArray Link="EscapeMonsterUsesNaturalShield"/>
+        <WeaponArray Link="EscapeMonster20Attack"/>
+        <CardLayouts>
+            <LayoutButtons Face="Move" Type="AbilCmd" AbilCmd="move,Move" Row="0" Column="0"/>
+            <LayoutButtons Face="Stop" Type="AbilCmd" AbilCmd="stop,Stop" Row="0" Column="1"/>
+            <LayoutButtons Face="Attack" Type="AbilCmd" AbilCmd="attack,Attack" Row="0" Column="4"/>
+        </CardLayouts>
+    </CUnit>
+</Catalog>

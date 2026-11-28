@@ -1,0 +1,158 @@
+const string c_equipmentBankName = "EscapeFromTyron";
+int[7][13] gv_equipmentLevels;
+int[7][4] gv_equipmentSlots;
+trigger gt_equipmentUse;
+
+string Equipment_ItemId(int item) {
+    if (item < 10) {
+        return "0" + IntToString(item);
+    }
+    return IntToString(item);
+}
+
+int Equipment_Slot(int item) {
+    return (item - 1) / 3;
+}
+
+bool Equipment_TryGrantLevel(int player, int item, int level) {
+    string suffix;
+    if (player < 1 || player > 6 || item < 1 || item > 12 || level <= gv_equipmentLevels[player][item]) {
+        return false;
+    }
+    suffix = Equipment_ItemId(item);
+    if (!CatalogFieldValueSet(c_gameCatalogEffect, "EquipmentLevel" + suffix, "MinCount", player, IntToString(level))) {
+        return false;
+    }
+    if (gv_equipmentLevels[player][item] == 0) {
+        libNtve_gf_SetUpgradeLevelForPlayer(player, "EquipmentOwned" + suffix, 1);
+    }
+    gv_equipmentLevels[player][item] = level;
+    return true;
+}
+
+bool Equipment_ImproveWorn(int player) {
+    int slot = 0;
+    int item;
+    int level;
+    while (slot < 4) {
+        item = gv_equipmentSlots[player][slot];
+        if (item > 0) {
+            level = gv_equipmentLevels[player][item];
+            if (level < 2147483647 && Equipment_TryGrantLevel(player, item, level + 1)) {
+                return true;
+            }
+        }
+        slot += 1;
+    }
+    return false;
+}
+
+void Equipment_Message(int player, string key) {
+    UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaSubtitle, StringExternal(key));
+}
+
+void Equipment_LoadBanks() {
+    int player;
+    int item;
+    int level;
+    bank equipmentBank;
+    bool existed;
+    bool invalidType;
+    string key;
+    string suffix;
+    player = 1;
+    while (player <= 6) {
+        existed = BankExists(c_equipmentBankName, player);
+        equipmentBank = BankLoad(c_equipmentBankName, player);
+        item = 1;
+        while (item <= 12) {
+            key = "item" + IntToString(item);
+            suffix = Equipment_ItemId(item);
+            invalidType = BankKeyExists(equipmentBank, "player", key) && !BankValueIsType(equipmentBank, "player", key, c_bankTypeInt);
+            if (invalidType) {
+                Equipment_Message(player, "Equipment/Error/LevelType");
+                level = 0;
+            }
+            else {
+                level = BankValueGetAsInt(equipmentBank, "player", key);
+            }
+            if (level < 0) {
+                Equipment_Message(player, "Equipment/Error/NegativeLevel");
+                level = 0;
+            }
+            gv_equipmentLevels[player][item] = level;
+            if (level > 0) {
+                libNtve_gf_SetUpgradeLevelForPlayer(player, "EquipmentOwned" + suffix, 1);
+            }
+            if (!CatalogFieldValueSet(c_gameCatalogEffect, "EquipmentLevel" + suffix, "MinCount", player, IntToString(level))) {
+                Equipment_Message(player, "Equipment/Error/Catalog");
+            }
+            if (!existed) {
+                BankValueSetFromInt(equipmentBank, "player", key, 0);
+            }
+            item += 1;
+        }
+        if (!existed) {
+            // Only create a missing bank; never overwrite a player's existing save.
+            BankSave(equipmentBank);
+            Equipment_Message(player, "Equipment/Bank/Created");
+        }
+        else if (!BankSectionExists(equipmentBank, "player")) {
+            Equipment_Message(player, "Equipment/Error/BankSection");
+        }
+        player += 1;
+    }
+}
+
+bool Equipment_OnUse(bool testConds, bool runActions) {
+    unit armory;
+    int player;
+    int item;
+    int slot;
+    int previous;
+    string ability;
+    string suffix;
+    bool swap;
+    if (!runActions) {
+        return true;
+    }
+    armory = EventUnit();
+    player = UnitGetOwner(armory);
+    if (player < 1 || player > 6 || UnitGetType(armory) != "Armory2") {
+        return true;
+    }
+    ability = AbilityCommandGetAbility(EventUnitAbility());
+    item = 1;
+    while (item <= 12) {
+        suffix = Equipment_ItemId(item);
+        swap = ability == "EquipmentSwap" + suffix;
+        if (swap || ability == "EquipmentUse" + suffix) {
+            slot = Equipment_Slot(item);
+            previous = gv_equipmentSlots[player][slot];
+            if (gv_equipmentLevels[player][item] <= 0 || previous == item || swap != (previous != 0)) {
+                Equipment_Message(player, "Equipment/Error/State");
+                return true;
+            }
+            gv_equipmentSlots[player][slot] = item;
+            libNtve_gf_SetUpgradeLevelForPlayer(player, "EquipmentEquipped" + suffix, 1);
+            if (previous != 0) {
+                libNtve_gf_SetUpgradeLevelForPlayer(player, "EquipmentEquipped" + Equipment_ItemId(previous), 0);
+            }
+            UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaSubtitle, StringExternal("Equipment/Equipped") + StringExternal("Button/Name/EquipmentDisplayItem" + suffix));
+            return true;
+        }
+        item += 1;
+    }
+    return true;
+}
+
+void Equipment_Init() {
+    int item;
+    gt_equipmentUse = TriggerCreate("Equipment_OnUse");
+    item = 1;
+    while (item <= 12) {
+        TriggerAddEventUnitAbility(gt_equipmentUse, null, AbilityCommand("EquipmentUse" + Equipment_ItemId(item), 0), c_abilEffectStageCast, false);
+        TriggerAddEventUnitAbility(gt_equipmentUse, null, AbilityCommand("EquipmentSwap" + Equipment_ItemId(item), 0), c_abilEffectStageCast, false);
+        item += 1;
+    }
+}

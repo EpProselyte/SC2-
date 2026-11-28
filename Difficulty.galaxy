@@ -1,0 +1,302 @@
+const int c_escapeEnemy = 7;
+const int c_escapeMaxPlus = 300;
+const int c_escapeMonsterCount = 20;
+int[7] gv_escapeVotes;
+int[7] gv_escapePlusVotes;
+int gv_escapeDifficulty = 2;
+int gv_escapePlus;
+bool gv_escapeVoting = true;
+trigger gt_escapeVoteKeys;
+trigger gt_escapeVoteChat;
+trigger gt_escapeVoteEnd;
+trigger gt_escapeDebugSpawn;
+trigger gt_escapeDifficultyXP;
+fixed gv_escapeXPFactor = 1.0;
+
+bool EscapeDifficulty_Eligible(int player) {
+    return player >= 1 && player <= 6 && PlayerType(player) == c_playerTypeUser
+        && PlayerStatus(player) == c_playerStatusActive;
+}
+
+int EscapeDifficulty_ParsePlus(string message) {
+    int size = StringLength(message);
+    int level;
+    string digits;
+    if (message == "4") {
+        return 1;
+    }
+    if (size < 3 || size > 5 || StringSub(message, 1, 2) != "4 ") {
+        return 0;
+    }
+    digits = StringSub(message, 3, size);
+    level = StringToInt(digits);
+    if (level < 1 || level > c_escapeMaxPlus || IntToString(level) != digits) {
+        return 0;
+    }
+    return level;
+}
+
+fixed EscapeDifficulty_XP(int tier, int plus) {
+    if (tier == 1) {
+        return 0.5;
+    }
+    if (tier == 2) {
+        return 1.0;
+    }
+    return 1.5 + 0.05 * IntToFixed(plus);
+}
+
+void EscapeDifficulty_SetXP(unit worker, fixed xp) {
+    bool wasEnabled = TriggerIsEnabled(gt_escapeDifficultyXP);
+    // The correction must not be counted as another native XP gain.
+    TriggerEnable(gt_escapeDifficultyXP, false);
+    UnitXPSetCurrentXP(worker, "EscapeSCVVeterancy", MaxF(0.0, xp));
+    TriggerEnable(gt_escapeDifficultyXP, wasEnabled);
+}
+
+void EscapeDifficulty_AddDebugXP(unit worker, fixed amount) {
+    EscapeDifficulty_SetXP(worker, UnitXPGetCurrentXP(worker, "EscapeSCVVeterancy") + amount);
+}
+
+bool EscapeDifficulty_OnXP(bool testConds, bool runActions) {
+    unit worker;
+    fixed gained;
+    if (!runActions || gv_escapeXPFactor == 1.0) {
+        return true;
+    }
+    worker = EventUnit();
+    gained = EventUnitXPDelta();
+    if (gained > 0.0 && UnitGetType(worker) == "SCV2") {
+        EscapeDifficulty_SetXP(worker, UnitXPGetCurrentXP(worker, "EscapeSCVVeterancy") + gained * (gv_escapeXPFactor - 1.0));
+    }
+    return true;
+}
+
+bool EscapeDifficulty_Scale(int catalog, string entry, string field, int player, fixed factor) {
+    string value = CatalogFieldValueGet(catalog, entry, field, player);
+    if (value == "") {
+        return false;
+    }
+    return CatalogFieldValueSet(catalog, entry, field, player, FixedToString(StringToFixed(value) * factor, c_fixedPrecisionAny));
+}
+
+bool EscapeDifficulty_Apply() {
+    int i = 1;
+    string id;
+    string weaponLink;
+    fixed plus = IntToFixed(gv_escapePlus);
+    fixed tierFactor = 1.0;
+    bool ok = true;
+    if (gv_escapeDifficulty == 1) {
+        tierFactor = 0.5;
+    }
+    else if (gv_escapeDifficulty == 2) {
+        tierFactor = 0.75;
+    }
+    gv_escapeXPFactor = EscapeDifficulty_XP(gv_escapeDifficulty, gv_escapePlus);
+    while (i <= c_escapeMonsterCount) {
+        id = "EscapeMonster" + IntToString(i);
+        weaponLink = id + "Attack";
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "LifeStart", c_escapeEnemy, tierFactor + 0.07 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "LifeMax", c_escapeEnemy, tierFactor + 0.07 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "ShieldsStart", c_escapeEnemy, tierFactor + 0.07 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "ShieldsMax", c_escapeEnemy, tierFactor + 0.07 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "EnergyMax", c_escapeEnemy, tierFactor + 0.05 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogUnit, id, "Speed", c_escapeEnemy, tierFactor + 0.03 * plus) && ok;
+        ok = EscapeDifficulty_Scale(c_gameCatalogEffect, weaponLink + "Damage", "Amount", c_escapeEnemy, tierFactor + 0.04 * plus) && ok;
+        if (i <= 13 && i != 3) {
+            ok = EscapeDifficulty_Scale(c_gameCatalogWeapon, weaponLink, "Period", c_escapeEnemy, 1.0 / (tierFactor + 0.02 * plus)) && ok;
+        }
+        i += 1;
+    }
+    return ok;
+}
+
+bool EscapeDifficulty_Finish(bool testConds, bool runActions) {
+    int i = 1;
+    int best = 0;
+    int tally = 0;
+    int[4] counts;
+    text difficultyLabel;
+    if (!runActions || !gv_escapeVoting) {
+        return true;
+    }
+    gv_escapeVoting = false;
+    while (i <= 6) {
+        if (EscapeDifficulty_Eligible(i) && gv_escapeVotes[i] != 0) {
+            if (gv_escapeVotes[i] == 4) {
+                gv_escapePlus = MaxI(gv_escapePlus, gv_escapePlusVotes[i]);
+            }
+            else {
+                counts[gv_escapeVotes[i]] += 1;
+            }
+        }
+        i += 1;
+    }
+    if (gv_escapePlus > 0) {
+        gv_escapeDifficulty = 4;
+    }
+    else {
+        i = 1;
+        while (i <= 3) {
+            if (counts[i] > tally) {
+                tally = counts[i];
+                best = i;
+            }
+            i += 1;
+        }
+        if (best > 0) {
+            gv_escapeDifficulty = best;
+        }
+    }
+    difficultyLabel = StringExternal("Escape/Difficulty/" + IntToString(gv_escapeDifficulty));
+    if (gv_escapePlus > 0) {
+        difficultyLabel = difficultyLabel + IntToText(gv_escapePlus);
+    }
+    if (!EscapeDifficulty_Apply()) {
+        UIDisplayMessage(PlayerGroupAll(), c_messageAreaChat, StringExternal("Escape/Difficulty/ApplyFailed"));
+    }
+    UIDisplayMessage(PlayerGroupAll(), c_messageAreaChat, StringExternal("Escape/Difficulty/Selected") + difficultyLabel);
+    return true;
+}
+
+void EscapeDifficulty_Vote(int player, int tier, int plus) {
+    int i = 1;
+    if (!EscapeDifficulty_Eligible(player) || !gv_escapeVoting || tier < 1 || tier > 4) {
+        return;
+    }
+    if (gv_escapeVotes[player] != 0) {
+        UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaChat, StringExternal("Escape/Difficulty/AlreadyVoted"));
+        return;
+    }
+    gv_escapeVotes[player] = tier;
+    gv_escapePlusVotes[player] = plus;
+    UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaChat, StringExternal("Escape/Difficulty/Voted"));
+    while (i <= 6) {
+        if (EscapeDifficulty_Eligible(i) && gv_escapeVotes[i] == 0) {
+            return;
+        }
+        i += 1;
+    }
+    EscapeDifficulty_Finish(false, true);
+}
+
+bool EscapeDifficulty_Chat(bool testConds, bool runActions) {
+    string message;
+    int level;
+    if (!runActions || !gv_escapeVoting) {
+        return true;
+    }
+    message = EventChatMessage(false);
+    if (message == "1" || message == "2" || message == "3") {
+        EscapeDifficulty_Vote(EventPlayer(), StringToInt(message), 0);
+    }
+    else if (message == "4" || (StringLength(message) >= 2 && StringSub(message, 1, 2) == "4 ")) {
+        level = EscapeDifficulty_ParsePlus(message);
+        if (level < 1) {
+            UIDisplayMessage(PlayerGroupSingle(EventPlayer()), c_messageAreaChat, StringExternal("Escape/Difficulty/InvalidPlus"));
+        }
+        else {
+            EscapeDifficulty_Vote(EventPlayer(), 4, level);
+        }
+    }
+    return true;
+}
+
+bool EscapeDifficulty_Key(bool testConds, bool runActions) {
+    int tier;
+    if (runActions && gv_escapeVoting) {
+        tier = EventKeyPressed() - c_keyNumPad1 + 1;
+        EscapeDifficulty_Vote(EventPlayer(), tier, 1);
+    }
+    return true;
+}
+
+bool EscapeDifficulty_Prompt(bool testConds, bool runActions) {
+    if (runActions) {
+        UIDisplayMessage(PlayerGroupAll(), c_messageAreaChat, StringExternal("Escape/Difficulty/Prompt"));
+    }
+    return true;
+}
+
+bool EscapeDifficulty_DebugSpawn(bool testConds, bool runActions) {
+    unit spore;
+    int player;
+    string abilityLink;
+    string id;
+    int number;
+    point origin;
+    point candidate;
+    unitgroup created;
+    int direction = 0;
+    int enemyOf;
+    if (!runActions) {
+        return true;
+    }
+    spore = EventUnit();
+    player = UnitGetOwner(spore);
+    if (UnitGetType(spore) != "EscapeDebugSpore" || player != 1) {
+        return true;
+    }
+    if (gv_escapeVoting) {
+        UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaChat, StringExternal("Escape/Difficulty/Wait"));
+        return true;
+    }
+    abilityLink = AbilityCommandGetAbility(EventUnitAbility());
+    number = StringToInt(StringSub(abilityLink, 12, StringLength(abilityLink)));
+    if (number < 1 || number > c_escapeMonsterCount) {
+        UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaChat, StringExternal("Escape/Debug/SpawnFailed"));
+        return true;
+    }
+    id = "EscapeMonster" + IntToString(number);
+    origin = UnitGetPosition(spore);
+    while (direction < 8) {
+        candidate = UnitTypePlacementFromPoint(id, c_escapeEnemy, PointWithOffsetPolar(origin, 4.0, 45.0 * IntToFixed(direction)), 2.0);
+        if (candidate != null && RegionContainsPoint(RegionEntireMap(), candidate)
+            && DistanceBetweenPoints(origin, candidate) >= 2.0 && DistanceBetweenPoints(origin, candidate) <= 6.0) {
+            created = UnitCreate(1, id, 0, c_escapeEnemy, candidate, 270.0);
+            if (UnitGroupCount(created, c_unitCountAll) == 1) {
+                enemyOf = 1;
+                while (enemyOf <= 6) {
+                    if (PlayerStatus(enemyOf) == c_playerStatusActive) {
+                        PlayerSetAlliance(c_escapeEnemy, c_allianceIdPassive, enemyOf, false);
+                        PlayerSetAlliance(enemyOf, c_allianceIdPassive, c_escapeEnemy, false);
+                    }
+                    enemyOf += 1;
+                }
+                return true;
+            }
+        }
+        direction += 1;
+    }
+    UIDisplayMessage(PlayerGroupSingle(player), c_messageAreaChat, StringExternal("Escape/Debug/SpawnFailed"));
+    return true;
+}
+
+void EscapeDifficulty_Init() {
+    trigger prompt = TriggerCreate("EscapeDifficulty_Prompt");
+    int i = 1;
+    TriggerAddEventMapInit(prompt);
+    gt_escapeDifficultyXP = TriggerCreate("EscapeDifficulty_OnXP");
+    TriggerAddEventUnitGainExperience(gt_escapeDifficultyXP, null);
+    gt_escapeVoteEnd = TriggerCreate("EscapeDifficulty_Finish");
+    TriggerAddEventTimeElapsed(gt_escapeVoteEnd, 18.0, c_timeGame);
+    gt_escapeVoteChat = TriggerCreate("EscapeDifficulty_Chat");
+    TriggerAddEventChatMessage(gt_escapeVoteChat, c_playerAny, "1", true);
+    TriggerAddEventChatMessage(gt_escapeVoteChat, c_playerAny, "2", true);
+    TriggerAddEventChatMessage(gt_escapeVoteChat, c_playerAny, "3", true);
+    TriggerAddEventChatMessage(gt_escapeVoteChat, c_playerAny, "4", true);
+    TriggerAddEventChatMessage(gt_escapeVoteChat, c_playerAny, "4 ", false);
+    gt_escapeVoteKeys = TriggerCreate("EscapeDifficulty_Key");
+    while (i <= 4) {
+        TriggerAddEventKeyPressed(gt_escapeVoteKeys, c_playerAny, c_keyNumPad1 + i - 1, true,
+            c_keyModifierStateIgnore, c_keyModifierStateIgnore, c_keyModifierStateIgnore);
+        i += 1;
+    }
+    gt_escapeDebugSpawn = TriggerCreate("EscapeDifficulty_DebugSpawn");
+    i = 1;
+    while (i <= c_escapeMonsterCount) {
+        TriggerAddEventUnitAbility(gt_escapeDebugSpawn, null, AbilityCommand("EscapeSpawn" + IntToString(i), 0), c_abilEffectStageCast, false);
+        i += 1;
+    }
+}

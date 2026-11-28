@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Catalog>
+    <CMoverAvoid id="Ground2">
+        <PlacementArray index="Prevent">
+            <Bits index="GroundNoSpawn" value="1"/>
+        </PlacementArray>
+    </CMoverAvoid>
+    <CMoverMissile id="EscapeThorAirstrikeMover">
+        <PathMode value="Flying"/>
+        <MotionPhases Driver="Ballistic" Speed="20" MaxSpeed="15" Gravity="100" ActorTracking="Actual" Outro="-4"/>
+        <MotionPhases Acceleration="200" MaxSpeed="20"/>
+    </CMoverMissile>
+    <CMoverMissile id="EscapeTorrentBallistic">
+        <MotionPhases Driver="Ballistic" Speed="20" MaxSpeed="20" Gravity="50" ActorTracking="Actual" Outro="-4"/>
+        <MotionPhases Acceleration="200" MaxSpeed="20"/>
+    </CMoverMissile>
+    <CMoverMissile id="EscapeTorrentGuidance" parent="HunterSeekerMissile">
+        <MotionPhases index="2" Acceleration="8" MaxSpeed="32" Outro="5"/>
+        <MotionPhases index="3" Acceleration="8" MaxSpeed="32" Clearance="0.5" Outro="-2.25,-2"/>
+        <MotionPhases index="4" Driver="Guidance" Acceleration="32" MaxSpeed="32" Clearance="0.25" ClearanceLookahead="3"/>
+    </CMoverMissile>
+</Catalog>

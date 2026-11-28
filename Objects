@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlacedObjects Version="27">
+    <ObjectPoint Id="823037176" Position="109.973,47.8376,0" Scale="1,1,1" Type="Normal" Name="点 005" Color="0,0,0,0"/>
+    <ObjectPoint Id="590270784" Position="118.709,92.5141,0" Scale="1,1,1" Type="Normal" Name="点 004" Color="0,0,0,0"/>
+    <ObjectPoint Id="2062557583" Position="10.6738,190.0187,0" Scale="1,1,1" Type="Normal" Name="点 001" Color="0,0,0,0"/>
+    <ObjectPoint Id="873605917" Position="31.1113,64.2851,0" Scale="1,1,1" Type="Normal" Name="点 006" Color="0,0,0,0"/>
+    <ObjectPoint Id="1181666378" Position="71.481,176.8547,0" Scale="1,1,1" Type="Normal" Name="点 002" Color="0,0,0,0"/>
+    <ObjectPoint Id="1456878757" Position="120.5786,183.7385,0" Scale="1,1,1" Type="Normal" Name="点 003" Color="0,0,0,0"/>
+    <ObjectUnit Id="2047882711" Position="14.5,190.5,0" Scale="1,1,1" UnitType="EscapeDebugSpore" Player="1"/>
+</PlacedObjects>
